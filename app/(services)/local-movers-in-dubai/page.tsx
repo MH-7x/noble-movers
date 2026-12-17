@@ -459,11 +459,11 @@ side={<>
 <thead><tr><th scope="col">Area grouping</th><th scope="col">Communities</th></tr></thead>
 <tbody>
 <tr><th scope="row">Central and business districts</th><td>Downtown Dubai, Business Bay, DIFC</td></tr>
-<tr><th scope="row">Waterfront and high-rise areas</th><td>Dubai Marina, JLT, Palm Jumeirah</td></tr>
-<tr><th scope="row">Residential communities</th><td>JVC, JVT, Al Barsha, Dubai Hills</td></tr>
-<tr><th scope="row">Established neighbourhoods</th><td>Deira, Bur Dubai, Mirdif</td></tr>
-<tr><th scope="row">Villa and suburban communities</th><td>Arabian Ranches, The Springs, DAMAC Hills, Town Square</td></tr>
-<tr><th scope="row">Other Dubai locations</th><td>Dubai Silicon Oasis, Motor City, Sports City, Al Jaddaf, The Greens, Al Warqa, Emirates Hills, Al Khawaneej, Al Nahda</td></tr>
+<tr><th scope="row">Waterfront and high-rise areas</th><td>Dubai Marina, JLT, Palm Jumeirah, Al Sufouh, La Mer</td></tr>
+<tr><th scope="row">Residential communities</th><td>JVC, JVT, Al Barsha, Dubai Hills, Al Furjan, Jumeirah Park, Arjan</td></tr>
+<tr><th scope="row">Established neighbourhoods</th><td>Deira, Bur Dubai, Mirdif, Nad Al Hamar, Nad Al Sheba</td></tr>
+<tr><th scope="row">Villa and suburban communities</th><td>Arabian Ranches, The Springs, DAMAC Hills, DAMAC Hills 2, Tilal Al Ghaf, Al Barari, Villanova, Jumeirah Golf Estates, Town Square, Jumeirah villas</td></tr>
+<tr><th scope="row">Other Dubai locations</th><td>Dubai Silicon Oasis, Motor City, Sports City, Majan, Remraam, Dubailand, Dubai Production City (IMPZ), Al Jaddaf, The Greens, Al Warqa, Emirates Hills, Al Khawaneej, Al Nahda</td></tr>
 </tbody>
 </table>
 </TableBox>

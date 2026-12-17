@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -268,6 +269,7 @@ actions={<>
 <p><strong>Note:</strong> Moving in Al Barsha? Call or WhatsApp +971 52 484 8007 with your area, home type and date for a written quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="which-al-barsha-are-you-moving-in" heading="Which Al Barsha are you moving in?" intro={<>
 <p>The answer decides the price, the crew and the truck. Here is how we split the area.</p>
 </>}>
@@ -590,7 +592,7 @@ side={<>
 
 </Band>
 <Band id="moving-out-of-al-barsha-to-another-area" tone="neutral" heading="Moving out of Al Barsha to another area" intro={<>
-<p>Many Al Barsha families move to Dubai Hills, Arabian Ranches, Al Furjan or <Link href="/movers-and-packers-in-jumeirah" className="link">Jumeirah</Link> for a larger or newer home. We plan the route and building or community rules at both ends. If you are moving to another emirate, we plan the trip around heavy-vehicle restrictions on roads such as Emirates Road.</p>
+<p>Many Al Barsha families move to Dubai Hills, Arabian Ranches, <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link> or <Link href="/movers-and-packers-in-jumeirah" className="link">Jumeirah</Link> for a larger or newer home. We plan the route and building or community rules at both ends. If you are moving to another emirate, we plan the trip around heavy-vehicle restrictions on roads such as Emirates Road.</p>
 </>}>
 
 

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -254,11 +255,12 @@ actions={<>
 <Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
-<p>Jumeirah is Dubai’s older beachside villa belt. Streets are quiet but narrow, walls are high, trees hang over gates, and many homes hold furniture, art and family collections built up over years. Noble Movers and Packers moves villas, townhouses and apartments across Jumeirah 1, 2 and 3, Umm Suqeim, Al Wasl, Al Safa and Palm Jumeirah, with crews and trucks matched to the street, not just the house. Call +971 52 484 8007 for a quote.</p>
+<p>Jumeirah is Dubai’s older beachside villa belt. Streets are quiet but narrow, walls are high, trees hang over gates, and many homes hold furniture, art and family collections built up over years. Noble Movers and Packers moves villas, townhouses and apartments across Jumeirah 1, 2 and 3, Umm Suqeim, Al Wasl, Al Safa and <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, with crews and trucks matched to the street, not just the house. Call +971 52 484 8007 for a quote.</p>
 <Callout>
 <p><strong>Note:</strong> Moving in Jumeirah? Call or WhatsApp +971 52 484 8007 with your area, home type and date. We reply with a written quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="what-makes-a-jumeirah-move-different-from-other-" heading="What makes a Jumeirah move different from other Dubai moves?" intro={<>
 <p>Most of Jumeirah was built before modern moving logistics were a design consideration. That is part of its charm and part of the difficulty. Plan for five things that newer communities do not have.</p>
 </>}>
@@ -288,7 +290,7 @@ actions={<>
 </>}>
 <CardGrid cols={3}>
 <Card heading="Jumeirah 1, 2 and 3" tone="white" icon={CircleCheck}>
-<p>Beachside villa streets, converted villas and small apartment blocks.</p>
+<p>Beachside villa streets, converted villas, <Link href="/movers-and-packers-in-la-mer" className="link">La Mer</Link> beach villas and small apartment blocks.</p>
 </Card>
 <Card heading="Umm Suqeim 1, 2 and 3" tone="white" icon={ClipboardCheck}>
 <p>Villas and townhouses near Burj Al Arab and the beach.</p>
@@ -300,7 +302,7 @@ actions={<>
 <p>Mixed apartments and villas near Sheikh Zayed Road.</p>
 </Card>
 <Card heading="Al Manara and Al Sufouh" tone="white" icon={Clock}>
-<p>Quieter residential areas near Umm Suqeim Road.</p>
+<p>Quieter residential areas near Umm Suqeim Road, including <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link> residences near the coast.</p>
 </Card>
 <Card heading="Palm Jumeirah" tone="white" icon={ReceiptText}>
 <p>Frond villas, townhouses and apartment buildings, with their own access and permit rules.</p>
@@ -395,7 +397,7 @@ actions={<>
 <p>Artwork, antiques and delicate decorative pieces need careful wrapping and secure placement during transport. We use suitable protection based on each item’s size and handling needs.</p>
 </IconRow>
 <IconRow heading="Office and Clinic Moves in Converted Villas" icon={Truck} tone="white">
-<p>Some Jumeirah villas operate as clinics, salons, studios and offices. We help relocate office furniture, equipment and supplies, with planning based on property access and the items being moved. See our <Link href="/office-movers-in-dubai" className="link"><strong>office relocation services in Dubai</strong></Link>.</p>
+<p>Some <Link href="/villa-movers-in-jumeirah-1-2-3" className="link">Jumeirah villas</Link> operate as clinics, salons, studios and offices. We help relocate office furniture, equipment and supplies, with planning based on property access and the items being moved. See our <Link href="/office-movers-in-dubai" className="link"><strong>office relocation services in Dubai</strong></Link>.</p>
 </IconRow>
 <IconRow heading="Same-day moves" icon={Clock} tone="white">
 <p>If access and crew are available. Call before 10 am.</p>
@@ -575,7 +577,7 @@ side={<>
 
 </Band>
 <Band id="moving-out-of-jumeirah-to-another-area" heading="Moving out of Jumeirah to another area" intro={<>
-<p>Jumeirah residents move to Dubai Hills, Arabian Ranches, Emirates Hills or Abu Dhabi. Some relocate abroad. We plan the route, the timing and the requirements at each end.</p>
+<p>Jumeirah residents move to Dubai Hills, Arabian Ranches, Emirates Hills, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link> or Abu Dhabi. Some relocate abroad. We plan the route, the timing and the requirements at each end.</p>
 </>}>
 
 

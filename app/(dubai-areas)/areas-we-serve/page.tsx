@@ -169,6 +169,174 @@ const schema = {
             "@type": "City",
             "name": "Dubai"
           }
+        },
+        {
+          "@type": "Place",
+          "name": "Palm Jumeirah",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Al Sufouh",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "La Mer",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah Park",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Jumeirah Golf Estates",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Al Furjan",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Arjan",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Majan",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Remraam",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Villanova",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Dubailand",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "DAMAC Hills 2",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Tilal Al Ghaf",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Al Barari",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Production City",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Sports City",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Motor City",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Silicon Oasis",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Nad Al Sheba",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Nad Al Hamar",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Al Warqa",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
         }
       ],
       "description": "Noble Movers and Packers covers every Dubai community, from Dubai Marina and Downtown to Arabian Ranches and Mirdif, plus all seven emirates. Free quotes.",
@@ -295,7 +463,7 @@ const schema = {
           "name": "Do you cover all areas of Dubai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We move homes and offices in every Dubai community, including the areas listed on this page. Tell us your pickup and delivery areas and we will confirm the date."
+            "text": "Yes. We move homes and offices in every Dubai community, including the areas listed on this page and newer communities such as DAMAC Hills 2, Tilal Al Ghaf, Villanova, Arjan, Majan, Remraam and Al Furjan. Tell us your pickup and delivery areas and we will confirm the date."
           }
         },
         {
@@ -376,6 +544,7 @@ actions={<>
 <li><Link href="/movers-and-packers-in-mirdif" className="link">Movers and Packers in Mirdif</Link>: villas, townhouses and Uptown Mirdif apartments near the airport.</li>
 <li><Link href="/movers-and-packers-in-jumeirah" className="link">Movers and Packers in Jumeirah</Link>: Jumeirah 1, 2 and 3, Umm Suqeim and Palm Jumeirah villas, art and fine furniture.</li>
 </ul>
+<p>We also move villas and townhouses in <Link href="/villa-movers-in-jumeirah-1-2-3" className="link">Jumeirah villas</Link>, <Link href="/movers-and-packers-in-la-mer" className="link">La Mer</Link> beach villas, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link>, <Link href="/movers-and-packers-in-jumeirah-golf-estates" className="link">Jumeirah Golf Estates</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link> and <Link href="/movers-and-packers-in-villanova" className="link">Villanova</Link>.</p>
 </IconRow>
 <IconRow heading="Mixed and Established Districts" icon={MapPin} tone="neutral">
 <p>These areas mix apartments, villas, older buildings and busy streets, where stairs, parking and truck size matter.</p>
@@ -384,12 +553,13 @@ actions={<>
 <li><Link href="/movers-and-packers-in-al-barsha" className="link">Movers and Packers in Al Barsha</Link>: Barsha 1, 2 and 3 villas, Barsha South and Barsha Heights.</li>
 <li><Link href="/movers-and-packers-in-deira" className="link">Movers and Packers in Deira</Link>: older buildings, shared apartments, shops and trading units.</li>
 </ul>
+<p>We also cover <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link>, <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link> and the rest of <Link href="/movers-and-packers-in-dubailand" className="link">Dubailand</Link>, plus <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Dubai Sports City</Link>, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link> and <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>.</p>
 </IconRow>
 <IconRow heading="Commercial and Industrial Areas" icon={Briefcase} tone="neutral">
 <ul>
 <li><Link href="/movers-and-packers-in-al-quoz" className="link">Movers and Packers in Al Quoz</Link>: warehouses, showrooms, workshops, offices and staff accommodation.</li>
 </ul>
-<p>Moving somewhere not listed? We also move homes and offices in Palm Jumeirah, JLT, JVT, The Greens, The Springs, DAMAC Hills, Emirates Hills, Town Square, Motor City, Sports City, Dubai Silicon Oasis, Al Nahda, Al Warqa, Al Khawaneej, Bur Dubai and Al Jaddaf. <Link href="/contact-us" className="link">Contact us</Link> with your pickup and delivery areas.</p>
+<p>Moving somewhere not listed? We also move homes and offices in <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, JLT, JVT, The Greens, The Springs, DAMAC Hills, DAMAC Hills 2, Emirates Hills, Town Square, Motor City, Sports City, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ), <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link>, Al Nahda, Al Warqa, Al Khawaneej, Bur Dubai and Al Jaddaf. <Link href="/contact-us" className="link">Contact us</Link> with your pickup and delivery areas.</p>
 </IconRow>
 </ul>
 </SplitRow>
@@ -403,13 +573,13 @@ actions={<>
 <p>Most towers ask for a move-in or move-out permit, a booked service lift and a refundable deposit, and many only allow moves at set hours. We tell you what to ask building management for, plan the crew around the lift slot, and protect lifts and corridors on the day. Read our <Link href="/blog/building-noc-and-moving-permit-guide" className="link">building NOC and moving permit guide</Link> before you apply.</p>
 </Card>
 <Card heading="Gated Villa Communities" tone="white" icon={Fence}>
-<p>Communities such as Arabian Ranches, Dubai Hills Estate and Emirates Hills need gate clearance for the truck and crew, and some limit moving hours or truck size. Villas also hold more than their bedroom count suggests, so we survey first. See our <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> service.</p>
+<p>Communities such as Arabian Ranches, Dubai Hills Estate, Emirates Hills, DAMAC Hills 2, Tilal Al Ghaf, Al Barari and Jumeirah Park need gate clearance for the truck and crew, and some limit moving hours or truck size. Villas also hold more than their bedroom count suggests, so we survey first. See our <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> service.</p>
 </Card>
 <Card heading="Older Districts and Busy Streets" tone="white" icon={MapPin}>
 <p>In Deira, Al Karama, Bur Dubai and parts of Al Barsha, the challenge is the street rather than the building: tight parking, no service lift and stair carries. We choose the truck size to fit the street and add crew for stairs.</p>
 </Card>
 <Card heading="Commercial and Office Areas" tone="white" icon={Briefcase}>
-<p>Business Bay, DIFC, Barsha Heights and Al Quoz moves often happen out of hours, so the business can keep running. Our <Link href="/office-movers-in-dubai" className="link">office movers in Dubai</Link> handle IT, files and workstations, with weekend and night moves available.</p>
+<p>Business Bay, DIFC, Barsha Heights, Al Quoz and Dubai Production City moves often happen out of hours, so the business can keep running. Our <Link href="/office-movers-in-dubai" className="link">office movers in Dubai</Link> handle IT, files and workstations, with weekend and night moves available.</p>
 </Card>
 </CardGrid>
 </Band>
@@ -471,7 +641,7 @@ side={<>
 </Band>
 <FaqAccordion heading="Frequently Asked Questions About Our Dubai Service Areas">
 <FaqItem question="Do you cover all areas of Dubai?" open>
-<p>Yes. We move homes and offices in every Dubai community, including the areas listed on this page. Tell us your pickup and delivery areas and we will confirm the date.</p>
+<p>Yes. We move homes and offices in every Dubai community, including the areas listed on this page and newer communities such as DAMAC Hills 2, Tilal Al Ghaf, Villanova, Arjan, Majan, Remraam and Al Furjan. Tell us your pickup and delivery areas and we will confirm the date.</p>
 </FaqItem>
 <FaqItem question="Do you charge more for some areas?">
 <p>Our starting prices are the same across Dubai. The final price depends on the volume of furniture, floor and lift access, and distance, so a high-floor tower or a long villa driveway can add time.</p>

@@ -226,7 +226,7 @@ const schema = {
           name: "Which areas of Dubai do you serve?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "We serve customers across Dubai, including Dubai Marina, Downtown Dubai, Business Bay, JLT, JVC, Palm Jumeirah, Al Barsha, Mirdif, Dubai Hills, Arabian Ranches, Deira, Bur Dubai, Dubai Silicon Oasis and many other residential and business districts.",
+            text: "We serve customers across Dubai, including Dubai Marina, Downtown Dubai, Business Bay, JLT, JVC, Palm Jumeirah, Al Barsha, Mirdif, Dubai Hills, Arabian Ranches, Deira, Bur Dubai, Dubai Silicon Oasis, DAMAC Hills 2, Tilal Al Ghaf, Al Furjan, Arjan, Dubailand, Dubai Sports City, Motor City, Al Sufouh and many other residential and business districts.",
           },
         },
         {
@@ -745,8 +745,7 @@ export default function HomePage() {
             <p>
               Villa moves in gated communities can involve additional entry
               arrangements. Noble Movers and Packers plans for community access
-              when moving in areas such as Arabian Ranches, Dubai Hills, DAMAC
-              Hills, The Springs and Emirates Hills, with gate or community
+              when moving in areas such as Arabian Ranches, Dubai Hills, DAMAC Hills, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link>, The Springs and Emirates Hills, with gate or community
               clearances coordinated where required.
             </p>
           </Card>
@@ -1190,7 +1189,7 @@ export default function HomePage() {
             tone="white"
           >
             <p>
-              Our coverage includes Dubai Marina, JLT, JVC, JVT and The Greens.
+              Our coverage includes Dubai Marina, JLT, JVC, JVT, The Greens, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link>, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link> and <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>.
               These areas include a mix of towers and residential communities,
               so access, service lifts and property requirements are considered
               where relevant.
@@ -1202,8 +1201,7 @@ export default function HomePage() {
             tone="white"
           >
             <p>
-              We handle moves across Palm Jumeirah, Arabian Ranches, Dubai
-              Hills, The Springs, DAMAC Hills, Emirates Hills and Town Square.
+              We handle moves across <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, <Link href="/villa-movers-in-jumeirah-1-2-3" className="link">Jumeirah villas</Link>, <Link href="/movers-and-packers-in-la-mer" className="link">La Mer</Link> beach villas, Arabian Ranches, Dubai Hills, The Springs, DAMAC Hills, DAMAC Hills 2, Tilal Al Ghaf, Al Barari, <Link href="/movers-and-packers-in-villanova" className="link">Villanova</Link>, <Link href="/movers-and-packers-in-jumeirah-golf-estates" className="link">Jumeirah Golf Estates</Link>, Emirates Hills and Town Square.
               Villa relocations in these communities can involve larger
               inventories, furniture dismantling and gated-community access, all
               of which are considered during planning.
@@ -1215,9 +1213,7 @@ export default function HomePage() {
             tone="white"
           >
             <p>
-              We also serve Al Barsha, Mirdif, Deira, Bur Dubai, Al Nahda, Al
-              Warqa, Al Khawaneej, Motor City, Sports City and Dubai Silicon
-              Oasis for house, apartment, furniture and local moving
+              We also serve Al Barsha, Mirdif, Deira, Bur Dubai, Al Nahda, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, Al Khawaneej, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Sports City</Link>, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ), and <Link href="/movers-and-packers-in-dubailand" className="link">Dubailand</Link> communities such as <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link> and <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link> for house, apartment, furniture and local moving
               requirements.
             </p>
             <p>
@@ -1396,9 +1392,7 @@ export default function HomePage() {
         <FaqItem question="Which areas of Dubai do you serve?">
           <p>
             We serve customers across Dubai, including Dubai Marina, Downtown
-            Dubai, Business Bay, JLT, JVC, Palm Jumeirah, Al Barsha, Mirdif,
-            Dubai Hills, Arabian Ranches, Deira, Bur Dubai, Dubai Silicon Oasis
-            and many other residential and business districts.
+            Dubai, Business Bay, JLT, JVC, Palm Jumeirah, Al Barsha, Mirdif, Dubai Hills, Arabian Ranches, Deira, Bur Dubai, Dubai Silicon Oasis, DAMAC Hills 2, Tilal Al Ghaf, Al Furjan, Arjan, Dubailand, Dubai Sports City, Motor City, Al Sufouh and many other residential and business districts.
           </p>
         </FaqItem>
         <FaqItem question="Do you provide moving services outside Dubai?">

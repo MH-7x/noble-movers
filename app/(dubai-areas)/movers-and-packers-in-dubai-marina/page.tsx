@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -277,6 +278,7 @@ actions={<>
 <p><strong>Note:</strong> Moving in Dubai Marina? Call or WhatsApp +971 52 484 8007 with your tower name, floor and date. We reply with a written quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="what-is-the-fastest-way-to-move-in-dubai-marina" heading="What is the fastest way to move in Dubai Marina?" intro={<>
 <p>The fastest way is to book the service lift and the loading bay before you book anything else. In most Marina towers the lift is the slowest part of the day, not the truck. Send us your tower name, floor number, move date and whether you have a permit request open, and we plan the crew size and the loading order around that window.</p>
 <p>A one-bedroom in a tower with a dedicated service lift can be packed, loaded and cleared in a single morning. A three-bedroom on a high floor in a tower with one shared lift can take most of the day, because every trip up and down is timed by the building. We tell you which of those two situations you are in before you pay a deposit.</p>
@@ -332,7 +334,7 @@ actions={<>
 <p>Close neighbours with the same lift-and-permit pattern. We treat them as part of one Marina-side service area.</p>
 </Card>
 <Card heading="Emirates Hills, Greens and Springs" tone="neutral" icon={MapPin}>
-<p>Villa and townhouse moves that need a different crew mix, with gate access and larger loads.</p>
+<p>Villa and townhouse moves in these communities and nearby <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link>, <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link> and <Link href="/movers-and-packers-in-jumeirah-golf-estates" className="link">Jumeirah Golf Estates</Link> need a different crew mix, with gate access and larger loads.</p>
 </Card>
 </CardGrid>
 
@@ -511,7 +513,7 @@ side={<>
 
 </Band>
 <SplitRow id="moving-from-dubai-marina-to-other-areas" heading="Moving from Dubai Marina to other areas" intro={<>
-<p>Marina residents also move to JLT, Dubai Hills, Al Barsha, Business Bay, Jumeirah and the emirates outside Dubai. For each route we plan the roads, the toll gates and the timing.</p>
+<p>Marina residents also move to JLT, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, Al Furjan, Jumeirah Park, Dubai Hills, Al Barsha, Business Bay, Jumeirah and the emirates outside Dubai. For each route we plan the roads, the toll gates and the timing.</p>
 </>}>
 
 

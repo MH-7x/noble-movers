@@ -57,7 +57,7 @@ function RequiredMark() {
 }
 
 /**
- * The quote form (fields from noble/00-root.md section 9): Company, Name,
+ * The quote form (fields from noble/00-root.md section 9): Name,
  * Phone No, Moving Type, Moving Date, Moving Details.
  *
  * A Client Component (allowed here) so that `useActionState` can show
@@ -104,22 +104,6 @@ export function QuoteForm({
           tabIndex={-1}
           autoComplete="off"
         />
-      </div>
-
-      <div className="sm:col-span-2">
-        <label htmlFor={`${id}-company`} className={labelClass}>
-          Company
-        </label>
-        <input
-          id={`${id}-company`}
-          name="company"
-          type="text"
-          autoComplete="organization"
-          defaultValue={values.company ?? ""}
-          className={base}
-          {...field("company")}
-        />
-        <FieldError id={`${id}-company-error`} message={errors.company} />
       </div>
 
       <div>

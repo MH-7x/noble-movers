@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -277,6 +278,7 @@ actions={<>
 <p><strong>Note:</strong> Moving in Downtown Dubai? Call or WhatsApp +971 52 484 8007 with your building, floor and date. We reply with a written plan and quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="what-makes-a-downtown-dubai-move-different" heading="What makes a Downtown Dubai move different?" intro={<>
 <p>Three things: the buildings are managed strictly, the contents are usually valuable, and the roads around Burj Khalifa and Dubai Mall are affected by events. A mover who ignores any one of these creates a problem for you.</p>
 </>}>
@@ -593,7 +595,7 @@ side={<>
 
 </Band>
 <SplitRow id="moving-from-downtown-dubai-to-other-areas" heading="Moving from Downtown Dubai to other areas" intro={<>
-<p>Downtown residents often move to Dubai Hills, <Link href="/movers-and-packers-in-jumeirah" className="link">Jumeirah</Link>, Palm Jumeirah, <Link href="/movers-and-packers-in-arabian-ranches" className="link">Arabian Ranches</Link> or <Link href="/movers-and-packers-in-abu-dhabi" className="link">Abu Dhabi</Link>. Moving from an apartment to a villa changes the plan, because villa moves use more crew and a larger truck. We plan the route, the loading order and the timing for each destination.</p>
+<p>Downtown residents often move to Dubai Hills, <Link href="/movers-and-packers-in-jumeirah" className="link">Jumeirah</Link>, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, <Link href="/movers-and-packers-in-la-mer" className="link">La Mer</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-arabian-ranches" className="link">Arabian Ranches</Link> or <Link href="/movers-and-packers-in-abu-dhabi" className="link">Abu Dhabi</Link>. Moving from an apartment to a villa changes the plan, because villa moves use more crew and a larger truck. We plan the route, the loading order and the timing for each destination.</p>
 </>}>
 
 

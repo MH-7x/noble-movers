@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -266,6 +267,7 @@ actions={<>
 <p>Mirdif is a villa suburb. Most homes here are three to five bedrooms, with a majlis, a maid’s room, a garage and a garden, and they are lived in by families who have collected furniture for years. Noble Movers and Packers plans Mirdif moves room by room, with enough crew to finish in a day and packing that matches what the home actually contains. Call +971 52 484 8007 for a written quote.</p>
 <CtaBar>Moving a villa in Mirdif? Call or WhatsApp +971 52 484 8007 with the number of bedrooms and your preferred date. We reply with a plan and a quote.</CtaBar>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="what-does-a-mirdif-villa-move-actually-involve" heading="What does a Mirdif villa move actually involve?" aside={<SiteImage file="mirdif-moving-services-coverage-map.webp" alt="Noble Movers and Packers crew carrying protected furniture during a home move" ratio="8/3" sizes="(min-width: 1024px) 480px, 100vw" />}>
 <Prose>
 <p>It involves more than bedrooms. A Mirdif villa move has at least six zones: the living and majlis areas, the kitchen and pantry, the bedrooms, the maid’s room, the garage or storeroom, and the outdoor space. Each zone has its own kind of items, and each takes its own time.</p>
@@ -286,7 +288,7 @@ actions={<>
 <p>Villa communities with their own gates and traffic patterns.</p>
 </Card>
 <Card heading="Al Warqa, Al Khawaneej and Rashidiya" tone="white" icon={Users}>
-<p>Neighbouring areas where many Mirdif residents come from or go to.</p>
+<p>Neighbouring areas, along with <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link> and <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, where many Mirdif residents come from or go to.</p>
 </Card>
 <Card heading="Streets near City Centre Mirdif" tone="white" icon={Clock}>
 <p>Busy on weekends. We avoid peak mall hours.</p>

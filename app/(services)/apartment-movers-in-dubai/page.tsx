@@ -325,8 +325,8 @@ actions={<>
 <thead><tr><th scope="col">Building or community</th><th scope="col">Where the permit usually comes from</th></tr></thead>
 <tbody>
 <tr><th scope="row">Emaar communities, such as Downtown Dubai, Dubai Hills Estate, Arabian Ranches and parts of Dubai Marina</th><td>The Emaar One app or the Sakani portal. Usually ready within one business day when the documents are complete.</td></tr>
-<tr><th scope="row">Nakheel communities, such as Palm Jumeirah, Jumeirah Islands and The Gardens</th><td>Nakheel&apos;s online e-services. A recent DEWA bill and Emirates ID are usually needed.</td></tr>
-<tr><th scope="row">Dubai Properties communities, such as JBR and parts of Business Bay</th><td>The RealConnect portal or app. Usually about two business days.</td></tr>
+<tr><th scope="row">Nakheel communities, such as Palm Jumeirah, Jumeirah Islands, Jumeirah Park, Al Furjan and The Gardens</th><td>Nakheel&apos;s online e-services. A recent DEWA bill and Emirates ID are usually needed.</td></tr>
+<tr><th scope="row">Dubai Properties communities, such as JBR, Villanova, Remraam and parts of Business Bay</th><td>The RealConnect portal or app. Usually about two business days.</td></tr>
 <tr><th scope="row">Independent towers, for example in JVC, Al Barsha and Business Bay</th><td>The building management or owners&apos; association, often with a refundable damage deposit.</td></tr>
 </tbody>
 </table>
@@ -339,7 +339,7 @@ actions={<>
 </IconRow>
 <IconRow heading="Parking and loading bay access" icon={Building2} tone="neutral">
 <p>Loading bays in many Dubai towers have time limits. Some buildings allow only 30 to 60 minutes of loading zone access, and you need security clearance in advance.</p>
-<p>For gated communities like Arabian Ranches, The Springs, Emirates Hills, or DAMAC Hills, there&apos;s an additional step: community gate passes. We arrange the gate clearances before the move so our trucks can enter without delays.</p>
+<p>For gated communities like Arabian Ranches, The Springs, Emirates Hills, DAMAC Hills, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link> or <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, there&apos;s an additional step: community gate passes. We arrange the gate clearances before the move so our trucks can enter without delays.</p>
 </IconRow>
 <IconRow heading="High-rise apartment moves" icon={Building2} tone="neutral">
 <p>Floor level affects timing but not the overall approach. The main consideration is whether your furniture fits in the service elevator. Oversized items like a king-size mattress or a large sectional sofa sometimes need staircase carry or creative maneuvering.</p>
@@ -375,7 +375,7 @@ actions={<>
 <p>Premium towers with formal NOC processes. Some buildings in Downtown require 72 hours&apos; notice for move-outs. Business Bay towers vary, but most have dedicated service elevator hours.</p>
 </Card>
 <Card heading="JLT and JVC" tone="neutral" icon={MapPin}>
-<p>Cluster-based communities with mixed tower heights. JLT has specific parking restrictions per cluster. JVC&apos;s newer towers tend to have more flexible move-out policies, though some still require building move-in permits for the receiving tower.</p>
+<p>Cluster-based communities with mixed tower heights. JLT has specific parking restrictions per cluster. JVC&apos;s newer towers tend to have more flexible move-out policies, though some still require building move-in permits for the receiving tower. We also move apartments in nearby <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link> and <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link>.</p>
 </Card>
 <Card heading="Dubai Hills and Arabian Ranches" tone="neutral" icon={Users}>
 <p>A mix of apartments and villas in gated communities. Gate passes are required for moving trucks. We handle community access clearances. If you&apos;re moving from an apartment to a villa in one of these communities, we adjust the crew and truck size accordingly.</p>
@@ -384,7 +384,7 @@ actions={<>
 <p>Older buildings with varied elevator availability. Some buildings in Deira and Bur Dubai have no service elevator at all, which means staircase carry for upper floors. We assess this during the pre-move survey and factor it into the quote.</p>
 </Card>
 <Card heading="Dubai Silicon Oasis, Motor City, and Sports City" tone="neutral" icon={ReceiptText}>
-<p>Suburban communities with longer transport distances from central Dubai. The buildings themselves tend to be more flexible about move-out timings, but the drive time needs to be factored into scheduling.</p>
+<p>Suburban communities with longer transport distances from central Dubai, along with <Link href="/movers-and-packers-in-dubailand" className="link">Dubailand</Link> areas such as <Link href="/movers-and-packers-in-majan" className="link">Majan</Link>, <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link>, Arjan and <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ). The buildings themselves tend to be more flexible about move-out timings, but the drive time needs to be factored into scheduling.</p>
 <p>We also handle inter-emirate apartment moves from Dubai to <Link href="/movers-in-sharjah" className="link">Sharjah</Link>, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain, and Fujairah.</p>
 </Card>
 </CardGrid>

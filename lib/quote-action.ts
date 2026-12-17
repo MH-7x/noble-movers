@@ -90,7 +90,6 @@ function detailRow(label: string, value: string, isLast = false): string {
 }
 
 type QuoteValues = {
-  company: string;
   name: string;
   phone: string;
   movingType: string;
@@ -167,7 +166,6 @@ function buildQuoteEmailHtml(values: QuoteValues, phone: string): string {
                     "WhatsApp",
                     `<a href="https://wa.me/${phone.replace("+", "")}" style="color:#075e54;font-weight:bold;text-decoration:underline;">Message on WhatsApp</a>`,
                   )}
-                  ${values.company ? detailRow("Company", escapeHtml(values.company)) : ""}
                   ${detailRow("Moving type", movingType)}
                   ${detailRow("Moving date", movingDate, true)}
                 </table>
@@ -221,7 +219,6 @@ function buildQuoteEmailText(values: QuoteValues, phone: string): string {
     "",
     `Name:        ${values.name}`,
     `Phone:       ${phone}`,
-    ...(values.company ? [`Company:     ${values.company}`] : []),
     `Moving type: ${MOVING_TYPES[values.movingType] ?? values.movingType}`,
     `Moving date: ${formatMovingDate(values.date)}`,
     "",
@@ -241,7 +238,6 @@ export async function submitQuote(
   const get = (key: string) => String(formData.get(key) ?? "").trim();
 
   const values = {
-    company: get("company"),
     name: get("name"),
     phone: get("phone"),
     movingType: get("movingType"),
@@ -261,10 +257,6 @@ export async function submitQuote(
     errors.name = "Please enter your name.";
   } else if (values.name.length > 100) {
     errors.name = "Please shorten your name to 100 characters or fewer.";
-  }
-
-  if (values.company.length > 100) {
-    errors.company = "Please shorten this to 100 characters or fewer.";
   }
 
   const phone = normalisePhone(values.phone);

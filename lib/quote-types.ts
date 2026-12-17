@@ -8,7 +8,6 @@
  */
 
 export type QuoteField =
-  | "company"
   | "name"
   | "phone"
   | "movingType"

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -250,6 +251,7 @@ actions={<>
 <p><strong>Note:</strong> Moving a warehouse, showroom or home in Al Quoz? Call or WhatsApp +971 52 484 8007 with the location, what you are moving and your date.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <Band id="what-kinds-of-moves-happen-in-al-quoz" heading="What kinds of moves happen in Al Quoz?" intro={<>
 <p>The area covers Al Quoz 1 to 4 and the industrial zones, with Alserkal Avenue and other creative spaces alongside light-industrial units. Five types of move dominate.</p>
 <p>Each needs a different crew, tools and schedule. Most competitors describe only the last one.</p>
@@ -535,7 +537,7 @@ side={<>
 
 </Band>
 <Band id="moving-out-of-al-quoz-to-another-area" tone="neutral" heading="Moving out of Al Quoz to another area" intro={<>
-<p>Businesses move to Dubai Investments Park, Jebel Ali, Dubai South, <Link href="/movers-in-sharjah" className="link">Sharjah</Link> and <Link href="/movers-in-ajman" className="link">Ajman</Link> for larger space and lower cost. Residents move to Al Barsha, Dubai Hills, Jumeirah and the northern emirates. We plan the route and the requirements at both ends, and handle the truck timing around restrictions.</p>
+<p>Businesses move to Dubai Investments Park, Jebel Ali, Dubai South, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link>, <Link href="/movers-in-sharjah" className="link">Sharjah</Link> and <Link href="/movers-in-ajman" className="link">Ajman</Link> for larger space and lower cost. Residents move to Al Barsha, Dubai Hills, Jumeirah, <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link> and the northern emirates. We plan the route and the requirements at both ends, and handle the truck timing around restrictions.</p>
 </>}>
 
 

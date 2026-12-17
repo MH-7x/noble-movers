@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -278,6 +279,7 @@ actions={<>
 <p><strong>Note:</strong> Moving in JVC? Send your building name, floor and date to +971 52 484 8007 on WhatsApp and get a written quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="why-is-jvc-one-of-the-busiest-moving-areas-in-du" heading="Why is JVC one of the busiest moving areas in Dubai?" aside={<SiteImage file="jvc-moving-day-dubais-circular-community.webp" alt="Noble Movers and Packers crew transporting wrapped furniture at a residential property" ratio="8/3" sizes="(min-width: 1024px) 480px, 100vw" />}>
 <Prose>
 <p>JVC is affordable relative to its location, close to Al Khail Road and Sheikh Mohammed Bin Zayed Road, and full of rental stock. That combination produces constant tenant turnover. People arrive when they take a first job in Dubai, upgrade from a studio to a one-bedroom, or leave when a lease ends. Landlords also list new units every month.</p>
@@ -585,7 +587,7 @@ side={<>
 
 </Band>
 <Band id="moving-out-of-jvc-to-another-area" heading="Moving out of JVC to another area" intro={<>
-<p>Many JVC residents move to nearby communities or other emirates when they need more space or a different rental option. We help plan relocations to <Link href="/movers-and-packers-in-dubai-hills-estate" className="link"><strong>Dubai Hills Estate</strong></Link>, <Link href="/movers-and-packers-in-al-barsha" className="link"><strong>Al Barsha</strong></Link>, <Link href="/movers-and-packers-in-business-bay" className="link"><strong>Business Bay</strong></Link>, <Link href="/movers-and-packers-in-dubai-marina" className="link"><strong>Dubai Marina</strong></Link>, <Link href="/movers-in-sharjah" className="link"><strong>Sharjah</strong></Link> and <Link href="/movers-in-ajman" className="link"><strong>Ajman</strong></Link>. We consider travel routes, toll gates, building access and any applicable vehicle restrictions at both locations when planning your move.</p>
+<p>Many JVC residents move to nearby communities or other emirates when they need more space or a different rental option. We help plan relocations to <Link href="/movers-and-packers-in-dubai-hills-estate" className="link"><strong>Dubai Hills Estate</strong></Link>, <Link href="/movers-and-packers-in-al-barsha" className="link"><strong>Al Barsha</strong></Link>, <Link href="/movers-and-packers-in-business-bay" className="link"><strong>Business Bay</strong></Link>, <Link href="/movers-and-packers-in-dubai-marina" className="link"><strong>Dubai Marina</strong></Link>, <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Dubai Sports City</Link>, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, <Link href="/movers-in-sharjah" className="link"><strong>Sharjah</strong></Link> and <Link href="/movers-in-ajman" className="link"><strong>Ajman</strong></Link>. We consider travel routes, toll gates, building access and any applicable vehicle restrictions at both locations when planning your move.</p>
 </>}>
 
 

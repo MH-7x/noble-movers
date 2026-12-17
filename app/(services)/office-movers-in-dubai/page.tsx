@@ -372,7 +372,7 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 <p>Free zone offices in TECOM, DMC, and DIC follow TECOM Authority rules for moving permits. Access is managed through their tenant services portal. We handle the application and coordinate timing.</p>
 </Card>
 <Card heading="Other Dubai districts" tone="white" icon={MapPin}>
-<p>We regularly move offices in Downtown Dubai, Dubai Marina, Sheikh Zayed Road, Al Quoz, Deira, Bur Dubai, Dubai Silicon Oasis, and Dubai Investment Park. For offices outside Dubai — in Sharjah, Ajman, <Link href="/movers-and-packers-in-abu-dhabi" className="link">Abu Dhabi</Link>, or other emirates — we provide the same full-service office relocation.</p>
+<p>We regularly move offices in Downtown Dubai, Dubai Marina, Sheikh Zayed Road, Al Quoz, Deira, Bur Dubai, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ), <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link>, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Dubai Sports City</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link> and Dubai Investment Park. For offices outside Dubai — in Sharjah, Ajman, <Link href="/movers-and-packers-in-abu-dhabi" className="link">Abu Dhabi</Link>, or other emirates — we provide the same full-service office relocation.</p>
 </Card>
 </CardGrid>
 </Band>

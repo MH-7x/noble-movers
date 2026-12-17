@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -268,6 +269,7 @@ actions={<>
 <p><strong>Note:</strong> Moving in Deira? Call or WhatsApp +971 52 484 8007 with your area, building, floor and date. We reply with a quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="why-is-moving-in-deira-different-from-moving-in-" heading="Why is moving in Deira different from moving in newer parts of Dubai?" intro={<>
 <p>Because the buildings and streets were not designed for moving trucks. In a new tower the questions are about lift booking and permits. In Deira the questions are about stairs, street width, parking and whether the truck can get within carrying distance of the door.</p>
 </>}>
@@ -604,7 +606,7 @@ side={<>
 
 </Band>
 <Band id="moving-out-of-deira-to-another-area" tone="neutral" heading="Moving out of Deira to another area" intro={<>
-<p>Residents and businesses in Deira move to Al Nahda, Al Qusais, Dubai Silicon Oasis, <Link href="/movers-in-sharjah" className="link">Sharjah</Link> and <Link href="/movers-in-ajman" className="link">Ajman</Link>, and to newer areas such as JVC and Dubai Hills. We plan the route, timing and building rules at both ends. If you move to Sharjah or Ajman, we schedule around evening restrictions for heavy vehicles.</p>
+<p>Residents and businesses in Deira move to Al Nahda, Al Qusais, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-in-sharjah" className="link">Sharjah</Link> and <Link href="/movers-in-ajman" className="link">Ajman</Link>, and to newer areas such as JVC and Dubai Hills. We plan the route, timing and building rules at both ends. If you move to Sharjah or Ajman, we schedule around evening restrictions for heavy vehicles.</p>
 </>}>
 
 

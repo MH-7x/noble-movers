@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { Hero, Band, SplitRow, Prose, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
@@ -241,7 +242,7 @@ const schema = {
           "name": "What areas near Business Bay do you also serve?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Downtown Dubai, DIFC, Al Quoz, Al Barsha, Jumeirah, Dubai Hills and JVC."
+            "text": "Downtown Dubai, DIFC, Al Quoz, Al Barsha, Jumeirah, Dubai Hills, JVC, Nad Al Sheba and Al Sufouh."
           }
         },
         {
@@ -275,6 +276,7 @@ actions={<>
 <p><strong>Note:</strong> <Link href="/office-movers-in-dubai" className="link">Moving an office</Link> or apartment in Business Bay? Call or WhatsApp <a href="tel:+971524848007" className="link">+971 52 484 8007</a> with your tower, floor and preferred date.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <Band id="who-moves-in-business-bay-and-what-do-they-need" heading="Who moves in Business Bay, and what do they need?" intro={<>
 <p>Three groups make up most moves here, and each needs a different plan.</p>
 <p>Most competitors write one paragraph for all three. We treat them as three different jobs.</p>
@@ -484,7 +486,7 @@ side={<>
 
 </Band>
 <SplitRow id="moving-out-of-business-bay-to-another-area-or-em" heading="Moving out of Business Bay to another area or emirate" intro={<>
-<p>Business Bay is a stepping stone for many residents and companies. People move on to Dubai Hills, JVC, Al Barsha, Mirdif and Jumeirah. Companies move to DIFC, Dubai Silicon Oasis, Dubai South or to the northern emirates.</p>
+<p>Business Bay is a stepping stone for many residents and companies. People move on to Dubai Hills, JVC, Al Barsha, Mirdif, Jumeirah, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link> and <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>. Companies move to DIFC, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, Dubai South or to the northern emirates.</p>
 </>}>
 
 
@@ -537,7 +539,7 @@ footer={<>
 <p>Yes. Small moves and single items can be booked.</p>
 </FaqItem>
 <FaqItem question="What areas near Business Bay do you also serve?">
-<p>Downtown Dubai, DIFC, Al Quoz, Al Barsha, Jumeirah, Dubai Hills and JVC.</p>
+<p>Downtown Dubai, DIFC, Al Quoz, Al Barsha, Jumeirah, Dubai Hills, JVC, Nad Al Sheba and Al Sufouh.</p>
 </FaqItem>
 <FaqItem question="How do I request a quote?">
 <p>Call or WhatsApp +971 52 484 8007 with the tower, floor, date and a list of large items.</p>

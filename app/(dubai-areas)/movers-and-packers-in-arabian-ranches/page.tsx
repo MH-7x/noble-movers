@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -259,6 +260,7 @@ actions={<>
 <p><strong>Note:</strong> Moving in Arabian Ranches? Call or WhatsApp +971 52 484 8007 with your community, bedrooms and date. We reply with a plan and a quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="why-is-moving-in-arabian-ranches-different-from-" heading="Why is moving in Arabian Ranches different from moving in central Dubai?" intro={<>
 <p>Three reasons: distance, access and size. Each one changes the price and the plan, and rival pages seldom mention them.</p>
 </>}>

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
@@ -268,6 +269,7 @@ actions={<>
 <p><strong>Note:</strong> Moving in Dubai Hills? Call or WhatsApp +971 52 484 8007 with your community, home type and date. We reply with a plan and a quote.</p>
 </Callout>
 </Hero>
+<TrustBarMarquee />
 <SplitRow id="what-do-you-need-to-move-into-or-out-of-dubai-hi" heading="What do you need to move into or out of Dubai Hills Estate?">
 
 

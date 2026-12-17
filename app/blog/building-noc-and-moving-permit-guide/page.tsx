@@ -154,8 +154,8 @@ media={<SiteImage file="noble-movers-and-packers-in-dubai-truck.webp" alt="Noble
 <thead><tr><th scope="col">Building or community</th><th scope="col">Where the permit usually comes from</th></tr></thead>
 <tbody>
 <tr><th scope="row">Emaar communities, such as Downtown Dubai, Dubai Hills Estate, Arabian Ranches and parts of Dubai Marina</th><td>The Emaar One app or the Sakani portal. Usually ready within one business day when the documents are complete.</td></tr>
-<tr><th scope="row">Nakheel communities, such as Palm Jumeirah, Jumeirah Islands and The Gardens</th><td>Nakheel&apos;s online e-services. A recent DEWA bill and Emirates ID are usually needed.</td></tr>
-<tr><th scope="row">Dubai Properties communities, such as JBR and parts of Business Bay</th><td>The RealConnect portal or app. Usually about two business days.</td></tr>
+<tr><th scope="row">Nakheel communities, such as Palm Jumeirah, Jumeirah Islands, Jumeirah Park, Al Furjan and The Gardens</th><td>Nakheel&apos;s online e-services. A recent DEWA bill and Emirates ID are usually needed.</td></tr>
+<tr><th scope="row">Dubai Properties communities, such as JBR, Villanova, Remraam and parts of Business Bay</th><td>The RealConnect portal or app. Usually about two business days.</td></tr>
 <tr><th scope="row">Independent towers, for example in JVC, Al Barsha and Business Bay</th><td>The building management or owners&apos; association, often with a refundable damage deposit.</td></tr>
 </tbody>
 </table>
