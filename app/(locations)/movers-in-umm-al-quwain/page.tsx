@@ -1,9 +1,12 @@
-import { CircleCheck, ClipboardCheck, Clock, FileCheck, MapPin, ReceiptText, ShieldCheck, Users } from "lucide-react";
+import { CircleCheck, ClipboardCheck, Clock, MapPin, ReceiptText, Users } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
+import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
+import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { Hero, Band, SplitRow, CardGrid, Card, NumberedList, NumberedItem, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
@@ -137,19 +140,19 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-1",
-          "name": "Do you really cover Umm Al Quwain?",
+          "name": "How long is the drive for a move between Dubai and Umm Al Quwain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We are a Dubai-based moving company and Umm Al Quwain is one of our regular service areas, both for moves within the emirate and for moves between Umm Al Quwain and Dubai, Sharjah, Ajman or Ras Al Khaimah."
+            "text": "The drive between Dubai and Umm Al Quwain along Sheikh Mohammed Bin Zayed Road (E311) or Emirates Road (E611) typically takes 45 to 60 minutes outside peak commuter hours. We start early so packing, loading, transport and unloading finish within one continuous day for most apartments and townhouses, while larger multi-bedroom villas may be scheduled across two days."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-2",
-          "name": "Can you move me from Umm Al Quwain to Dubai?",
+          "name": "Are my belongings covered by insurance during an Umm Al Quwain move?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That is one of the moves we do most often. It runs on the same fixed quotation and the same cargo and transit insurance; the difference is scheduling, because there are two sets of building rules and a longer drive. We plan it as one continuous day rather than two half days."
+            "text": "Yes. Every move with Noble Movers and Packers includes cargo and transit insurance, subject to the policy terms and exclusions. Ask us for the cover limits, exclusions and claims procedure in writing before you book, and declare any high-value items during the survey so they are packed and documented properly."
           }
         },
         {
@@ -158,34 +161,70 @@ const schema = {
           "name": "How much does a move in Umm Al Quwain cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the volume, the access at both properties and whether you need packing, handyman work or furniture reassembly. A full home move within Dubai starts from AED 550 for a studio and AED 800 for a 1-bedroom apartment; your own price is fixed in writing after a free survey."
+            "text": "As a budgeting guide, a full home move within Dubai starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment (excluding VAT). Umm Al Quwain and inter-emirate moves factor in travel distance, furniture volume and property access, and your exact price is confirmed as one fixed written quotation after a free survey."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-4",
-          "name": "Will my building need an approval?",
+          "name": "What is included in your Umm Al Quwain moving service?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Many villas and low-rise buildings in Umm Al Quwain have no formal process, but some managed buildings and compounds do. Ask your management office, and get the answer in writing you can show security on the day. We will supply our trade licence and insurance certificate for the file."
+            "text": "Your written quotation lists every agreed item: the moving crew, our covered 3-ton trucks, double-walled cartons, bubble wrap, breathable furniture covers, loading, transport, unloading, and standard furniture dismantling and reassembly. Full unpacking and handyman work are available as optional extras if you need them."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-5",
-          "name": "Is the survey free if I am outside Dubai?",
+          "name": "Can I book a same-day or short-notice move in Umm Al Quwain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. A coordinator visits, records the inventory and the access, and confirms the scope before you book. If a visit is not practical for a small furniture-only job, we can do it from photographs and measurements instead."
+            "text": "Same-day and short-notice moves in Umm Al Quwain are available subject to availability and permits. Call or WhatsApp us on 052 4848007 with both addresses, your property size and whether any building approval is needed so we can confirm right away whether a crew and covered truck are free."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-6",
-          "name": "Which payment methods do you accept?",
+          "name": "Do I need a moving permit or NOC for a villa or apartment in Umm Al Quwain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Many independent villas and low-rise buildings in Umm Al Quwain have no formal approval process, but managed compounds and newer apartment blocks in areas like Al Salam City or Al Salamah can require a move-in permit or security clearance. Building management issues approvals to the resident or tenant on record, so check early and we will supply our Dubai Municipality trade licence and insurance certificate for your file."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-7",
+          "name": "Can your crew pack everything, or can I pack some boxes myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Either option works. Our crew can pack your entire household room by room, or you can pack personal items and clothing yourself while we wrap furniture, kitchenware and fragile belongings. Let us know during the survey what you plan to pack yourself, as customer-packed cartons are treated differently under the insurance terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-8",
+          "name": "Do you handle moves from Umm Al Quwain to Dubai and neighbouring emirates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Moving between Umm Al Quwain and Dubai, Sharjah, Ajman or Ras Al Khaimah is one of our most frequent routes. The same trained crew loads your belongings in Umm Al Quwain and unloads them at your destination with no third-party handover, scheduled around both properties' access hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-9",
+          "name": "How does the free moving survey work if I am in Umm Al Quwain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A coordinator visits your property in Umm Al Quwain or conducts a quick video survey to record the furniture inventory, stairs, driveway or lift access and any dismantling needs. We then send one fixed, all-inclusive quotation in writing with no hidden fees, so you know the exact cost before moving day."
+          }
+        },
+        {
+          "@type": "Question",
+          "@id": "https://noblemoversandpackersdubai.ae/movers-in-umm-al-quwain#question-10",
+          "name": "How do you handle heavy furniture and fragile items on a UAQ move?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beds, wardrobes, dining tables and majlis seating are dismantled where needed, wrapped in protective padding and secured with straps inside our covered 3-ton trucks, with all screws and fittings kept in labelled hardware bags. Fragile glassware, mirrors and electronics are cushioned in double-walled cartons. Tell us about any unusually heavy or fragile pieces at the survey so we bring the right crew and wrapping."
           }
         }
       ]
@@ -209,6 +248,7 @@ actions={<>
 <p>Need movers in Umm Al Quwain who will pack your belongings, carry them out properly and put the furniture back together at the other end? Noble Movers and Packers handles home, villa, apartment, furniture and office moves within the emirate and between Umm Al Quwain and the rest of the UAE.</p>
 <p>We are a licensed, <Link href="/about-us" className="link">Dubai-based moving company</Link> with cargo and transit insurance on every move, a free survey before you commit, and a fixed, all-inclusive quotation.</p>
 </Hero>
+<TrustBarMarquee />
 <Band id="a-smaller-emirate-the-same-standard-of-move" heading="A Smaller Emirate, the Same Standard of Move" intro={<>
 <p>Umm Al Quwain moves tend to be villas, townhouses and low-rise apartments rather than high-rise towers, which usually means driveway access and fewer lift restrictions. What it does not mean is a lighter job: villa volumes are larger, there is often garden and majlis furniture, and the drive to Dubai or Sharjah has to be built into the day.</p>
 <p>So we survey first, agree the inventory and the access in writing, and send the crew size and vehicle the job actually needs. You get the same packing materials, the same insurance and the same fixed price as a move inside Dubai.</p>
@@ -291,7 +331,7 @@ table={<TableBox label="Moving Costs" dark price>
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>Starting prices exclude VAT. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges. An inter-emirate move adds travel time to the schedule.</p>
+<p>Starting prices exclude VAT. For Umm Al Quwain villas, farmhouses and commercial premises, we carry out a complimentary on-site or video survey and confirm a single written price with no hidden charges or surprise access fees. Inter-emirate routes simply factor the highway leg into the day&apos;s plan.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
 <p>Volume and access move the figure more than distance does. A villa with driveway access and a wide hallway is quicker than a second-floor flat with a narrow stairwell, whatever the postcode.</p>
@@ -352,30 +392,42 @@ side={<>
 
 
 </Band>
-<Band id="movers-in-umm-al-quwain-your-questions-answered" heading="Movers in Umm Al Quwain: Your Questions Answered">
-
-
-<CardGrid cols={3}>
-<Card heading="Do you really cover Umm Al Quwain?" tone="neutral" icon={ShieldCheck}>
-<p>Yes. We are a Dubai-based moving company and Umm Al Quwain is one of our regular service areas, both for moves within the emirate and for moves between Umm Al Quwain and Dubai, Sharjah, Ajman or Ras Al Khaimah.</p>
-</Card>
-<Card heading="Can you move me from Umm Al Quwain to Dubai?" tone="neutral" icon={ClipboardCheck}>
-<p>That is one of the moves we do most often. It runs on the same fixed quotation and the same cargo and transit insurance; the difference is scheduling, because there are two sets of building rules and a longer drive. We plan it as one continuous day rather than two half days.</p>
-</Card>
-<Card heading="How much does a move in Umm Al Quwain cost?" tone="neutral" icon={ReceiptText}>
-<p>It depends on the volume, the access at both properties and whether you need packing, handyman work or furniture reassembly. A full home move within Dubai starts from AED 550 for a studio and AED 800 for a 1-bedroom apartment; your own price is fixed in writing after a free survey.</p>
-</Card>
-<Card heading="Will my building need an approval?" tone="neutral" icon={FileCheck}>
-<p>Many villas and low-rise buildings in Umm Al Quwain have no formal process, but some managed buildings and compounds do. Ask your management office, and get the answer in writing you can show security on the day. We will supply our trade licence and insurance certificate for the file.</p>
-</Card>
-<Card heading="Is the survey free if I am outside Dubai?" tone="neutral" icon={ClipboardCheck}>
-<p>Yes. A coordinator visits, records the inventory and the access, and confirms the scope before you book. If a visit is not practical for a small furniture-only job, we can do it from photographs and measurements instead.</p>
-</Card>
-<Card heading="Which payment methods do you accept?" tone="neutral" icon={ReceiptText}>
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
-</Card>
-</CardGrid>
-</Band>
+<ReviewsSection heading="What Our Customers Say About Noble Movers and Packers">
+<p><strong>4.9 out of 5 from 700+ customer reviews across the UAE</strong></p>
+<p>Founded in 2018 and licensed by Dubai Municipality, Noble Movers and Packers has completed more than 2,500 residential and commercial moves across Dubai, Umm Al Quwain and the wider UAE. Ask us about how we plan villa and inter-emirate moves from the creek to Al Salam City.</p>
+</ReviewsSection>
+<FaqAccordion heading="Frequently Asked Questions About Movers in Umm Al Quwain">
+<FaqItem question="How long is the drive for a move between Dubai and Umm Al Quwain?" open>
+<p>The drive between Dubai and Umm Al Quwain along Sheikh Mohammed Bin Zayed Road (E311) or Emirates Road (E611) typically takes 45 to 60 minutes outside peak commuter hours. We start early so packing, loading, transport and unloading finish within one continuous day for most apartments and townhouses, while larger multi-bedroom villas may be scheduled across two days.</p>
+</FaqItem>
+<FaqItem question="Are my belongings covered by insurance during an Umm Al Quwain move?">
+<p>Yes. Every move with Noble Movers and Packers includes cargo and transit insurance, subject to the policy terms and exclusions. Ask us for the cover limits, exclusions and claims procedure in writing before you book, and declare any high-value items during the survey so they are packed and documented properly.</p>
+</FaqItem>
+<FaqItem question="How much does a move in Umm Al Quwain cost?">
+<p>As a budgeting guide, a full home move within Dubai starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment (excluding VAT). Umm Al Quwain and inter-emirate moves factor in travel distance, furniture volume and property access, and your exact price is confirmed as one fixed written quotation after a free survey.</p>
+</FaqItem>
+<FaqItem question="What is included in your Umm Al Quwain moving service?">
+<p>Your written quotation lists every agreed item: the moving crew, our covered 3-ton trucks, double-walled cartons, bubble wrap, breathable furniture covers, loading, transport, unloading, and standard furniture dismantling and reassembly. Full unpacking and handyman work are available as optional extras if you need them.</p>
+</FaqItem>
+<FaqItem question="Can I book a same-day or short-notice move in Umm Al Quwain?">
+<p>Same-day and short-notice moves in Umm Al Quwain are available subject to availability and permits. Call or WhatsApp us on 052 4848007 with both addresses, your property size and whether any building approval is needed so we can confirm right away whether a crew and covered truck are free.</p>
+</FaqItem>
+<FaqItem question="Do I need a moving permit or NOC for a villa or apartment in Umm Al Quwain?">
+<p>Many independent villas and low-rise buildings in Umm Al Quwain have no formal approval process, but managed compounds and newer apartment blocks in areas like Al Salam City or Al Salamah can require a move-in permit or security clearance. Building management issues approvals to the resident or tenant on record, so check early and we will supply our Dubai Municipality trade licence and insurance certificate for your file.</p>
+</FaqItem>
+<FaqItem question="Can your crew pack everything, or can I pack some boxes myself?">
+<p>Either option works. Our crew can pack your entire household room by room, or you can pack personal items and clothing yourself while we wrap furniture, kitchenware and fragile belongings. Let us know during the survey what you plan to pack yourself, as customer-packed cartons are treated differently under the insurance terms.</p>
+</FaqItem>
+<FaqItem question="Do you handle moves from Umm Al Quwain to Dubai and neighbouring emirates?">
+<p>Yes. Moving between Umm Al Quwain and Dubai, Sharjah, Ajman or Ras Al Khaimah is one of our most frequent routes. The same trained crew loads your belongings in Umm Al Quwain and unloads them at your destination with no third-party handover, scheduled around both properties&apos; access hours.</p>
+</FaqItem>
+<FaqItem question="How does the free moving survey work if I am in Umm Al Quwain?">
+<p>A coordinator visits your property in Umm Al Quwain or conducts a quick video survey to record the furniture inventory, stairs, driveway or lift access and any dismantling needs. We then send one fixed, all-inclusive quotation in writing with no hidden fees, so you know the exact cost before moving day.</p>
+</FaqItem>
+<FaqItem question="How do you handle heavy furniture and fragile items on a UAQ move?">
+<p>Beds, wardrobes, dining tables and majlis seating are dismantled where needed, wrapped in protective padding and secured with straps inside our covered 3-ton trucks, with all screws and fittings kept in labelled hardware bags. Fragile glassware, mirrors and electronics are cushioned in double-walled cartons. Tell us about any unusually heavy or fragile pieces at the survey so we bring the right crew and wrapping.</p>
+</FaqItem>
+</FaqAccordion>
 <QuoteV2
 heading="Get a Fixed Quote for Your Umm Al Quwain Move"
 description={<>Send us both addresses, the property type, your preferred date and roughly what needs moving. We will arrange a free survey and come back with a written, all-inclusive quotation.</>}

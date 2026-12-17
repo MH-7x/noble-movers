@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-remraam",
@@ -209,10 +210,13 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves apartments in Remraam, the low-rise residential community on Al Qudra Road in Dubailand, sometimes spelled Remram. Remraam is made up of two clusters, Al Ramth and Al Thamam, with buildings set around courtyards, pools and shared parking. That layout means the truck often cannot park right at your entrance, so carrying distance and lift slots shape the day. Our prices are fixed and published below.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Our Dubai Municipality-licensed teams have completed 2,500+ moves since 2018, maintain a 4.9 rating across more than 700 reviews, and include cargo and transit insurance on every Remraam apartment move.</p>
 </Hero>
 <TrustBarMarquee />
-<Band id="al-ramth-and-al-thamam-permits-lift-slots-and-sh" heading="Al Ramth and Al Thamam: permits, lift slots and shared parking">
+<Band id="al-ramth-and-al-thamam-permits-lift-slots-and-sh" heading="Al Ramth and Al Thamam: permits, lift slots and shared parking" intro={<>
+<p>Remraam&apos;s two low-rise neighbourhoods—Al Ramth and Al Thamam—are laid out around shaded podiums, green courtyards and pedestrian walkways rather than kerbside tower lobbies. Because closed 3-ton trucks must stay in designated outer bays, the carry distance from the truck through the courtyard to your ground-floor lobby is the main factor that decides crew size and timing, especially for larger two- and three-bedroom family layouts.</p>
+<p>Residents arrange community move-in or move-out permits through Dubai Properties&apos; community management before moving day, while we supply our trade licence, truck plate and crew names for the paperwork. Whether you are shifting a studio, one-bedroom, two-bedroom or three-bedroom flat, arriving early secures the closest permitted loading bay before shared resident parking fills up and keeps your move comfortably inside the approved hours.</p>
+</>}>
 <CardGrid cols={3}>
 <Card heading="Move permits" tone="neutral" icon={FileCheck}>
 <p>Each Remraam building works with building and community management for move-ins and move-outs. You apply for the permit as tenant or owner, usually a few days before the move, and confirm the allowed time slot. Noble does not apply for you. We send our trade licence copy as soon as you book, and the truck plate and crew names in time for your application.</p>
@@ -316,6 +320,7 @@ cta={<CtaBar><strong>Send us your Remraam building, floor and move date.</strong
 <p>Licensed by Dubai Municipality, insured for cargo and transit on every move, and trusted with 2,500+ moves since 2018. Support answers 24 hours a day.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Looking at wider community coverage or transparent apartment rates? See our <Link href="/movers-and-packers-in-dubailand" className="link">movers and packers in Dubailand</Link>, <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> and <Link href="/affordable-movers-in-dubai" className="link">affordable movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Remraam customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Remraam"

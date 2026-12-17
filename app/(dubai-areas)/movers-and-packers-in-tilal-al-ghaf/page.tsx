@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-tilal-al-ghaf",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves villas and townhouses in Tilal Al Ghaf, Majid Al Futtaim&apos;s lagoon community on Hessa Street, near Al Qudra Road. Many homes here are new, so most of our work is first moves into freshly handed-over houses: protecting new floors and glass, working around contractors and getting through the gate on the right day. You get one fixed written price after a free survey.</p>
-<p>Since 2018 Noble has completed more than 2,500 moves. We hold a 4.9 rating from over 700 reviews, are licensed by Dubai Municipality and include cargo and transit insurance on every move.</p>
+<p>Backed by a Dubai Municipality licence and cargo and transit insurance on every job, Noble has completed over 2,500 moves since 2018 and holds a 4.9 rating from 700+ reviews—bringing proven care to newly handed-over Tilal Al Ghaf homes.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="tilal-al-ghaf-at-a-glance-for-movers" heading="Tilal Al Ghaf at a glance for movers">
@@ -280,7 +281,7 @@ actions={<>
 <CtaBar><strong>Send us your Tilal Al Ghaf cluster, plot and move date.</strong> Call <a href="tel:+971524848007" className="link">+971 52 484 8007</a>, <a href="https://wa.me/971524848007?text=Hi%20Noble%20Movers%2C%20I%20need%20a%20moving%20quote." className="link">WhatsApp us</a> or email <a href="mailto:noblemoversandpackers@gmail.com" className="link">noblemoversandpackers@gmail.com</a>. We answer 24 hours a day.</CtaBar>
 </SplitRow>
 <Band id="what-does-a-move-in-tilal-al-ghaf-cost" heading="What does a move in Tilal Al Ghaf cost?" intro={<>
-<p>Villas and townhouses are priced after a free survey, in person or by video, and you get one fixed written price. It includes packing materials, crew, truck, dismantling and reassembly. For apartments elsewhere in Dubai, our prices start from AED 550 for a studio, AED 800 for one bedroom, AED 1,350 for two bedrooms and AED 1,550 for three bedrooms.</p>
+<p>Every Tilal Al Ghaf townhouse and villa is quoted in writing after a free on-site or video survey, with one fixed figure and no hidden extras. That covers packing materials, crew, 3-ton trucks, dismantling and reassembly. For apartments elsewhere in Dubai, our prices start from AED 550 for a studio, AED 800 for one bedroom, AED 1,350 for two bedrooms and AED 1,550 for three bedrooms.</p>
 <p>The price here is shaped by the size of the home, the number of truck loads, how far your old home is from Hessa Street, and how much setup work you add, such as curtains, TV mounting or flat-pack assembly.</p>
 </>} />
 <Band id="how-moving-day-runs-in-tilal-al-ghaf" tone="neutral" heading="How moving day runs in Tilal Al Ghaf" intro={<>
@@ -334,6 +335,7 @@ actions={<>
 <p>Since 2018 Noble has completed more than 2,500 moves and earned a 4.9 rating from 700+ reviews. We are licensed by Dubai Municipality, every move carries cargo and transit insurance, and support runs 24/7.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Moving to or from another community along the Hessa Street corridor? See our <Link href="/movers-and-packers-in-dubailand" className="link">movers and packers in Dubailand</Link> and <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Tilal Al Ghaf customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers in Tilal Al Ghaf"

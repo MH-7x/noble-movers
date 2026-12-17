@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, Prose, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -77,7 +78,7 @@ const schema = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Movers and Packers in JVC",
+          "name": "JVC",
           "item": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc"
         }
       ]
@@ -154,106 +155,70 @@ const schema = {
           "name": "How much does a move in JVC cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in JVC starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Low-rise buildings without a service lift take longer, so stairs are confirmed before the price is fixed. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Apartment moves in JVC start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Low-rise buildings without a service lift, multi-level townhouses and villas are confirmed after a free video or on-site survey, with one fixed written price."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-2",
-          "name": "How much notice do you need in JVC?",
+          "name": "Who issues the move-in or move-out permit in JVC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For most moves, three to five days. Same-day moves may be possible if access is available. Call +971 52 484 8007."
+            "text": "Although Nakheel is the master developer of Jumeirah Village Circle, most residential towers are managed by their own building management or owners' association, who issue the permit and assign lift slots. You apply directly as the resident, and Noble supplies our Dubai Municipality trade licence, truck plate and crew names to support your form."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-3",
-          "name": "Do you move on weekends?",
+          "name": "Can you move my JVC apartment if the building has no service lift?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, subject to the building’s rules and your permit."
+            "text": "Yes. Many mid-rise JVC buildings only have passenger lifts or require stair carries for large wardrobes and sofas. Tell us your floor number and lift size when you request a quote so we assign extra carriers, protect the lift cabin and include any stair work in your fixed written price."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-4",
-          "name": "Can you move me if my building has no service lift?",
+          "name": "How do you avoid delays around JVC's circular roads and similar building names?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We add carriers and protect the lift. Tell us the floor."
+            "text": "Send us your exact building name, district number and a Google Maps pin rather than just 'JVC'. We confirm the loading entrance and parking spot before dispatch so our 3-ton truck does not lose time looping through roundabouts or construction diversions."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-5",
-          "name": "Do you dismantle furniture?",
+          "name": "Are packing materials and furniture dismantling included in JVC apartment quotes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, beds, wardrobes, tables and wall units."
+            "text": "Yes. Every full home move quote in JVC includes cartons, bubble wrap, tape, wardrobe boxes and dismantling and reassembly of beds, wardrobes and dining tables, all listed clearly in writing so there are no day-of add-ons."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-6",
-          "name": "Is packing material included?",
+          "name": "How long does a JVC townhouse move take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the service. Ask for it to be listed in your quote."
+            "text": "A two-bedroom JVC townhouse with a garage typically takes one full working day including packing, while a three-bedroom townhouse with a roof terrace and storeroom may require a larger crew. We confirm crew count and finish time after a quick video walkthrough."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-7",
-          "name": "Do you charge extra for stairs?",
+          "name": "Can you handle same-day or month-end weekend moves in JVC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ask us. The quote should say how stairs are handled."
+            "text": "Month-end and weekend lift slots fill quickly in JVC, so booking three to five days ahead is safest. Same-day and urgent moves are available subject to availability and permits—call 052 4848007 with your building name and permit status."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-8",
-          "name": "Can you move a single sofa or bed?",
+          "name": "How can I verify Noble is licensed and insured for a JVC move?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Small moves are available."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-9",
-          "name": "What if my unit is not ready when the truck arrives?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We can hold your items on the truck for a short time. Waiting time may be charged, so confirm handover early."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-10",
-          "name": "Is my move insured?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-11",
-          "name": "Can you move me to another emirate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sharjah, Ajman, Abu Dhabi and beyond."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jvc#question-12",
-          "name": "How do I get a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your building name, floor, date and large items."
+            "text": "Noble Movers and Packers is licensed by Dubai Municipality, and every JVC move includes cargo and transit insurance, subject to policy terms. We share our trade licence copy and written policy terms before moving day."
           }
         }
       ]
@@ -331,7 +296,7 @@ actions={<>
 
 <ul role="list" className="grid grid-cols-1 gap-4">
 <IconRow heading="House and Apartment Shifting" icon={Building2} tone="white">
-<p>We handle studio, apartment and larger home moves in JVC. Our team wraps furniture, transports belongings and places boxes in the correct rooms. Explore our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link>.</p>
+<p>We handle studio, apartment and larger home moves in JVC. Our team wraps furniture, transports belongings and places boxes in the correct rooms. Explore our <Link href="/apartment-movers-in-dubai" className="link"><strong>apartment movers in Dubai</strong></Link> and <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link>.</p>
 </IconRow>
 <IconRow heading="Packing and Unpacking" icon={PackageOpen} tone="white">
 <p>Choose full packing or help with specific items, such as kitchenware and fragile belongings. We use cartons, protective wrapping and wardrobe boxes. Learn more about our <Link href="/house-movers-in-dubai" className="link"><strong>packing and unpacking services</strong></Link>.</p>
@@ -343,7 +308,7 @@ actions={<>
 <p>Moving one sofa, a washing machine or a bedroom’s belongings? We can help with smaller moves based on the items and access requirements. Contact our team to discuss your move.</p>
 </IconRow>
 <IconRow heading="Same-Day and Short-Notice Moves" icon={Clock} tone="white">
-<p>Need to move at short notice in JVC? Contact us to check availability. Same-day moves depend on crew availability and building access approval, so confirm these details before booking.</p>
+<p>Need to move at short notice in JVC? Same-day moves are available subject to availability and permits, so confirm your building access approval early and call 052 4848007 to check open slots.</p>
 <TableBox label="Same-Day and Short-Notice Moves">
 <table>
 <thead><tr><th scope="col"><strong>Note</strong>: Short on time? Call +971 52 484 8007. If the building can give access today, we tell you what we can do.</th></tr></thead>
@@ -356,7 +321,7 @@ actions={<>
 </ul>
 </SplitRow>
 <PriceBand id="how-much-do-movers-cost-in-jvc" heading="How much do movers cost in JVC?" intro={<>
-<p>JVC prices vary more than in any other part of Dubai because the market has so many small operators.</p>
+<p>JVC prices vary more than in any other part of Dubai because the market has so many small operators. See our <Link href="/affordable-movers-in-dubai" className="link">affordable movers in Dubai</Link> guide for how fixed written pricing works.</p>
 </>}
 table={<TableBox label="How much do movers cost in JVC?" dark price>
 <table>
@@ -376,7 +341,7 @@ side={<>
 <p>A full home move in JVC with Noble Movers and Packers starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. In JVC, the floor, whether the building has a service lift and how far the truck can park from the entrance change the time; townhouses and villas are priced after a free survey.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>All JVC apartment rates bundle boxes, wrapping, trained movers, a closed 3-ton truck and furniture dismantling and reassembly. Your confirmed figure reflects furniture volume, whether your block has a service lift or stair carry, and travel distance. JVC townhouses, edge-plot villas and offices are priced after a free video or on-site survey, locked into one written quote with no hidden surcharges.</p>
 </IconRow>
 <IconRow icon={Clock} tone="dark">
 <p>The lowest quotes often omit key items. Price depends on the size of the unit, floor, lift access, packing and dismantling, and distance.</p>
@@ -592,6 +557,7 @@ side={<>
 
 
 </Band>
+<ReviewsSection heading="What JVC customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in JVC"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -605,40 +571,28 @@ footer={<>
 </>}
 >
 <FaqItem question="How much does a move in JVC cost?" open>
-<p>A full home move in JVC starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Low-rise buildings without a service lift take longer, so stairs are confirmed before the price is fixed. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<p>Apartment moves in JVC start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Low-rise buildings without a service lift, multi-level townhouses and villas are confirmed after a free video or on-site survey, with one fixed written price.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need in JVC?">
-<p>For most moves, three to five days. Same-day moves may be possible if access is available. Call +971 52 484 8007.</p>
+<FaqItem question="Who issues the move-in or move-out permit in JVC?">
+<p>Although Nakheel is the master developer of Jumeirah Village Circle, most residential towers are managed by their own building management or owners&apos; association, who issue the permit and assign lift slots. You apply directly as the resident, and Noble supplies our Dubai Municipality trade licence, truck plate and crew names to support your form.</p>
 </FaqItem>
-<FaqItem question="Do you move on weekends?">
-<p>Yes, subject to the building’s rules and your permit.</p>
+<FaqItem question="Can you move my JVC apartment if the building has no service lift?">
+<p>Yes. Many mid-rise JVC buildings only have passenger lifts or require stair carries for large wardrobes and sofas. Tell us your floor number and lift size when you request a quote so we assign extra carriers, protect the lift cabin and include any stair work in your fixed written price.</p>
 </FaqItem>
-<FaqItem question="Can you move me if my building has no service lift?">
-<p>Yes. We add carriers and protect the lift. Tell us the floor.</p>
+<FaqItem question="How do you avoid delays around JVC's circular roads and similar building names?">
+<p>Send us your exact building name, district number and a Google Maps pin rather than just &apos;JVC&apos;. We confirm the loading entrance and parking spot before dispatch so our 3-ton truck does not lose time looping through roundabouts or construction diversions.</p>
 </FaqItem>
-<FaqItem question="Do you dismantle furniture?">
-<p>Yes, beds, wardrobes, tables and wall units.</p>
+<FaqItem question="Are packing materials and furniture dismantling included in JVC apartment quotes?">
+<p>Yes. Every full home move quote in JVC includes cartons, bubble wrap, tape, wardrobe boxes and dismantling and reassembly of beds, wardrobes and dining tables, all listed clearly in writing so there are no day-of add-ons.</p>
 </FaqItem>
-<FaqItem question="Is packing material included?">
-<p>It depends on the service. Ask for it to be listed in your quote.</p>
+<FaqItem question="How long does a JVC townhouse move take?">
+<p>A two-bedroom JVC townhouse with a garage typically takes one full working day including packing, while a three-bedroom townhouse with a roof terrace and storeroom may require a larger crew. We confirm crew count and finish time after a quick video walkthrough.</p>
 </FaqItem>
-<FaqItem question="Do you charge extra for stairs?">
-<p>Ask us. The quote should say how stairs are handled.</p>
+<FaqItem question="Can you handle same-day or month-end weekend moves in JVC?">
+<p>Month-end and weekend lift slots fill quickly in JVC, so booking three to five days ahead is safest. Same-day and urgent moves are available subject to availability and permits—call 052 4848007 with your building name and permit status.</p>
 </FaqItem>
-<FaqItem question="Can you move a single sofa or bed?">
-<p>Yes. Small moves are available.</p>
-</FaqItem>
-<FaqItem question="What if my unit is not ready when the truck arrives?">
-<p>We can hold your items on the truck for a short time. Waiting time may be charged, so confirm handover early.</p>
-</FaqItem>
-<FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="Can you move me to another emirate?">
-<p>Yes. Sharjah, Ajman, Abu Dhabi and beyond.</p>
-</FaqItem>
-<FaqItem question="How do I get a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your building name, floor, date and large items.</p>
+<FaqItem question="How can I verify Noble is licensed and insured for a JVC move?">
+<p>Noble Movers and Packers is licensed by Dubai Municipality, and every JVC move includes cargo and transit insurance, subject to policy terms. We share our trade licence copy and written policy terms before moving day.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

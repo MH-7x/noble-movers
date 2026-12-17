@@ -222,10 +222,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-al-ain#question-10",
-          "name": "Which payment methods do you accept?",
+          "name": "How long is the drive for a move between Al Ain and Dubai or Abu Dhabi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "The journey from Al Ain to Dubai along the E66 or to Abu Dhabi along the E22 takes roughly 90 minutes to two hours each way. We schedule an early start so packing, loading, highway transport and unloading finish within one continuous day for most apartments and smaller homes, while larger multi-bedroom villas in areas such as Al Jimi, Zakher or Al Towayya are planned over two days where needed."
           }
         }
       ]
@@ -323,7 +323,7 @@ table={<>
 </TableBox>
 <div className="mt-5 space-y-3">
 <p>For an initial budgeting reference, the following are Noble Movers and Packers starting prices for a full home move within Dubai. Al Ain moves add travel distance and are quoted separately. <Link href="/contact-us" className="link">Contact us</Link> for a price based on your Al Ain move.</p>
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Quoted rates cover the crew, covered truck, packing supplies, and dismantling and rebuilding of standard furniture. Final Al Ain pricing is determined by total furniture volume, loading access (stairs, lifts or compound driveways), and highway distance. Larger Al Ain villas and offices are confirmed after a complimentary visit or video walkthrough, giving you one written fixed figure with no hidden extras or surprise access charges.</p>
 </div>
 </>}
 side={<>
@@ -473,8 +473,8 @@ side={<>
 <FaqItem question="Can I book furniture moving without relocating my entire home?">
 <p>Contact us for a furniture-only quotation. Send the number of pieces, dimensions, photos if available, and both addresses so we can assess the crew, vehicle and handling requirements.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="How long is the drive for a move between Al Ain and Dubai or Abu Dhabi?">
+<p>The journey from Al Ain to Dubai along the E66 or to Abu Dhabi along the E22 takes roughly 90 minutes to two hours each way. We schedule an early start so packing, loading, highway transport and unloading finish within one continuous day for most apartments and smaller homes, while larger multi-bedroom villas in areas such as Al Jimi, Zakher or Al Towayya are planned over two days where needed.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

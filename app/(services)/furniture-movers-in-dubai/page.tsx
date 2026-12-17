@@ -9,7 +9,7 @@ import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
-import { Hero, Band, SplitRow, CardGrid, Card, CheckItem, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { Hero, Band, SplitRow, Prose, CardGrid, Card, CheckItem, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -232,10 +232,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/furniture-movers-in-dubai#question-11",
-          "name": "Which payment methods do you accept?",
+          "name": "Do you wrap and protect marble dining tables and glass cabinets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Yes. Marble tabletops, glass display cabinets and mirrored dressers are wrapped in layered bubble wrap, corrugated cardboard edge guards and padded moving blankets before being strapped upright inside our covered 3-ton trucks. Mention any heavy stone or glass pieces when requesting your quote so we bring extra padding and crew."
           }
         },
         {
@@ -409,7 +409,7 @@ side={<>
 <p>For customers moving furniture as part of a larger property relocation, these are Noble Movers and Packers starting prices for a full home move:</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>*Starting prices for full home moves, not furniture-only rates. Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>*Indicative starting rates for complete home moves rather than single-item furniture collections. Full-home quotes cover wrapping supplies, crew, a covered 3-ton truck, and furniture dismantling and reassembly, adjusted for volume, lift access and distance. Villas and offices are quoted in writing after a free in-person or video survey with no hidden access fees.</p>
 </IconRow>
 <IconRow heading="Factors That Affect Furniture Moving Costs" icon={ReceiptText} tone="dark">
 <ul>
@@ -526,6 +526,11 @@ side={<>
 </CardGrid>
 
 </Band>
+<Band id="popular-furniture-delivery-areas-and-services" heading="Popular Dubai Areas for Furniture Pickup and Delivery">
+<Prose>
+<p>Our furniture moving crews collect and deliver single pieces and full room sets daily across <Link href="/movers-and-packers-in-dubai-marina" className="link">Dubai Marina</Link>, <Link href="/movers-and-packers-in-downtown-dubai" className="link">Downtown Dubai</Link> and <Link href="/movers-and-packers-in-jumeirah" className="link">Jumeirah</Link>. If you are relocating an entire property rather than selected furniture, see our <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> or <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages.</p>
+</Prose>
+</Band>
 <FaqAccordion heading="Frequently Asked Questions About Furniture Moving in Dubai">
 <FaqItem question="Can I hire movers for just one piece of furniture in Dubai?" open>
 <p>Yes. You can book a furniture-only move for one item or a small collection. Tell us if the item needs dismantling, delivery upstairs or assembly at the destination.</p>
@@ -557,8 +562,8 @@ side={<>
 <FaqItem question="What should I do before the furniture movers arrive?">
 <p>Empty drawers and cabinets, remove personal belongings, share information about existing damage and confirm property access arrangements. Leave the agreed dismantling and protective packing to our crew.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="Do you wrap and protect marble dining tables and glass cabinets?">
+<p>Yes. Marble tabletops, glass display cabinets and mirrored dressers are wrapped in layered bubble wrap, corrugated cardboard edge guards and padded moving blankets before being strapped upright inside our covered 3-ton trucks. Mention any heavy stone or glass pieces when requesting your quote so we bring extra padding and crew.</p>
 </FaqItem>
 <FaqItem question="Can I get a furniture moving price from photos?">
 <p>Yes. Send photos of the items, rough sizes and both addresses on WhatsApp, and tell us the floor and whether there is a lift. For most single items and small loads we can give you a fixed price without a visit.</p>

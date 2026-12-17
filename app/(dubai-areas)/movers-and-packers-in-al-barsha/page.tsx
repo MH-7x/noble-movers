@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -151,100 +152,73 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-1",
-          "name": "How much does a move in Al Barsha cost?",
+          "name": "How much does a move in Al Barsha cost, and how do I get a fixed quote?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Al Barsha starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Barsha 1, 2 and 3 villas and Barsha Heights offices are confirmed after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Apartment moves in Barsha South and Barsha Heights start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, covering packing materials, crew, a 3-ton truck, dismantling and reassembly. Call or WhatsApp 052 4848007 with your Barsha zone, home size and date for a written fixed quote."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-2",
-          "name": "How much notice do you need for a villa move?",
+          "name": "How do you quote for a Barsha 1, 2 or 3 villa with a garden and maid's room?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "One to two weeks for a survey and quote. Call +971 52 484 8007 to check availability."
+            "text": "Every Al Barsha villa is quoted after a free in-person or video survey so we can count the maid's room, garage, storeroom and outdoor furniture accurately. That gives you one fixed written price with the right crew size and truck capacity on the day."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-3",
-          "name": "Do you move on Fridays and Saturdays?",
+          "name": "What building permits and lift bookings do Barsha South and Barsha Heights towers require?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if the building or community allows it."
+            "text": "Most apartment towers require a move-in or move-out permit from building management, copies of your Emirates ID and Ejari, and a reserved service lift slot. You arrange the permit with your landlord or management office, and we send our trade licence, truck plate and crew names to support your application."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-4",
-          "name": "Do you dismantle outdoor furniture?",
+          "name": "How do you avoid Mall of the Emirates traffic on moving day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, including play sets and sheds where it is safe."
+            "text": "For homes near Mall of the Emirates and along Al Barsha's main streets, we schedule early-morning or weekday mid-morning loading after the school run, and route trucks away from the mall approaches. Where side streets are tight, we plan the turning access in advance."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-5",
-          "name": "Can you take down curtains and lights?",
+          "name": "Do you dismantle outdoor furniture, sheds and play sets in Al Barsha villas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, on request."
+            "text": "Yes. We dismantle and wrap garden dining sets, outdoor sofas, trampolines, children's play equipment and sheds where it is safe to do so, and reassemble them at your new home. Mention these during the survey so we allow the right tools and space."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-6",
-          "name": "Is packing included?",
+          "name": "Can you move an office in Barsha Heights after working hours or on weekends?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the service. Ask for it in the quote."
+            "text": "Yes. We relocate small offices, clinics and studios in Barsha Heights (TECOM) during evenings or weekends where your tower permits after-hours access. Workstations and IT cables are labelled so your team can get back to work quickly."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-7",
-          "name": "Can you move me from Al Barsha to Abu Dhabi or Sharjah?",
+          "name": "Are Al Barsha villa and apartment moves covered by transit insurance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Al Barsha home or office move includes cargo and transit insurance, subject to policy terms. We provide the policy details in writing with your quote."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-8",
-          "name": "Is my move insured?",
+          "name": "Can you handle a same-day or short-notice move in Al Barsha?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-9",
-          "name": "Do you move offices in Barsha Heights?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, small offices and studios."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-10",
-          "name": "Can you move only a few items?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barsha#question-11",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your area, home type, date and large items."
+            "text": "We can accommodate same-day and short-notice moves in Al Barsha, subject to availability and permits. For apartment towers in Barsha South or Barsha Heights, your building permit and service lift slot must be approved before the crew can start."
           }
         }
       ]
@@ -347,7 +321,7 @@ actions={<>
 
 <ul role="list" className="grid grid-cols-1 gap-4">
 <IconRow heading="Villa and Apartment Moving" icon={Building2} tone="white">
-<p>We handle moves from studios and apartments to large villas in Al Barsha. Our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> include furniture protection, loading and transportation.</p>
+<p>We handle moves across the whole district — from <Link href="/apartment-movers-in-dubai" className="link"><strong>apartment moves in Barsha South and Barsha Heights</strong></Link> to full <Link href="/villa-movers-in-dubai" className="link"><strong>villa relocations in Barsha 1, 2 and 3</strong></Link>. Our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> include furniture protection, loading and transportation.</p>
 </IconRow>
 <IconRow heading="Packing and Unpacking" icon={PackageOpen} tone="white">
 <p>We pack kitchens, wardrobes and fragile belongings using suitable protective materials. Choose our <Link href="/house-movers-in-dubai" className="link"><strong>packing and unpacking services in Dubai</strong></Link> for full or partial packing support.</p>
@@ -385,7 +359,7 @@ side={<>
 <p>A full home move in Al Barsha with Noble Movers and Packers starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Apartments in Barsha South and Barsha Heights follow these prices; villas in Barsha 1, 2 and 3 are priced after a free survey, because the garden, maid’s room and storeroom add volume.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Every Al Barsha apartment quote covers packing cartons, protective wrap, our crew, a closed 3-ton truck, and furniture dismantling and reassembly. Exact costs reflect your furniture volume, floor and lift access in Barsha South or Barsha Heights, and travel distance. For villas in Barsha 1, 2 and 3 or TECOM offices, we complete a free on-site or video survey first and confirm one fixed written figure with no surprise access fees.</p>
 </IconRow>
 <IconRow heading="What should the quote say?" icon={ReceiptText} tone="dark">
 <p>Crew size, truck size, time window, packing materials, dismantling, waiting time and extra charges. Ask if Salik is included, since many moves start or end on Sheikh Zayed Road. In Al Barsha, it should also state which Al Barsha you are moving in — Barsha 1, 2, or 3 villas, Barsha South apartments, or Barsha Heights towers and offices — because each needs a different crew, truck, and plan. It must state the floor, lift booking, and tight parking plan, especially near Mall of the Emirates, where traffic and building loading rules can lose hours. It must also count the maid’s room, garage, and storeroom, and state whether curtains, lights, and fixtures are taken down, and whether AC units, water heaters, and fittings are included or handled separately.</p>
@@ -473,7 +447,7 @@ side={<>
 
 <CardGrid cols={2}>
 <Card heading="How do we handle them?" tone="neutral" icon={CircleCheck}>
-<p>We ask about each room on the first call and add it to the estimate. On the day, we clear them in the same order as the rest of the house. Old items you no longer need can be left for disposal if you agree it beforehand. Ask about \[disposal service — add details\] so it is priced and planned, not improvised at the door.</p>
+<p>We ask about each room on the first call and add it to the estimate. On the day, we clear them in the same order as the rest of the house. Old items you no longer need can be left out of the load if you agree it beforehand, so everything is priced and planned rather than improvised at the door.</p>
 </Card>
 <Card heading="What about AC units, water heaters and fittings?" tone="neutral" icon={Sun}>
 <p>Split AC units and water heaters that belong to the landlord stay. Units you installed yourself are your responsibility to remove, and removal needs a technician. Tell us if any are on the list, and we can schedule the removal so it does not hold up the crew.</p>
@@ -597,6 +571,7 @@ side={<>
 
 
 </Band>
+<ReviewsSection heading="What Al Barsha customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Al Barsha"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -609,38 +584,29 @@ footer={<>
 </div>
 </>}
 >
-<FaqItem question="How much does a move in Al Barsha cost?" open>
-<p>A full home move in Al Barsha starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Barsha 1, 2 and 3 villas and Barsha Heights offices are confirmed after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<FaqItem question="How much does a move in Al Barsha cost, and how do I get a fixed quote?" open>
+<p>Apartment moves in Barsha South and Barsha Heights start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, covering packing materials, crew, a 3-ton truck, dismantling and reassembly. Call or WhatsApp 052 4848007 with your Barsha zone, home size and date for a written fixed quote.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need for a villa move?">
-<p>One to two weeks for a survey and quote. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="How do you quote for a Barsha 1, 2 or 3 villa with a garden and maid's room?">
+<p>Every Al Barsha villa is quoted after a free in-person or video survey so we can count the maid&apos;s room, garage, storeroom and outdoor furniture accurately. That gives you one fixed written price with the right crew size and truck capacity on the day.</p>
 </FaqItem>
-<FaqItem question="Do you move on Fridays and Saturdays?">
-<p>Yes, if the building or community allows it.</p>
+<FaqItem question="What building permits and lift bookings do Barsha South and Barsha Heights towers require?">
+<p>Most apartment towers require a move-in or move-out permit from building management, copies of your Emirates ID and Ejari, and a reserved service lift slot. You arrange the permit with your landlord or management office, and we send our trade licence, truck plate and crew names to support your application.</p>
 </FaqItem>
-<FaqItem question="Do you dismantle outdoor furniture?">
-<p>Yes, including play sets and sheds where it is safe.</p>
+<FaqItem question="How do you avoid Mall of the Emirates traffic on moving day?">
+<p>For homes near Mall of the Emirates and along Al Barsha&apos;s main streets, we schedule early-morning or weekday mid-morning loading after the school run, and route trucks away from the mall approaches. Where side streets are tight, we plan the turning access in advance.</p>
 </FaqItem>
-<FaqItem question="Can you take down curtains and lights?">
-<p>Yes, on request.</p>
+<FaqItem question="Do you dismantle outdoor furniture, sheds and play sets in Al Barsha villas?">
+<p>Yes. We dismantle and wrap garden dining sets, outdoor sofas, trampolines, children&apos;s play equipment and sheds where it is safe to do so, and reassemble them at your new home. Mention these during the survey so we allow the right tools and space.</p>
 </FaqItem>
-<FaqItem question="Is packing included?">
-<p>It depends on the service. Ask for it in the quote.</p>
+<FaqItem question="Can you move an office in Barsha Heights after working hours or on weekends?">
+<p>Yes. We relocate small offices, clinics and studios in Barsha Heights (TECOM) during evenings or weekends where your tower permits after-hours access. Workstations and IT cables are labelled so your team can get back to work quickly.</p>
 </FaqItem>
-<FaqItem question="Can you move me from Al Barsha to Abu Dhabi or Sharjah?">
-<p>Yes.</p>
+<FaqItem question="Are Al Barsha villa and apartment moves covered by transit insurance?">
+<p>Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Al Barsha home or office move includes cargo and transit insurance, subject to policy terms. We provide the policy details in writing with your quote.</p>
 </FaqItem>
-<FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="Do you move offices in Barsha Heights?">
-<p>Yes, small offices and studios.</p>
-</FaqItem>
-<FaqItem question="Can you move only a few items?">
-<p>Yes.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your area, home type, date and large items.</p>
+<FaqItem question="Can you handle a same-day or short-notice move in Al Barsha?">
+<p>We can accommodate same-day and short-notice moves in Al Barsha, subject to availability and permits. For apartment towers in Barsha South or Barsha Heights, your building permit and service lift slot must be approved before the crew can start.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

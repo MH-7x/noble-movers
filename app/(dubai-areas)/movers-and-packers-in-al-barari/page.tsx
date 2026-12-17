@@ -143,6 +143,7 @@ const schema = {
           "@type": "PriceSpecification",
           minPrice: 550,
           priceCurrency: "AED",
+          valueAddedTaxIncluded: false,
         },
         description:
           "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
@@ -227,6 +228,8 @@ const schema = {
         },
         {
           "@type": "Question",
+          "@id":
+            "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-barari#question-6",
           name: "Do you move pianos in Al Barari?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -280,9 +283,10 @@ export default function MoversAndPackersInAlBarariPage() {
           and give you one fixed written price.
         </p>
         <p>
-          Noble has completed more than 2,500 moves since 2018, holds a 4.9
-          rating from over 700 reviews, is licensed by Dubai Municipality and
-          includes cargo and transit insurance on every move.
+          Since 2018, Noble has carried out over 2,500 moves across Dubai,
+          earning a 4.9 rating from more than 700 reviews, with a Dubai
+          Municipality licence and cargo and transit insurance included on every
+          Al Barari relocation.
         </p>
       </Hero>
       <TrustBarMarquee />
@@ -601,6 +605,14 @@ export default function MoversAndPackersInAlBarariPage() {
             </p>
           </Card>
         </CardGrid>
+        <p className="mt-8 text-base leading-relaxed">
+          Planning a large-estate relocation elsewhere in the emirate? Explore
+          our full{" "}
+          <Link href="/villa-movers-in-dubai" className="link">
+            villa movers in Dubai
+          </Link>{" "}
+          service for luxury packing, art crating and multi-load moves.
+        </p>
       </Band>
       <ReviewsSection heading="What Al Barari customers say about Noble Movers and Packers" />
       <FaqAccordion

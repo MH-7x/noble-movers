@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-production-city",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves apartments and offices in Dubai Production City, the area most people still call IMPZ (International Media Production Zone), between Sports City, Motor City and Al Barsha South. It mixes residential towers with offices and studios for media and production businesses. A family moving into a flat and a company relocating its studio need very different plans, so we start by asking which one you are.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Trusted for over 2,500 moves since 2018 with a 4.9 rating from 700+ reviews, Noble is licensed by Dubai Municipality and includes cargo and transit insurance on every residential and commercial move in IMPZ.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="dubai-production-city-at-a-glance-for-movers" heading="Dubai Production City at a glance for movers">
@@ -310,6 +311,7 @@ side={<>
 <p>Urgent moves in IMPZ are possible, subject to availability and permits. Call at any hour and we will tell you plainly what can be arranged.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Compare what is included for homes and workspaces on our <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> and <Link href="/office-movers-in-dubai" className="link">office movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Dubai Production City customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Dubai Production City"

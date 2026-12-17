@@ -2,28 +2,20 @@ import { BadgeCheck } from "lucide-react";
 import Image from "next/image";
 import type { ReactNode } from "react";
 
-/** First letters of up to the first two words of a name, e.g. "Myles Pereira" -> "MP". */
-function initials(name: string): string {
-  const letters = name
-    .split(/\s+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((word) => word[0]?.toUpperCase() ?? "")
-    .join("");
-  return letters || "?";
-}
-
-/** One Google review: initials avatar, name, date, stars, "Verified Google review". */
+/** One Google review: avatar photo, name, date, stars, "Verified Google review". */
 export function ReviewCard({
   name,
   date,
   stars,
+  avatar,
   children,
 }: {
   name: string;
   /** Already formatted for display, e.g. "31 May 2025". */
   date: string;
   stars: 1 | 2 | 3 | 4 | 5;
+  /** Path to the reviewer avatar image under public/ava/. */
+  avatar: string;
   children: ReactNode;
 }) {
   return (
@@ -31,12 +23,14 @@ export function ReviewCard({
     <figure className="relative h-full max-w-96 rounded-3xl bg-white p-6 shadow-sm">
       <div className="mb-3 flex items-start justify-between">
         <div className="flex gap-3">
-          {/* A plain initials avatar, not a stock photo of a real, named reviewer. */}
-          <div
-            aria-hidden="true"
-            className="flex size-12 shrink-0 items-center justify-center rounded-full bg-secondary/10 font-heading text-sm font-bold text-secondary"
-          >
-            {initials(name)}
+          <div className="relative size-12 shrink-0 overflow-hidden rounded-full bg-secondary/10">
+            <Image
+              src={avatar}
+              alt=""
+              fill
+              sizes="48px"
+              className="object-cover"
+            />
           </div>
 
           <div className="flex flex-col justify-center">

@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -77,7 +78,7 @@ const schema = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Movers and Packers in Downtown Dubai",
+          "name": "Downtown Dubai",
           "item": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai"
         }
       ]
@@ -154,34 +155,34 @@ const schema = {
           "name": "How much does a move in Downtown Dubai cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Downtown Dubai starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Art, chandeliers and other high-value pieces are added after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Studio apartment moves in Downtown Dubai start from AED 550, 1-bedroom flats from AED 800, 2-bedroom flats from AED 1,350 and 3-bedroom apartments from AED 1,550, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Penthouses, Old Town residences with long carries, offices and homes with fine art or chandeliers receive one fixed written quote after a free video or on-site survey."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-2",
-          "name": "How much notice do you need for a Downtown move?",
+          "name": "How do I get an Emaar move-in permit for a Downtown Dubai tower?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At least a week, to allow for permits and lift booking. Call +971 52 484 8007 to check availability."
+            "text": "You apply directly as the tenant or owner through the Emaar One app or Sakani portal, attaching your Ejari or title deed, Emirates ID and passport copies. Noble does not submit permits on your behalf, but we send our Dubai Municipality trade licence, truck plate and crew names promptly so your application is not held up."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-3",
-          "name": "Do you help with the move-In permit?",
+          "name": "Can you move my Downtown apartment on New Year's Eve or a Dubai Mall event day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You apply as the resident. We tell you what to request and provide crew details if needed."
+            "text": "Road closures around Mohammed Bin Rashid Boulevard, Burj Khalifa and Dubai Mall often prevent 3-ton trucks from reaching tower loading bays during major events. Tell us your preferred date early so we can check event closures and schedule an early morning slot or an alternative day."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-4",
-          "name": "Can you move artwork?",
+          "name": "How is moving in Old Town different from a Burj Boulevard high-rise?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Wrapping and crating options are available."
+            "text": "Old Town blocks are low-rise with pedestrian alleys, staircases and narrower doorways where a large truck cannot park at the entrance. We measure oversized sofas and wardrobes beforehand, plan dismantling and add crew for the longer carry, whereas Boulevard towers focus on service-lift windows and basement dock height."
           }
         },
         {
@@ -190,70 +191,34 @@ const schema = {
           "name": "Can you move a piano?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, after a survey."
+            "text": "No. Noble does not move pianos. Book a specialist piano mover for the piano, and tell us their date so we can plan our crew around it for the rest of your home."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-6",
-          "name": "Do you move in the evening?",
+          "name": "Do you pack artwork, marble tables and chandeliers in Downtown apartments?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depends on the building. We work inside the hours the building permits."
+            "text": "Yes. Mirrors, stone tops and framed artwork are wrapped with corner guards, heavy padding and upright protection, with custom crating arranged after a survey. Light fittings can be taken down and wrapped where safe, though hardwired chandeliers that require an electrician should be disconnected beforehand."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-7",
-          "name": "What if the lift is too small?",
+          "name": "Can you move a Downtown Dubai apartment in the evening or at short notice?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We measure and dismantle. For very large items we plan an alternative route where the building allows."
+            "text": "Evening and same-day moves are available subject to availability and permits, provided your tower management allows moving outside daytime hours and approves your lift booking in time. Call 052 4848007 with your tower name and permit status to check today's slots."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-8",
-          "name": "Do you dismantle chandeliers and light fittings?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We can remove and wrap light fittings where it is safe to do so. Tell us about any that need an electrician."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-9",
           "name": "Is my move insured?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-10",
-          "name": "Can you move only a few items?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Small moves and single items are available."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-11",
-          "name": "What happens if there is damage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Report it at handover. We note it with you and follow the claim procedure in your written terms."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-downtown-dubai#question-12",
-          "name": "How do I request a Downtown quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your building, floor, date and special items."
+            "text": "Noble Movers and Packers is licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy terms in writing before your Downtown Dubai move."
           }
         }
       ]
@@ -361,8 +326,8 @@ actions={<>
 <IconRow heading="Can you crate artwork and large pieces?" icon={ClipboardCheck} tone="white">
 <p>For large or particularly valuable pieces, we can arrange custom crating. Tell us about them on the first call so that we bring the right materials and plan the time.</p>
 </IconRow>
-<IconRow heading="How do you move a piano or a large safe?" icon={ShieldCheck} tone="white">
-<p>Heavy and awkward items need a survey first. We check the route, the floor load and the lift capacity, and we bring the right equipment and crew. This is priced separately because it needs specialist handling.</p>
+<IconRow heading="How do you move a large safe or heavy item?" icon={ShieldCheck} tone="white">
+<p>Heavy and awkward items such as large safes need a survey first so we can check the route, the floor load and the lift capacity, and bring the right equipment and crew. This is priced separately because it requires specialist handling. Noble does not move pianos—pianos require a specialist piano mover, and we can coordinate our schedule around theirs.</p>
 </IconRow>
 <IconRow heading="Do you inventory items?" icon={Users} tone="white">
 <p>For high-value moves, yes. We list items and their condition before loading and check them again at delivery. That gives you a record if a claim is needed.</p>
@@ -387,7 +352,7 @@ actions={<>
 <p>Beds, dining tables, desks and wall units may need dismantling before transport. Our <Link href="/furniture-movers-in-dubai" className="link"><strong>furniture moving services in Dubai</strong></Link> include support for handling larger furniture items.</p>
 </IconRow>
 <IconRow heading="Fine Art and Specialty Items" icon={Users} tone="neutral">
-<p>Mirrors, artwork, glassware, musical instruments and collectibles need suitable protection during a move. We use appropriate wrapping and crating based on each item’s handling requirements.</p>
+<p>Mirrors, artwork, glassware, chandeliers and collectibles need suitable protection during a move. We use appropriate wrapping and crating based on each item’s handling requirements.</p>
 </IconRow>
 <IconRow heading="Office and Home-Office Moves" icon={Truck} tone="neutral">
 <p>We relocate small offices and home offices, including desks, chairs, files and IT equipment. Our <Link href="/office-movers-in-dubai" className="link"><strong>office moving services in Dubai</strong></Link> can be planned around building access and permitted moving hours.</p>
@@ -419,7 +384,7 @@ side={<>
 <p>A full home move in Downtown Dubai with Noble Movers and Packers starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. High-value and fragile items such as art, mirrors, marble and glass tables need extra packing, which the survey adds to your fixed price.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Every Downtown quote bundles cartons, protective wrap, trained crew, our 3-ton truck, and furniture dismantling and reassembly. Final pricing reflects your inventory volume, service-lift booking window, carry distance and route. Penthouses, villas and Downtown offices are surveyed free in person or by video before we issue one written fixed rate with no surprise building surcharges.</p>
 </IconRow>
 <IconRow heading="What should the quote list?" icon={ReceiptText} tone="dark">
 <p>Crew, truck, time window, packing materials, dismantling, specialty items, insurance and waiting time. If the price is a single figure on WhatsApp, ask for the breakdown.</p>
@@ -456,7 +421,7 @@ side={<>
 
 <CardGrid cols={3}>
 <Card heading="Where does the truck stop?" tone="neutral" icon={Truck}>
-<p>Often not at the door. Some Old Town streets are pedestrian-first and a full-size truck cannot get close. We may use a smaller truck, or park on the nearest allowed road andcarry items the last stretch. That needs more crew and more time, and we say so in the quote instead of finding out on the day.</p>
+<p>Often not at the door. Some Old Town streets are pedestrian-first and a full-size truck cannot get close. We may use a smaller truck, or park on the nearest allowed road and carry items the last stretch. That needs more crew and more time, and we say so in the quote instead of finding out on the day.</p>
 </Card>
 <Card heading="What about stairs and narrow doors?" tone="neutral" icon={ClipboardCheck}>
 <p>Old Town apartments often have staircases rather than large service lifts, and doorways that are narrower than modern towers. Sofas and wardrobes are measured in advance. Anything that will not turn on a landing is dismantled or, for one-off pieces, planned for a different route.</p>
@@ -605,6 +570,7 @@ side={<>
 </IconRow>
 </ul>
 </SplitRow>
+<ReviewsSection heading="What Downtown Dubai customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Downtown Dubai"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -618,40 +584,28 @@ footer={<>
 </>}
 >
 <FaqItem question="How much does a move in Downtown Dubai cost?" open>
-<p>A full home move in Downtown Dubai starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Art, chandeliers and other high-value pieces are added after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<p>Studio apartment moves in Downtown Dubai start from AED 550, 1-bedroom flats from AED 800, 2-bedroom flats from AED 1,350 and 3-bedroom apartments from AED 1,550, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Penthouses, Old Town residences with long carries, offices and homes with fine art or chandeliers receive one fixed written quote after a free video or on-site survey.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need for a Downtown move?">
-<p>At least a week, to allow for permits and lift booking. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="How do I get an Emaar move-in permit for a Downtown Dubai tower?">
+<p>You apply directly as the tenant or owner through the Emaar One app or Sakani portal, attaching your Ejari or title deed, Emirates ID and passport copies. Noble does not submit permits on your behalf, but we send our Dubai Municipality trade licence, truck plate and crew names promptly so your application is not held up.</p>
 </FaqItem>
-<FaqItem question="Do you help with the move-In permit?">
-<p>You apply as the resident. We tell you what to request and provide crew details if needed.</p>
+<FaqItem question="Can you move my Downtown apartment on New Year's Eve or a Dubai Mall event day?">
+<p>Road closures around Mohammed Bin Rashid Boulevard, Burj Khalifa and Dubai Mall often prevent 3-ton trucks from reaching tower loading bays during major events. Tell us your preferred date early so we can check event closures and schedule an early morning slot or an alternative day.</p>
 </FaqItem>
-<FaqItem question="Can you move artwork?">
-<p>Yes. Wrapping and crating options are available.</p>
+<FaqItem question="How is moving in Old Town different from a Burj Boulevard high-rise?">
+<p>Old Town blocks are low-rise with pedestrian alleys, staircases and narrower doorways where a large truck cannot park at the entrance. We measure oversized sofas and wardrobes beforehand, plan dismantling and add crew for the longer carry, whereas Boulevard towers focus on service-lift windows and basement dock height.</p>
 </FaqItem>
 <FaqItem question="Can you move a piano?">
-<p>Yes, after a survey.</p>
+<p>No. Noble does not move pianos. Book a specialist piano mover for the piano, and tell us their date so we can plan our crew around it for the rest of your home.</p>
 </FaqItem>
-<FaqItem question="Do you move in the evening?">
-<p>Depends on the building. We work inside the hours the building permits.</p>
+<FaqItem question="Do you pack artwork, marble tables and chandeliers in Downtown apartments?">
+<p>Yes. Mirrors, stone tops and framed artwork are wrapped with corner guards, heavy padding and upright protection, with custom crating arranged after a survey. Light fittings can be taken down and wrapped where safe, though hardwired chandeliers that require an electrician should be disconnected beforehand.</p>
 </FaqItem>
-<FaqItem question="What if the lift is too small?">
-<p>We measure and dismantle. For very large items we plan an alternative route where the building allows.</p>
-</FaqItem>
-<FaqItem question="Do you dismantle chandeliers and light fittings?">
-<p>We can remove and wrap light fittings where it is safe to do so. Tell us about any that need an electrician.</p>
+<FaqItem question="Can you move a Downtown Dubai apartment in the evening or at short notice?">
+<p>Evening and same-day moves are available subject to availability and permits, provided your tower management allows moving outside daytime hours and approves your lift booking in time. Call 052 4848007 with your tower name and permit status to check today&apos;s slots.</p>
 </FaqItem>
 <FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="Can you move only a few items?">
-<p>Yes. Small moves and single items are available.</p>
-</FaqItem>
-<FaqItem question="What happens if there is damage?">
-<p>Report it at handover. We note it with you and follow the claim procedure in your written terms.</p>
-</FaqItem>
-<FaqItem question="How do I request a Downtown quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your building, floor, date and special items.</p>
+<p>Noble Movers and Packers is licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy terms in writing before your Downtown Dubai move.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

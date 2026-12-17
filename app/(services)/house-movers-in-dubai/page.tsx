@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { SiteImage } from "@/components/ui/site-image";
 import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
+import { QuoteV2 } from "@/components/quote/quote-v2";
 import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { ContactSection } from "@/components/contact/contact-section";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
@@ -182,7 +183,7 @@ const schema = {
           "name": "Can you disconnect and reconnect appliances and move specialist items?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Appliance services and specialist handling for pianos, safes, artwork and antiques can be arranged. Tell us about these items before the survey so their requirements are included in the quotation."
+            "text": "Yes. Appliance disconnection and reconnection plus careful handling for household safes, artwork and antiques can be arranged (pianos require a specialist piano mover). Tell us about these items before the survey so their requirements are included in the quotation."
           }
         },
         {
@@ -215,10 +216,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/house-movers-in-dubai#question-9",
-          "name": "Which payment methods do you accept?",
+          "name": "Do house and townhouse moves cost more than apartment moves?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Townhouses and family houses often carry more furniture across multiple floors, plus outdoor or storeroom items, so they usually require a larger crew and extra packing time compared with a standard flat. We price every house move after a free in-person or video survey and give you one fixed quote in writing."
           }
         }
       ]
@@ -269,7 +270,7 @@ aside={<HeroForm title="Get a Free Moving Quote"><QuoteForm buttonLabel="Get a F
 <p>We arrange disconnection, preparation, transportation and reconnection of suitable household appliances as agreed in your quote. Specialist electrical work requires appropriately qualified personnel.</p>
 </Card>
 <Card heading="Specialist Packing and Heavy Item Moving" tone="white" icon={Package}>
-<p>Our movers handle pianos, household safes, artwork, antiques and oversized furniture. We assess weight, dimensions, fragility and access beforehand to plan the appropriate handling and protection.</p>
+<p>Our movers handle household safes, artwork, antiques and oversized furniture, while pianos are referred to a specialist piano mover. We assess weight, dimensions, fragility and access beforehand to plan the appropriate handling and protection.</p>
 </Card>
 <Card heading="Secure Loading and Insured Transportation" tone="white" icon={ShieldCheck}>
 <p>Belongings are loaded under supervision into covered moving trucks. Cargo and transit insurance is included on all Noble Movers and Packers moves, subject to the applicable policy terms.</p>
@@ -285,7 +286,7 @@ aside={<HeroForm title="Get a Free Moving Quote"><QuoteForm buttonLabel="Get a F
 </>}>
 <CardGrid cols={3}>
 <Card heading="Apartment and Flat Relocation" tone="neutral" media={<SiteImage file="furniture-in-building-service-lift-noble-movers-and-packers.webp" alt="Noble Movers and Packers crew loading wrapped furniture into a padded building service lift" ratio="4/3" sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 92vw" />}>
-<p>From studios to larger flats, our <Link href="/apartment-movers-in-dubai" className="link">apartment moving service</Link>accounts for shared entrances, service lifts and restricted loading areas. We coordinate the move around your building&apos;s access arrangements.</p>
+<p>From studios to larger flats, our <Link href="/apartment-movers-in-dubai" className="link">apartment moving service</Link> accounts for shared entrances, service lifts and restricted loading areas. We coordinate the move around your building&apos;s access arrangements.</p>
 </Card>
 <Card heading="Villa Relocation" tone="neutral" media={<SiteImage file="villa-crew-packing-oversized-furniture-noble-movers-and-packers.webp" alt="Noble Movers and Packers crew packing oversized furniture and garden items for a villa move" ratio="4/3" sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 92vw" />}>
 <p>A villa move may involve furniture across several bedrooms, outdoor belongings and valuable pieces, all of which call for attention to detail. We plan the inventory and vehicle access around the property&apos;s layout and community requirements.</p>
@@ -310,7 +311,7 @@ aside={<HeroForm title="Get a Free Moving Quote"><QuoteForm buttonLabel="Get a F
 <tr><th scope="row">Fragile items</th><td>Glassware, crockery, mirrors, ceramics</td></tr>
 <tr><th scope="row">Personal belongings</th><td>Clothing, books, toys, bedding</td></tr>
 <tr><th scope="row">Artwork and antiques</th><td>Paintings, framed pieces, antique furniture</td></tr>
-<tr><th scope="row">Musical instruments</th><td>Pianos and instruments requiring special care</td></tr>
+<tr><th scope="row">Musical instruments</th><td>Guitars, keyboards and boxed instruments (pianos require a specialist piano mover)</td></tr>
 <tr><th scope="row">Heavy items</th><td>Household safes and oversized furniture</td></tr>
 </tbody>
 </table>
@@ -356,7 +357,7 @@ table={<>
 </table>
 </TableBox>
 <div className="mt-5 space-y-3">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Every quoted home move covers packing supplies, crew, a covered 3-ton truck, and furniture dismantling and reassembly. Your exact cost reflects household volume, stair or lift access and the route across Dubai. Full houses, villas and commercial spaces are quoted in writing after a free in-person or video survey, with no hidden extras or surprise access fees.</p>
 </div>
 </>}
 side={<>
@@ -365,7 +366,7 @@ side={<>
 <li>Household inventory and the distance between addresses.</li>
 <li>Packing materials, furniture dismantling and appliance services.</li>
 <li>Staircases, lift availability, parking and loading access.</li>
-<li>Specialist handling of pianos, safes, artwork or other heavy and delicate items.</li>
+<li>Careful handling of household safes, artwork, antiques or other heavy and delicate items (pianos require a specialist mover).</li>
 <li>Optional unpacking, handyman work and appliance disconnection.</li>
 </ul>
 </IconRow>
@@ -389,10 +390,10 @@ side={<>
 <p>With a 4.9-star rating from 700+ reviews, Noble Movers and Packers gives you a customer reputation to consider when choosing your movers.</p>
 </IconRow>
 <IconRow heading="Transparent and Affordable Moving Prices" icon={ReceiptText} tone="white">
-<p>Transparent pricing means you can compare the full scope, not just the initial figure. Our free survey and fixed quotation help you<Link href="/affordable-movers-in-dubai" className="link">budget for the agreed services</Link> before booking.</p>
+<p>Transparent pricing means you can compare the full scope, not just the initial figure. Our free survey and fixed quotation help you <Link href="/affordable-movers-in-dubai" className="link">budget for the agreed services</Link> before booking.</p>
 </IconRow>
 <IconRow heading="Professional Packing and Specialist Item Handling" icon={Package} tone="white">
-<p>You can arrange appliance services, piano moving, artwork protection and other specialist handling through the same house shifting company in Dubai.</p>
+<p>You can arrange appliance services, safe handling, artwork protection and other heavy-item care through the same house shifting company in Dubai (pianos require a specialist piano mover).</p>
 </IconRow>
 <IconRow heading="Local Expertise Across Dubai" icon={MapPin} tone="white">
 <p>Our moving plans account for building approvals, community access and seasonal heat precautions rather than treating every property alike.</p>
@@ -478,6 +479,15 @@ side={<>
 </CardGrid>
 
 </Band>
+<Band id="house-moving-communities-and-related-services" tone="neutral" heading="Family Neighbourhoods and Related Residential Services">
+<Prose>
+<p>Our house moving crews regularly relocate families across established Dubai neighbourhoods including <Link href="/movers-and-packers-in-mirdif" className="link">Mirdif</Link>, <Link href="/movers-and-packers-in-al-barsha" className="link">Al Barsha</Link>, <Link href="/movers-and-packers-in-deira" className="link">Deira</Link>, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link> and <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>. Moving out of a high-rise flat instead? Visit our <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> page, or explore our dedicated <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> service for multi-storey gated compounds.</p>
+</Prose>
+</Band>
+<QuoteV2
+heading="Request Your Free House Moving Survey"
+description={<>Share your property size, move date and both Dubai addresses. We&apos;ll arrange a free in-person or video survey and send one fixed, all-inclusive written quote backed by our 4.9★ rating across 700+ reviews.</>}
+/>
 <FaqAccordion heading="Frequently Asked Questions About House Moving in Dubai">
 <FaqItem question="How much do house movers in Dubai cost?" open>
 <p>A full home move starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment. Villas are priced after a free survey, in person or by video, with one fixed price in writing.</p>
@@ -492,7 +502,7 @@ side={<>
 <p>No. Noble Movers and Packers can provide professional packing and packing materials as part of your agreed moving service. Keep documents, keys and essentials accessible to you throughout moving day.</p>
 </FaqItem>
 <FaqItem question="Can you disconnect and reconnect appliances and move specialist items?">
-<p>Yes. Appliance services and specialist handling for pianos, safes, artwork and antiques can be arranged. Tell us about these items before the survey so their requirements are included in the quotation.</p>
+<p>Yes. Appliance disconnection and reconnection plus careful handling for household safes, artwork and antiques can be arranged (pianos require a specialist piano mover). Tell us about these items before the survey so their requirements are included in the quotation.</p>
 </FaqItem>
 <FaqItem question="Are my belongings insured during the house move?">
 <p>All Noble Movers and Packers moves include cargo and transit insurance. Ask our team to explain the applicable coverage, exclusions and claims procedure before booking, particularly for valuable or specialist items.</p>
@@ -503,8 +513,8 @@ side={<>
 <FaqItem question="What if my moving date changes or my new home is not ready?">
 <p><Link href="/contact-us" className="link">Contact our team</Link> as soon as your plans change. We can discuss rescheduling your move to the date your new property becomes available, subject to crew availability.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="Do house and townhouse moves cost more than apartment moves?">
+<p>Townhouses and family houses often carry more furniture across multiple floors, plus outdoor or storeroom items, so they usually require a larger crew and extra packing time compared with a standard flat. We price every house move after a free in-person or video survey and give you one fixed quote in writing.</p>
 </FaqItem>
 </FaqAccordion>
 <ContactSection id="contact-cta" heading="Get Your Free House Moving Quote" buttonLabel="WhatsApp Us">

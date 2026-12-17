@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-sports-city",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves apartments, villas and small offices in Dubai Sports City, the district on Sheikh Mohammed Bin Zayed Road (E311) between Motor City and Jumeirah Golf Estates. Most people here live in apartment towers, and those moves depend on lift slots and building permits. The gated villas of Victory Heights work differently, with community approval at the gate. We plan for the one you have and give you a fixed written price.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Since 2018, our Dubai Municipality-licensed crew has completed more than 2,500 moves with a 4.9 rating from 700+ reviews, and cargo and transit insurance is built into every Sports City and Victory Heights booking.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="dubai-sports-city-at-a-glance-for-movers" heading="Dubai Sports City at a glance for movers">

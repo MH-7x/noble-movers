@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arjan",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves apartments and furniture in Arjan, the dense block of residential towers between Al Barsha South and the Miracle Garden, also listed as Arjan Dubailand or Arjan City. In Arjan, the truck is rarely the problem. The building&apos;s move permit and the service lift slot decide how the day goes, so we plan around those first and give you a fixed price that includes packing materials, crew, truck, dismantling and reassembly.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>With more than 2,500 moves completed since 2018 and a 4.9 rating from over 700 reviews, our Dubai Municipality-licensed crew covers every Arjan apartment move with cargo and transit insurance.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="building-permits-and-service-lift-slots-in-arjan" heading="Building permits and service lift slots in Arjan" intro={<>
@@ -311,6 +312,7 @@ cta={<CtaBar><strong>Send us your building name, floor and move date.</strong> C
 <p>Noble holds a Dubai Municipality licence, insures every move for cargo and transit, and is rated 4.9 from 700+ reviews. Our team has handled 2,500+ moves since 2018 and answers day and night.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Moving elsewhere in the district or comparing options? See our <Link href="/movers-and-packers-in-dubailand" className="link">movers and packers in Dubailand</Link>, <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> and <Link href="/affordable-movers-in-dubai" className="link">affordable movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Arjan customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Arjan"

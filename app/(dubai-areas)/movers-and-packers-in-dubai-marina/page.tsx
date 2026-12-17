@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -77,7 +78,7 @@ const schema = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Movers and Packers in Dubai Marina",
+          "name": "Dubai Marina",
           "item": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina"
         }
       ]
@@ -154,106 +155,70 @@ const schema = {
           "name": "How much does a move in Dubai Marina cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Dubai Marina starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. High floors and towers with one shared lift take longer, so the floor and lift are confirmed before the price is fixed. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Apartment moves in Dubai Marina start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Penthouses, 4-bedroom units, offices and towers with one shared service lift are confirmed after a free video or on-site survey, with one fixed price in writing."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-2",
-          "name": "How much notice do you need for a Marina move?",
+          "name": "How do I book the service lift and move-in permit in a Dubai Marina tower?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For a standard move, three to seven days gives us time to plan the crew and lift booking. Same-day moves are possible when the building can issue the permit quickly. Call +971 52 484 8007 to check availability."
+            "text": "You request the permit and lift slot directly from your tower's building management or through the Emaar One app for Emaar-managed towers such as Marina Promenade and Marina Quays. Noble does not apply for permits on your behalf, but we send our Dubai Municipality trade licence, truck details and crew names as soon as you book."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-3",
-          "name": "Do you handle the move-in permit for me?",
+          "name": "How much notice do I need for a Dubai Marina move, and do you offer same-day slots?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The permit comes from the building or developer. We tell you what to request and when, and we give the crew details if the building asks for them."
+            "text": "Booking three to seven days ahead gives you the best choice of morning service-lift windows. Same-day and short-notice moves in Dubai Marina are available subject to availability and permits—call 052 4848007 before 10 am with your tower name and permit status."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-4",
-          "name": "Can you move me at night or on weekends?",
+          "name": "Can you move a Marina apartment on weekends or in the evening?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depends on the building. Many towers limit moves to daytime hours or specific days. We fit your slot to what the management allows."
+            "text": "We work 24/7, so we can match whatever moving hours your tower management permits. Many Dubai Marina buildings restrict moves to weekday daytime windows, so confirm your tower's allowed hours before booking."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-5",
-          "name": "Do you provide packing boxes?",
+          "name": "What happens if our furniture does not fit inside a narrow Dubai Marina lift?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Cartons, tape, bubble wrap and wardrobe boxes are available with packing services."
+            "text": "We dismantle beds, wardrobes, desks and dining tables before loading, label all hardware in sealed bags and reassemble everything in your new apartment. Tell us about oversized sofas or marble tops beforehand so we can measure against your tower's lift dimensions."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-6",
-          "name": "Will you dismantle and reassemble furniture?",
+          "name": "How do you protect lifts, lobbies and corridors in Marina towers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We dismantle beds, wardrobes and desks that will not fit the lift and reassemble them in the new unit."
+            "text": "Our crew installs floor runners, door-frame guards and corner protection, and works with the tower's padded service lift so walls and marble lobbies stay unmarked and your refundable building deposit stays intact."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-7",
-          "name": "What happens if the lift is delayed?",
+          "name": "Can you move a safe or heavy appliance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Waiting time is a real factor in the Marina. Ask us how waiting is treated in the quote. A written quote should say it."
+            "text": "Yes, we move safes and heavy appliances in Dubai Marina after a quick survey to check lift weight limits and doorway clearances. Noble does not move pianos—those require a specialist piano mover, and we can coordinate our schedule around theirs."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-8",
-          "name": "Can you move a piano, safe or heavy appliance?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Heavy items need a survey first. Tell us about them on the first call so we bring the right crew and equipment."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-9",
-          "name": "How do you protect the building during the move?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Lift pads, floor runners and door-frame protection, where the building requires it or where the item warrants it."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-10",
           "name": "Is my move insured?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy terms in writing before your move."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-11",
-          "name": "Can you move only part of my apartment?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Partial moves, single-item moves and small loads are available."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-marina#question-12",
-          "name": "How do I get a quote for a Dubai Marina move?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your tower, floor, move date and a list of large items. We send a written quote."
+            "text": "Noble Movers and Packers is licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy terms in writing before your Dubai Marina move."
           }
         }
       ]
@@ -306,7 +271,7 @@ actions={<>
 <p>Marina Road, Al Marsa Street and the roads behind the towers fill up at school run times and on Friday and weekend evenings. The Dubai Tram runs along the waterfront side, and Marina Walk is a walking zone, so trucks cannot cut through. Roads near JBR Walk and Marina Mall are busy on weekends. We aim to load in the quiet part of the morning and leave before the afternoon build-up.</p>
 </Card>
 <Card heading="Why are so many Marina moves short-notice?" tone="white" icon={Clock}>
-<p>Dubai Marina has a large rental and holiday-let population. Tenants move when a lease ends, a landlord sells, or a job changes. Owners who rent to short-stay guests need apartments cleared and refilled fast. That is why we keep same-day and next-day slots for Marina where a permit and lift can be arranged in time.</p>
+<p>Dubai Marina has a large rental and holiday-let population. Tenants move when a lease ends, a landlord sells, or a job changes. Owners who rent to short-stay guests need apartments cleared and refilled fast. That is why we offer same-day and next-day slots in Dubai Marina subject to availability and permits.</p>
 </Card>
 </CardGrid>
 </Band>
@@ -350,13 +315,13 @@ actions={<>
 <p>Our <Link href="/house-movers-in-dubai" className="link">packing and unpacking services</Link> in Dubai Marina cover full packing, partial packing and fragile items. We supply cartons, tape, protective wrap and wardrobe boxes. Kitchens usually take the longest, so we can pack them the day before and leave beds for moving day.</p>
 </IconRow>
 <IconRow heading="Furniture dismantling and reassembly" icon={Wrench} tone="white">
-<p>Beds, wardrobes, desks and wall units come apart so they fit into Marina lifts, which are often narrower than living-room furniture. We label and bag the hardware, and reassemble in the new unit.</p>
+<p>Beds, wardrobes, desks and wall units come apart so they fit into Marina lifts, which are often narrower than living-room furniture. Our <Link href="/furniture-movers-in-dubai" className="link">furniture movers in Dubai</Link> label and bag the hardware, and reassemble everything in the new unit.</p>
 </IconRow>
 <IconRow heading="Office and studio moves" icon={Building2} tone="white">
 <p>Marina has small offices, clinics and salons on the podium and ground levels of several towers. We move desks, files, IT and stock outside business hours when the building requires it.</p>
 </IconRow>
 <IconRow heading="Same-day and short-notice moves" icon={Clock} tone="white">
-<p>Available when the building can issue the permit and release the lift the same day. Call before 10 am if you want to be considered for a same-day slot.</p>
+<p>Available subject to availability and permits, when the building can issue the permit and release the lift the same day. Call 052 4848007 before 10 am if you want to be considered for a same-day slot.</p>
 <SiteImage file="dubai-marina-moving-permit-guide.webp" alt="Noble Movers and Packers crew handling lift booking and move-in permit in Dubai Marina" ratio="8/3" sizes="(min-width: 1024px) 640px, 100vw" />
 <Callout>
 <p><strong>Note:</strong> Need a same-day or next-day Marina move? Call +971 52 484 8007 and tell us the tower. We check lift and access availability before we confirm.</p>
@@ -407,10 +372,10 @@ table={<TableBox label="How much do movers cost in Dubai Marina?" dark price>
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Our Marina apartment pricing bundles boxes, wrap, movers, a closed 3-ton truck and furniture dismantling and reassembly. Your exact figure reflects total furniture volume, tower floor height, lift booking duration and travel distance. Marina podium offices, penthouses and nearby villas are surveyed free by video or visit so you receive one fixed written quote with no surprise access fees.</p>
 </IconRow>
 <IconRow heading="What should a Marina moving quote include?" icon={ReceiptText} tone="dark">
-<p>Ask any company for a written quote that lists the crew size, the truck size, the time window, packing materials, dismantling and reassembly, and any waiting charge if the lift is delayed. If the quote is one number on WhatsApp with no breakdown, you are exposed to add-ons on the day. Also ask whether Salik and parking charges are included. In Dubai Marina, it should also list the lift booking and move-in permit status, the loading bay or entrance, the paperwork the building needs, and any deposit or charge the building asks for — those must be known before the day, not discovered at the lobby. It must state whether the move is at night or on a weekend, whether packing boxes are included, and whether furniture that does not fit the lift is dismantled first. For a piano, safe, or heavy appliance, that item must be listed separately, with its handling quoted.</p>
+<p>Ask any company for a written quote that lists the crew size, the truck size, the time window, packing materials, dismantling and reassembly, and any waiting charge if the lift is delayed. If the quote is one number on WhatsApp with no breakdown, you are exposed to add-ons on the day. Also ask whether Salik and parking charges are included. In Dubai Marina, it should also list the lift booking and move-in permit status, the loading bay or entrance, the paperwork the building needs, and any deposit or charge the building asks for — those must be known before the day, not discovered at the lobby. It must state whether the move is at night or on a weekend, whether packing boxes are included, and whether furniture that does not fit the lift is dismantled first. For a safe or heavy appliance, that item must be listed separately after a survey, with its handling quoted; pianos are not moved by Noble and require a specialist piano mover.</p>
 </IconRow>
 <IconRow heading="Why do very cheap quotes fail in the Marina?" icon={ReceiptText} tone="dark">
 <p>Because the cost is in the waiting. A crew that turns up without a lift booking waits on the pavement, and a company that priced the job as a two-hour move ends up charging more or rushing. Rushed moves mean scratched lifts and damaged furniture. A slightly higher quote that includes the lift plan is usually cheaper by the end of the day. Five things a cheap quote often leaves out: the lift booking is missing, so the truck waits; the permit was never applied for; the truck cannot reach the entrance, or the loading bay is shared with deliveries and other moves; furniture does not fit the lift, so it must be dismantled or carried; and corridor and lift protection was never priced, so damage to the lift or corridors becomes a dispute. A quote that lists lift, permit, bay, protection, and furniture fit item by item is comparable; a quote that lists only a total is not. Short-notice moves are common in the Marina, but short notice does not remove the lift and permit — a same-day move is only possible when the building can issue the permit quickly.</p>
@@ -523,6 +488,7 @@ side={<>
 </IconRow>
 </ul>
 </SplitRow>
+<ReviewsSection heading="What Dubai Marina customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Dubai Marina"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -535,40 +501,28 @@ footer={<>
 </>}
 >
 <FaqItem question="How much does a move in Dubai Marina cost?" open>
-<p>A full home move in Dubai Marina starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. High floors and towers with one shared lift take longer, so the floor and lift are confirmed before the price is fixed. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<p>Apartment moves in Dubai Marina start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Penthouses, 4-bedroom units, offices and towers with one shared service lift are confirmed after a free video or on-site survey, with one fixed price in writing.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need for a Marina move?">
-<p>For a standard move, three to seven days gives us time to plan the crew and lift booking. Same-day moves are possible when the building can issue the permit quickly. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="How do I book the service lift and move-in permit in a Dubai Marina tower?">
+<p>You request the permit and lift slot directly from your tower&apos;s building management or through the Emaar One app for Emaar-managed towers such as Marina Promenade and Marina Quays. Noble does not apply for permits on your behalf, but we send our Dubai Municipality trade licence, truck details and crew names as soon as you book.</p>
 </FaqItem>
-<FaqItem question="Do you handle the move-in permit for me?">
-<p>The permit comes from the building or developer. We tell you what to request and when, and we give the crew details if the building asks for them.</p>
+<FaqItem question="How much notice do I need for a Dubai Marina move, and do you offer same-day slots?">
+<p>Booking three to seven days ahead gives you the best choice of morning service-lift windows. Same-day and short-notice moves in Dubai Marina are available subject to availability and permits—call 052 4848007 before 10 am with your tower name and permit status.</p>
 </FaqItem>
-<FaqItem question="Can you move me at night or on weekends?">
-<p>Depends on the building. Many towers limit moves to daytime hours or specific days. We fit your slot to what the management allows.</p>
+<FaqItem question="Can you move a Marina apartment on weekends or in the evening?">
+<p>We work 24/7, so we can match whatever moving hours your tower management permits. Many Dubai Marina buildings restrict moves to weekday daytime windows, so confirm your tower&apos;s allowed hours before booking.</p>
 </FaqItem>
-<FaqItem question="Do you provide packing boxes?">
-<p>Yes. Cartons, tape, bubble wrap and wardrobe boxes are available with packing services.</p>
+<FaqItem question="What happens if our furniture does not fit inside a narrow Dubai Marina lift?">
+<p>We dismantle beds, wardrobes, desks and dining tables before loading, label all hardware in sealed bags and reassemble everything in your new apartment. Tell us about oversized sofas or marble tops beforehand so we can measure against your tower&apos;s lift dimensions.</p>
 </FaqItem>
-<FaqItem question="Will you dismantle and reassemble furniture?">
-<p>Yes. We dismantle beds, wardrobes and desks that will not fit the lift and reassemble them in the new unit.</p>
+<FaqItem question="How do you protect lifts, lobbies and corridors in Marina towers?">
+<p>Our crew installs floor runners, door-frame guards and corner protection, and works with the tower&apos;s padded service lift so walls and marble lobbies stay unmarked and your refundable building deposit stays intact.</p>
 </FaqItem>
-<FaqItem question="What happens if the lift is delayed?">
-<p>Waiting time is a real factor in the Marina. Ask us how waiting is treated in the quote. A written quote should say it.</p>
-</FaqItem>
-<FaqItem question="Can you move a piano, safe or heavy appliance?">
-<p>Heavy items need a survey first. Tell us about them on the first call so we bring the right crew and equipment.</p>
-</FaqItem>
-<FaqItem question="How do you protect the building during the move?">
-<p>Lift pads, floor runners and door-frame protection, where the building requires it or where the item warrants it.</p>
+<FaqItem question="Can you move a safe or heavy appliance?">
+<p>Yes, we move safes and heavy appliances in Dubai Marina after a quick survey to check lift weight limits and doorway clearances. Noble does not move pianos—those require a specialist piano mover, and we can coordinate our schedule around theirs.</p>
 </FaqItem>
 <FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy terms in writing before your move.</p>
-</FaqItem>
-<FaqItem question="Can you move only part of my apartment?">
-<p>Yes. Partial moves, single-item moves and small loads are available.</p>
-</FaqItem>
-<FaqItem question="How do I get a quote for a Dubai Marina move?">
-<p>Call or WhatsApp +971 52 484 8007 with your tower, floor, move date and a list of large items. We send a written quote.</p>
+<p>Noble Movers and Packers is licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy terms in writing before your Dubai Marina move.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

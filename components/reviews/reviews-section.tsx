@@ -1,4 +1,4 @@
-import { Star } from "lucide-react";
+import { Info, Star } from "lucide-react";
 import type { ReactNode } from "react";
 
 import { ReviewCards } from "@/components/reviews/review-cards";
@@ -35,17 +35,69 @@ export function ReviewsSection({
           )}
         </h2>
         {children && <div className="mx-auto mt-5 max-w-3xl">{children}</div>}
-        <div className="mt-4 flex items-center justify-center gap-2">
-          <div className="flex gap-x-1">
-            <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
-            <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
-            <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
-            <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
-            <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+          <div className="flex items-center gap-2">
+            <div className="flex gap-x-1">
+              <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
+              <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
+              <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
+              <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
+              <Star aria-hidden="true" size={18} className="fill-[#fbbc04] text-[#fbbc04]" />
+            </div>
+            <span className="font-heading font-bold text-secondary">
+              {rating}
+            </span>
           </div>
-          <span className="font-heading font-bold text-secondary">
-            {rating}
-          </span>
+          <div className="group relative inline-flex">
+            <button
+              type="button"
+              aria-describedby="trustindex-tooltip"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-[4px] bg-[#146c43] px-2.5 py-1 text-[13px] leading-none font-bold text-white shadow-xs transition-colors hover:bg-[#115c39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#146c43]"
+            >
+              <span>Verified by Trustindex</span>
+              <Info aria-hidden="true" size={15} strokeWidth={2.25} className="shrink-0" />
+            </button>
+
+            <div
+              id="trustindex-tooltip"
+              role="tooltip"
+              className="pointer-events-none invisible absolute bottom-full left-1/2 z-30 w-72 max-w-[calc(100vw-2rem)] -translate-x-1/2 translate-y-1.5 pb-2.5 opacity-0 transition-all duration-200 ease-in group-focus-within:pointer-events-auto group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:pointer-events-auto group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:transition-none sm:right-0 sm:left-auto sm:w-80 sm:translate-x-0"
+            >
+              <div className="relative rounded-lg border border-secondary/80 bg-white p-3.5 text-left text-[13.5px] leading-snug text-secondary shadow-lg">
+                <p>
+                  Trustindex verified that these reviews were published on{" "}
+                  <span className="underline underline-offset-2">
+                    Noble Movers and Packers
+                  </span>
+                  &apos;s Google Business Profile.
+                </p>
+                <a
+                  href="https://www.trustindex.io/"
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="mt-1 inline-block underline underline-offset-2 transition-colors hover:text-primary-hover"
+                >
+                  Learn more
+                </a>
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="11"
+                  viewBox="0 0 18 11"
+                  fill="none"
+                  className="pointer-events-none absolute -bottom-[10px] left-1/2 -translate-x-1/2 sm:right-3 sm:left-auto sm:translate-x-0"
+                >
+                  <path d="M1 0L16 10V0H1Z" fill="white" />
+                  <path
+                    d="M1 0.5L16 10V0"
+                    stroke="currentColor"
+                    strokeWidth="1.2"
+                    className="text-secondary/80"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 

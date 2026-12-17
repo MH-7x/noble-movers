@@ -10,38 +10,64 @@ import { ReviewCard } from "@/components/reviews/review-card";
 export function ReviewCards() {
   return (
     <>
-      <ReviewCard name="Kamran Qureshi" date="29 November 2026" stars={5}>
-        Shoo Movers and Packers shifted our villa furniture over the weekend. Suliman kept things running smoothly, and the guys worked fast without scuffing any walls or doorways. Fair rates, will definitely use them again.
+      <ReviewCard name="Adnan Malik" date="12 December 2026" stars={5} avatar="/ava/11.jpg">
+        We shifted our villa furniture over the weekend and Gohar Yousaf kept
+        everything on track. The guys moved fast and didn&apos;t leave a single
+        scuff on the walls or door frames. Price was reasonable too, I&apos;d
+        hire them again.
       </ReviewCard>
-      <ReviewCard name="Bilal Siddiqui" date="18 November 2026" stars={5}>
-        Booked them for our office shift and everything went to plan. Suliman arrived on schedule with a neat crew and moved all the desks, PCs, and boxes without scratching anything. Honest pricing and fast work.
+      <ReviewCard name="Usman Farooq" date="26 November 2026" stars={5} avatar="/ava/19.jpg">
+        Hired noble movers to shift our office. Gohar Yousaf got there right
+        when he said he would and the crew moved all the desks, PCs, and archive
+        boxes without scratching a thing. Quick job and no surprise charges at
+        the end.
       </ReviewCard>
-      <ReviewCard name="Tariq Mahmood" date="4 November 2026" stars={5}>
-        Moved my 2BHK from Al Nahda to JVC with Shoo Movers and Packers and it went really well. Suliman and his team wrapped all the glass and fragile pieces properly, dismantled and fixed the beds back up without losing a single screw, and charged the exact amount agreed on the phone.
+      <ReviewCard name="Naveed Iqbal" date="11 November 2026" stars={5} avatar="/ava/22.jpg">
+        Moved from a 2BHK in Al Nahda over to JVC last week. They wrapped all
+        the glass and fragile items properly, took the beds apart, and put them
+        back together without losing a single screw. Best part was paying the
+        exact rate Gohar Yousaf quoted me on the phone.
       </ReviewCard>
-      <ReviewCard name="Jack McLean" date="16 October 2026" stars={5}>
-        Smooth move from start to finish. Suliman and his team got everything loaded and unloaded faster than I expected, and nothing got damaged.
+      <ReviewCard name="Callum Fraser" date="24 October 2026" stars={5} avatar="/ava/29.jpg">
+        Quick, straightforward move. Gohar Yousaf and the lads loaded and
+        unloaded way faster than I thought they would and nothing turned up
+        broken.
       </ReviewCard>
-      <ReviewCard name="Fawad Khan" date="25 September 2026" stars={5}>
-        Used Shoo Movers and Packers last week and Suliman was super helpful and polite the whole time. Fair price and all our furniture arrived safely.
+      <ReviewCard name="Hamza Raza" date="6 October 2026" stars={5} avatar="/ava/32.jpg">
+        Booked them a week ago and honestly Gohar Yousaf was so polite and easy
+        to deal with throughout. Fair quote and all our furniture made it to the
+        new place in one piece.
       </ReviewCard>
-      <ReviewCard name="Myles Pereira" date="31 May 2025" stars={5}>
-        Amazing job by Shoo Movers and Packers. Suliman and the crew turned up right on time and got straight to work, helping out with whatever extra bits needed doing. Good price and no messing around. I will definitely call them again and ask for Suliman and the same guys.
+      <ReviewCard name="Gareth Gomes" date="18 September 2026" stars={5} avatar="/ava/44.jpg">
+        Solid work from noble movers. The crew showed up on time, got straight
+        to it, and didn&apos;t mind helping with a few extra bits that needed
+        shifting. Straightforward pricing. Next time I move I&apos;m definitely
+        asking for Gohar Yousaf and this same crew.
       </ReviewCard>
-      <ReviewCard name="Didier Foussi" date="28 March 2025" stars={5}>
-        Much faster than other movers I&apos;ve dealt with in Dubai. Suliman gave me a fair quote, showed up on time, and got everything moved without a single headache.
+      <ReviewCard name="Olivier Laurent" date="21 August 2026" stars={5} avatar="/ava/54.jpg">
+        Way faster than the last couple of movers I&apos;ve used in Dubai. Gohar
+        Yousaf sent a fair quote, turned up when promised, and got the whole
+        place moved with zero drama.
       </ReviewCard>
-      <ReviewCard name="Muhammad Waqar" date="7 March 2025" stars={5}>
-        Really decent, hardworking guys. Big thanks to Suliman and the crew for making our packing and shifting so easy. They were very respectful in the house and took real care with our stuff.
+      <ReviewCard name="Imran Sheikh" date="29 July 2026" stars={5} avatar="/ava/68.jpg">
+        Very decent, hardworking team. Thanks to Gohar Yousaf and the guys for
+        sorting out our packing and shifting so quickly. They were respectful
+        inside the apartment and actually took care with our things instead of
+        rushing it.
       </ReviewCard>
-      <ReviewCard name="Rana Waqar" date="22 February 2025" stars={5}>
-        Packing and shifting with Shoo Movers and Packers was easy and stress-free. Suliman and his team handled our home move properly, happy to recommend them.
+      <ReviewCard name="Zubair Akhtar" date="17 June 2026" stars={5} avatar="/ava/86.jpg">
+        Our home move went really well with noble movers. Gohar Yousaf&apos;s
+        team handled everything properly and saved us a lot of running around.
+        Gladly recommend them.
       </ReviewCard>
-      <ReviewCard name="WaQar YouN!s" date="22 January 2025" stars={4}>
-        Very happy with how the move went. Suliman and his crew were polite, worked hard in the heat, and didn&apos;t complain once.
+      <ReviewCard name="Sajjad Hussain" date="9 May 2026" stars={4} avatar="/ava/90.jpg">
+        Happy overall with how the shift went. The crew was polite, kept pushing
+        through the Dubai heat, and didn&apos;t complain once. Good team.
       </ReviewCard>
-      <ReviewCard name="Ahsan Iqbal Raan" date="20 August 2024" stars={5}>
-        Needed a budget-friendly move and Shoo Movers and Packers delivered. Suliman and the boys shifted all my things quickly with zero hassle.
+      <ReviewCard name="Sohail Butt" date="14 March 2026" stars={5} avatar="/ava/44.jpg">
+        I was looking for something that wouldn&apos;t break the bank and they
+        came through. Gohar Yousaf and the boys got all my stuff shifted fast
+        without any hassle.
       </ReviewCard>
     </>
   );

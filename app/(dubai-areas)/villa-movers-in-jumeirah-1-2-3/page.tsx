@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/villa-movers-in-jumeirah-1-2-3",
@@ -193,6 +194,7 @@ const schema = {
         },
         {
           "@type": "Question",
+          "@id": "https://noblemoversandpackersdubai.ae/villa-movers-in-jumeirah-1-2-3#question-6",
           "name": "Do you move pianos in Jumeirah villas?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -218,7 +220,7 @@ actions={<>
 >
 <p>Noble Movers and Packers moves villas in Jumeirah 1, Jumeirah 2 and Jumeirah 3, the older beach-side neighbourhoods between Jumeirah Beach Road and Al Wasl Road, running south towards Umm Suqeim. Most villas here sit on open streets with no community gate, so the hard part of the move is outside the front wall: narrow lanes, parked cars and neighbours&apos; driveways. Inside, the homes are large and often hold art, antiques and outbuildings. We survey every villa first and give you one fixed written price.</p>
 <p>For apartment and general moves across the wider district, see our <Link href="/movers-and-packers-in-jumeirah" className="link">movers and packers in Jumeirah</Link> page. This page is about villas in J1, J2 and J3.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Across Jumeirah 1, 2 and 3, our Dubai Municipality-licensed crews bring the track record of 2,500+ moves since 2018, a 4.9 rating from over 700 reviews, and cargo and transit insurance included as standard.</p>
 </Hero>
 <TrustBarMarquee />
 <Band id="open-streets-narrow-lanes-and-parking" heading="Open streets, narrow lanes and parking" intro={<>
@@ -314,6 +316,7 @@ actions={<>
 <p>Noble is licensed by Dubai Municipality and covers each move with cargo and transit insurance. We have completed 2,500+ moves since 2018, hold a 4.9 rating from 700+ reviews and answer calls 24/7.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Looking for apartment moving along the coast or villa relocation anywhere else in the emirate? Visit our <Link href="/movers-and-packers-in-jumeirah" className="link">movers and packers in Jumeirah</Link> and <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Jumeirah 1, 2 and 3 customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about villa movers in Jumeirah"

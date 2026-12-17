@@ -224,10 +224,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/villa-movers-in-dubai#question-10",
-          "name": "Which payment methods do you accept?",
+          "name": "Is garden and outdoor furniture included in a villa move quote?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Yes. Outdoor dining sets, patio loungers, barbecues, planters and garden structures are all included in your fixed written villa quote once assessed during the free survey. Showing our surveyor the garden, garage and storeroom upfront ensures the right truck space and crew size are locked into one price."
           }
         }
       ]
@@ -272,7 +272,7 @@ description={<>As full-service villa movers and packers in Dubai, we handle your
 <p>Beds, wardrobes, dining tables, shelving units, and modular sofas are dismantled before transport and reassembled at the destination. All hardware (screws, bolts, brackets) is bagged and labelled per item so nothing gets mixed up or lost between rooms. If you need standalone <Link href="/furniture-movers-in-dubai" className="link">furniture moving in Dubai</Link>, we handle that too.</p>
 </Card>
 <Card heading="Luxury and high-value item handling" tone="white" media={<SiteImage file="custom-crating-for-chandelier-and-marble-table-noble-movers-and-packers.webp" alt="Noble Movers and Packers crew building a protective crate around a chandelier and marble table" ratio="4/3" sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 92vw" />}>
-<p>Chandeliers, marble-top tables, antiques, artwork, pianos, and safes need individual attention. For luxury villa movers in Dubai, this is the part that separates a careful operation from a rushed one. Specialty pieces are assessed during the on-site survey, and custom crating is arranged where standard packing will not do. If an item needs two people to lift and four hands to wrap, we plan for that.</p>
+<p>Chandeliers, marble-top tables, antiques, artwork and safes need individual attention (pianos require a specialist piano mover). For luxury villa movers in Dubai, this is the part that separates a careful operation from a rushed one. Specialty pieces are assessed during the on-site survey, and custom crating is arranged where standard packing will not do. If an item needs two people to lift and four hands to wrap, we plan for that.</p>
 </Card>
 <Card heading="Outdoor and garden items" tone="white" media={<SiteImage file="wrapped-garden-furniture-and-patio-sets-noble-movers-and-packers.webp" alt="Wrapped garden furniture, BBQ station and planters ready for a villa move" ratio="4/3" sizes="(min-width: 1024px) 380px, (min-width: 768px) 45vw, 92vw" />}>
 <p>Garden furniture, BBQ stations, large planters, pool equipment, and play structures are cleaned, wrapped, and loaded in sequence. These items are bulky and awkward to move, and they add real volume to a villa move that apartment movers do not usually deal with.</p>
@@ -354,7 +354,7 @@ table={<TableBox label="Villa moving cost in Dubai and what shapes your fixed qu
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Our residential rates cover cartons, protective wrapping, crew, covered 3-ton trucks, and full furniture dismantling and reassembly. Because villa layouts, storerooms and gardens vary widely, every villa and office relocation is quoted as one guaranteed written price after a free on-site or video survey — never with hidden fees or unexpected gate-access charges.</p>
 </IconRow>
 <IconRow heading="What affects your final villa quote" icon={ReceiptText} tone="dark">
 <p>Bedroom count is only a starting point. Five practical factors determine what your move takes:</p>
@@ -426,7 +426,7 @@ side={<>
 </CardGrid>
 </Band>
 <ReviewsSection>
-<p>Customer feedback is one of the most useful ways to judge a moving company before booking. Noble Movers and Packers holds a 4.9★ rating based on 700+ reviews and has completed 2,500+ successful moves since 2018.</p>
+<p>Homeowners across Dubai&apos;s gated communities rate Noble Movers and Packers 4.9★ from 700+ verified reviews, reflecting more than 2,500 careful relocations completed since 2018.</p>
 </ReviewsSection>
 <SplitRow id="villa-moving-checklist-before-during-and-after" tone="neutral" heading="Villa moving checklist — before, during, and after">
 
@@ -462,6 +462,11 @@ side={<>
 </IconRow>
 </ul>
 </SplitRow>
+<Band id="villa-communities-directory-links" heading="Dedicated Villa Moving Guides by Dubai Community">
+<Prose>
+<p>Explore our community-specific villa relocation pages for gated access timelines and local moving tips across <Link href="/movers-and-packers-in-arabian-ranches" className="link">Arabian Ranches</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link>, <Link href="/villa-movers-in-jumeirah-1-2-3" className="link">Jumeirah 1, 2 &amp; 3</Link>, <Link href="/movers-and-packers-in-dubai-hills-estate" className="link">Dubai Hills Estate</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link>, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link> and <Link href="/movers-and-packers-in-jumeirah-golf-estates" className="link">Jumeirah Golf Estates</Link>.</p>
+</Prose>
+</Band>
 <FaqAccordion heading="Frequently asked questions about villa movers and packers in Dubai">
 <FaqItem question="How much does it cost to move a villa in Dubai?" open>
 <p>Villa moves are priced after a free survey, in person or by video, because your price depends on item volume, packing requirements, distance, and community access. Noble Movers and Packers provides a fixed quote after a free on-site survey with no hidden fees.</p>
@@ -490,8 +495,8 @@ side={<>
 <FaqItem question="Do you move villas to other emirates?">
 <p>Yes. Noble Movers and Packers covers moves from Dubai to Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain, and Fujairah. Villa shifting between emirates follows the same process, with distance factored into the quote.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="Is garden and outdoor furniture included in a villa move quote?">
+<p>Yes. Outdoor dining sets, patio loungers, barbecues, planters and garden structures are all included in your fixed written villa quote once assessed during the free survey. Showing our surveyor the garden, garage and storeroom upfront ensures the right truck space and crew size are locked into one price.</p>
 </FaqItem>
 </FaqAccordion>
 <ContactSection id="contact-cta" heading="Get your free villa moving quote" buttonLabel="WhatsApp Us">

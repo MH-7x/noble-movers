@@ -213,10 +213,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-sharjah#question-9",
-          "name": "Which payment methods do you accept?",
+          "name": "How do you handle Sharjah-to-Dubai peak traffic on moving day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Commuter congestion on Al Ittihad Road (E11) and Sheikh Mohammed Bin Zayed Road (E311) can slow down midday crossings, so we schedule early-morning loading for Sharjah-to-Dubai and Dubai-to-Sharjah moves. Starting early keeps the crew on time for reserved service-lift slots in areas like Al Nahda, Al Majaz and Al Taawun, and lets most apartment moves finish within the same day."
           }
         }
       ]
@@ -295,7 +295,7 @@ table={<TableBox label="How Much Do Movers and Packers in Sharjah Cost?" dark pr
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges. For larger apartments, offices or a specific villa size, request a personalised quote.</p>
+<p>All quotes cover packing materials, our crew, a covered truck, and furniture dismantling and reassembly. What a Sharjah move costs comes down to the furniture load, lift or staircase access at each address, and the journey between properties. Villas and business premises are assessed through a free on-site or video survey, after which you receive one fixed written quote with no hidden extras or access charges. For larger flats, villas or offices, ask for a tailored estimate.</p>
 </IconRow>
 <IconRow heading="What Affects Your Moving Cost in Sharjah?" icon={ReceiptText} tone="dark">
 <p>Bedroom count is only a starting point. Two flats of the same size can require different crews if one has much more furniture or a longer carrying distance to the truck. Your quotation depends on:</p>
@@ -473,8 +473,8 @@ side={<>
 <FaqItem question="Do you charge more to move between Sharjah and Dubai?">
 <p>The price depends on the volume, the access at both buildings and the distance, not on which emirate you are in. A move between Sharjah and Dubai is quoted as one fixed price after a quick survey, with no charges added on the day. Timing matters most, because the roads between Sharjah and Dubai are slowest at rush hour, so we usually load early.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="How do you handle Sharjah-to-Dubai peak traffic on moving day?">
+<p>Commuter congestion on Al Ittihad Road (E11) and Sheikh Mohammed Bin Zayed Road (E311) can slow down midday crossings, so we schedule early-morning loading for Sharjah-to-Dubai and Dubai-to-Sharjah moves. Starting early keeps the crew on time for reserved service-lift slots in areas like Al Nahda, Al Majaz and Al Taawun, and lets most apartment moves finish within the same day.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-warqa",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers handles house shifting, villa moves and apartment moves in Al Warqa, the residential area south of Mirdif, bounded by Sheikh Mohammed Bin Zayed Road (E311) and Ras Al Khor Road (E44), sometimes written Al Warqaa. Al Warqa is mostly villas, with apartment buildings in its newer parts, and most people who search for movers here want a clear price first. Our apartment prices are fixed and published below, and villas get one fixed written price after a free survey.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Backed by a Dubai Municipality licence and cargo and transit insurance on every job, Noble has completed over 2,500 moves since 2018 and holds a 4.9 rating from more than 700 customer reviews.</p>
 </Hero>
 <TrustBarMarquee />
 <PriceBand id="house-shifting-in-al-warqa-fixed-prices" heading="House shifting in Al Warqa: fixed prices"

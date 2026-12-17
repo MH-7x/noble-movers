@@ -231,10 +231,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/office-movers-in-dubai#question-11",
-          "name": "Which payment methods do you accept?",
+          "name": "Can you complete an office move over the weekend to avoid downtime?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Yes. For most small and medium Dubai offices, we pack workstations on Friday afternoon, transport and reassemble furniture on Saturday, and leave Sunday for IT testing so your team starts Monday morning at full productivity. Weekend moves require prior building management approval at both commercial towers."
           }
         }
       ]
@@ -351,7 +351,7 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 </CardGrid>
 </Band>
 <ReviewsSection>
-<p>Customer feedback is one of the most useful ways to judge a moving company before booking. Noble Movers and Packers holds a 4.9★ rating based on 700+ reviews and has completed 2,500+ successful moves since 2018.</p>
+<p>Dubai companies choose Noble Movers and Packers for organised, low-downtime commercial moves — reflected in our 4.9★ rating from 700+ reviews and more than 2,500 completed relocations since 2018.</p>
 </ReviewsSection>
 <Band id="business-districts-and-free-zones-we-cover" tone="neutral" heading="Business districts and free zones we cover" intro={<>
 <p>We handle office relocations across every major business district in Dubai. Each area has its own building management rules, access procedures, and logistical quirks — and we know them from repeated experience.</p>
@@ -406,6 +406,11 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 </Card>
 </CardGrid>
 </Band>
+<Band id="commercial-districts-we-serve" heading="Office Moving Services by Dubai Business District">
+<Prose>
+<p>We run dedicated commercial moving teams across Dubai&apos;s key business hubs, including <Link href="/movers-and-packers-in-business-bay" className="link">Business Bay</Link>, <Link href="/movers-and-packers-in-al-quoz" className="link">Al Quoz</Link>, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link>, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link> and <Link href="/movers-and-packers-in-downtown-dubai" className="link">Downtown Dubai</Link>. Explore the district pages above for local tower access notes and scheduling tips.</p>
+</Prose>
+</Band>
 <FaqAccordion heading="Frequently asked questions about office moving in Dubai">
 <FaqItem question="How long does an office move take in Dubai?" open>
 <p>A small office (under 15 people) typically moves in one day. Medium offices (15–50 people) may take one to two days depending on IT complexity and building access hours. Large corporate relocations with 100+ staff are usually phased over a week or more, with departments moving in stages to maintain business continuity.</p>
@@ -437,8 +442,8 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 <FaqItem question="What should we do before the movers arrive?">
 <p>Have your staff back up their computers and clear personal items from desks. Provide us with a floor plan or seating chart for the new office. Confirm that NOCs and lift bookings are approved at both buildings (or let us handle that). Label any items that require special handling — fragile equipment, confidential boxes, items that should not be stacked.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="Can you complete an office move over the weekend to avoid downtime?">
+<p>Yes. For most small and medium Dubai offices, we pack workstations on Friday afternoon, transport and reassemble furniture on Saturday, and leave Sunday for IT testing so your team starts Monday morning at full productivity. Weekend moves require prior building management approval at both commercial towers.</p>
 </FaqItem>
 </FaqAccordion>
 <ContactSection id="contact-cta" heading="Get a free office moving survey" buttonLabel="WhatsApp Us">

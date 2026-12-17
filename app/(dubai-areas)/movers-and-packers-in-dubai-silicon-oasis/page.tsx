@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-silicon-oasis",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves apartments, villas and offices in Dubai Silicon Oasis, the free zone and residential community at the junction of Sheikh Mohammed Bin Zayed Road (E311) and Al Ain Road (E66). DSO is run by its own authority, and every building and villa cluster inside it sets its own move rules. We plan apartment, villa and office moves separately, because each one needs different paperwork and timing.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Licensed by Dubai Municipality with cargo and transit insurance on every relocation, Noble brings a track record of 2,500+ moves since 2018 and a 4.9 rating from more than 700 reviews to DSO homes and offices.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="dubai-silicon-oasis-at-a-glance-for-movers" heading="Dubai Silicon Oasis at a glance for movers">
@@ -315,6 +316,7 @@ side={<>
 <p>Dubai Municipality licensed, insured on every move and trusted with more than 2,500 moves since 2018. Rated 4.9 from 700+ reviews, with support 24/7.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">For full checklists and pricing breakdowns across Dubai, see our <Link href="/office-movers-in-dubai" className="link">office movers in Dubai</Link> and <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Dubai Silicon Oasis customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Dubai Silicon Oasis"

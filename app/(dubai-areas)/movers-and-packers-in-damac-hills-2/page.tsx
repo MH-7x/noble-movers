@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-damac-hills-2",
@@ -218,7 +219,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves townhouses and villas into, out of and within DAMAC Hills 2, the community off Al Qudra Road that many people still call Akoya Oxygen. Most moves here are decided by two things: the move permit from DAMAC&apos;s community team, and the distance from the rest of Dubai. We plan both before we quote. You get one fixed written price that covers packing materials, crew, truck, dismantling and reassembly.</p>
-<p>We have completed more than 2,500 moves since 2018, hold a 4.9 rating from over 700 reviews, are licensed by Dubai Municipality and carry cargo and transit insurance on every job.</p>
+<p>Our Dubai Municipality-licensed team has handled over 2,500 Dubai relocations since 2018, carries a 4.9 rating from more than 700 reviews, and protects every DAMAC Hills 2 move with cargo and transit insurance.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="damac-hills-2-at-a-glance-for-movers" heading="DAMAC Hills 2 at a glance for movers">
@@ -366,6 +367,7 @@ side={<>
 <p>Cargo and transit insurance covers your belongings on the road, subject to policy terms. Phone and WhatsApp support is open 24 hours, including the morning of the move.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Relocating to another community along Al Qudra Road or across the emirate? View our <Link href="/movers-and-packers-in-dubailand" className="link">movers and packers in Dubailand</Link> and <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages.</p>
 </Band>
 <Band id="how-should-you-get-ready-for-moving-day" tone="neutral" heading="How should you get ready for moving day?" intro={<>
 <p>Check that your permit date matches your booking, clear the kerb outside your unit if you can, and set aside the things you will need on the first night. Our <Link href="/blog/dubai-moving-checklist" className="link">Dubai moving checklist</Link> covers the rest, from DEWA to change of address.</p>

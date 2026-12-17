@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-palm-jumeirah",
@@ -193,6 +194,7 @@ const schema = {
         },
         {
           "@type": "Question",
+          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-palm-jumeirah#question-6",
           "name": "Do you move pianos on Palm Jumeirah?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -217,7 +219,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves villas and apartments on Palm Jumeirah: frond villas, Shoreline and trunk apartments, and the homes on the Crescent. The Palm has one main road on and off, a community-managed permit system and homes full of high-value furniture, so every move here is planned around access first. You get one fixed written price after a free survey.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Trusted across 2,500+ moves since 2018 with a 4.9 rating from over 700 reviews, Noble operates under a Dubai Municipality licence and includes cargo and transit insurance on every Palm Jumeirah relocation.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="frond-trunk-crescent-or-shoreline-four-different" heading="Frond, trunk, Crescent or Shoreline: four different moves">
@@ -306,7 +308,7 @@ table={<TableBox label="How much does a move on Palm Jumeirah cost?" dark price>
 </TableBox>}
 side={<>
 <IconRow icon={CircleCheck} tone="dark">
-<p>Apartment prices include packing materials, crew, truck, dismantling and reassembly. Villas are priced after a free survey, in person or by video, with one fixed written price. On the Palm, the price depends on the size of the villa, the number of crates, the carry through the plot, the number of truck loads and setup extras such as curtain hanging, TV mounting and AC disconnection.</p>
+<p>Apartment prices include packing materials, crew, truck, dismantling and reassembly. Frond villas and larger Palm residences are quoted in writing after a free on-site or video survey, with one fixed figure and no surprise add-ons. On the Palm, the price depends on the size of the villa, the number of crates, the carry through the plot, the number of truck loads and setup extras such as curtain hanging, TV mounting and AC disconnection.</p>
 </IconRow>
 </>} />
 <Band id="how-moving-day-runs-on-the-palm" heading="How moving day runs on the Palm" intro={<>
@@ -344,6 +346,7 @@ side={<>
 <p>One written price after a survey, a Dubai Municipality licence, cargo and transit insurance, and a 4.9 rating from 700+ reviews over 2,500+ moves since 2018.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Moving between the Palm and the mainland? Browse our <Link href="/movers-and-packers-in-jumeirah" className="link">movers and packers in Jumeirah</Link>, <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> and <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Palm Jumeirah customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers in Palm Jumeirah"

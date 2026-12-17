@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -151,100 +152,73 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-1",
-          "name": "How much does a move in Deira cost?",
+          "name": "How much does a home, shared-room or shop move in Deira cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Deira starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Floors and stairs are confirmed before the price is fixed, and shop moves are priced after a stock count. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Full apartment moves in Deira start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, including packing materials, crew, a 3-ton truck, dismantling and reassembly. Single-room moves are priced by item and floor, while shops, offices and villas in Hor Al Anz or Al Qusais receive one fixed written price after a free survey."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-2",
-          "name": "How much notice do you need?",
+          "name": "How do you handle stair carries in older Deira buildings without a service lift?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For small moves, one to three days. For shops and offices, one to two weeks. Call +971 52 484 8007 to check availability."
+            "text": "We check the floor count and stairwell width when quoting so we send enough carriers and dismantling tools from the start. Handrails, door frames and walls are padded, large wardrobes and beds are dismantled for tight landings, and heavy appliances are carried upright with straps."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-3",
-          "name": "Can you move on weekends and at night?",
+          "name": "How do your trucks access narrow streets and limited parking in Naif, Al Rigga and Al Sabkha?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, subject to building or street rules."
+            "text": "We ask for your building pin and nearest landmark before dispatch, plan arrival outside busy trading peaks, and position our closed 3-ton trucks in the closest legal loading bay or street zone. When carrying distance is longer, we add crew so loading stays on schedule."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-4",
-          "name": "Do you move furniture up and down stairs?",
+          "name": "Can you move a single room or just my belongings from a shared apartment in Deira?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Tell us the number of floors."
+            "text": "Yes. We regularly move individual tenants out of shared flats around Al Rigga, Salah Al Din and Al Muraqqabat without disturbing flatmates or shared furniture. Send us your item list and floor for a fixed price rather than an open-ended hourly rate."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-5",
-          "name": "Can you move a single item?",
+          "name": "Can you relocate a Deira shop or trading office overnight outside trading hours?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "Yes, where street access and building rules permit. Moving after closing or early in the morning lets us load shelving, display counters and labelled stock cartons before market foot traffic and delivery carts fill the street."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-6",
-          "name": "Do you dismantle furniture?",
+          "name": "How do I book a quote for a Deira apartment or shop move, and is my load insured?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "Call or WhatsApp 052 4848007 with your area, building, floor, lift status and move date. Noble Movers and Packers is licensed by Dubai Municipality, and every Deira move includes cargo and transit insurance, subject to policy terms, confirmed in writing with your quote."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-7",
-          "name": "Can you move a shop overnight?",
+          "name": "Can you move me from Deira to Sharjah, Ajman or another Dubai neighbourhood?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, where access allows."
+            "text": "Yes. We handle daily moves from Deira across the Creek to Bur Dubai, Business Bay and JVC, as well as inter-emirate relocations to Sharjah and Ajman along Al Ittihad Road, timed around peak bridge traffic and heavy-vehicle restrictions."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-8",
-          "name": "Do you provide packing materials?",
+          "name": "Are same-day moves available in Deira?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-9",
-          "name": "Is my move insured?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-10",
-          "name": "Can you move me from Deira to Sharjah or Ajman?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-deira#question-11",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your building, floor and date."
+            "text": "Yes, we can arrange same-day residential and small-load moves in Deira, subject to availability and permits. Calling early in the day gives us the best chance to fit your building's loading hours."
           }
         }
       ]
@@ -387,7 +361,7 @@ actions={<>
 
 <CardGrid cols={3}>
 <Card heading="House and Apartment Moving" tone="white" icon={Building2}>
-<p>We handle moves from studios and family apartments to villas around Hor Al Anz and Al Qusais. Our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> include furniture protection, loading and transportation.</p>
+<p>We handle moves from studios and family flats with our <Link href="/apartment-movers-in-dubai" className="link"><strong>apartment movers in Dubai</strong></Link> to villas around Hor Al Anz and Al Qusais. Our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> include furniture protection, loading and transportation.</p>
 </Card>
 <Card heading="Packing and Unpacking" tone="white" icon={PackageOpen}>
 <p>Choose full packing, partial packing or help with fragile belongings. Our <Link href="/house-movers-in-dubai" className="link"><strong>packing and unpacking services in Dubai</strong></Link> help prepare household items for transport.</p>
@@ -399,10 +373,10 @@ actions={<>
 <p>We move shop stock, shelving, office furniture, IT equipment and files. Our <Link href="/office-movers-in-dubai" className="link"><strong>office moving services in Dubai</strong></Link> support small business and workplace relocations.</p>
 </Card>
 <Card heading="Small moves and single items" tone="white" icon={Truck}>
-<p>Fridge, bed, sofa or a few boxes.</p>
+<p>Fridge, bed, sofa or a few boxes moved by our <Link href="/local-movers-in-dubai" className="link"><strong>local movers in Dubai</strong></Link>.</p>
 </Card>
 <Card heading="Same-day and night moves" tone="white" icon={Clock}>
-<p>Where access allows.</p>
+<p>Subject to availability and permits, where building and street access allow.</p>
 </Card>
 </CardGrid>
 </Band>
@@ -427,7 +401,7 @@ side={<>
 <p>A full home move in Deira with Noble Movers and Packers starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Older Deira buildings without a service lift need stair carries, which the survey adds to your fixed price; shop and trading-unit moves are priced after a stock count.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>All home quotes cover cartons, protective wrap, crew, a closed 3-ton truck, and furniture dismantling and reassembly, with your exact rate determined by load volume, stair or lift access in older blocks, and travel distance. Shops, trading offices and villas are quoted after a free in-person or video survey, giving you one clear written price with no hidden access or parking fees.</p>
 </IconRow>
 <IconRow heading="What should a Deira quote include?" icon={ReceiptText} tone="dark">
 <p>Crew size, truck size, floors and stairs, time window, packing and dismantling, and any parking or waiting cost. If the building has no lift, the quote should say how that is handled.</p>
@@ -611,6 +585,7 @@ side={<>
 
 
 </Band>
+<ReviewsSection heading="What Deira customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Deira"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -623,38 +598,29 @@ footer={<>
 </div>
 </>}
 >
-<FaqItem question="How much does a move in Deira cost?" open>
-<p>A full home move in Deira starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Floors and stairs are confirmed before the price is fixed, and shop moves are priced after a stock count. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<FaqItem question="How much does a home, shared-room or shop move in Deira cost?" open>
+<p>Full apartment moves in Deira start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, including packing materials, crew, a 3-ton truck, dismantling and reassembly. Single-room moves are priced by item and floor, while shops, offices and villas in Hor Al Anz or Al Qusais receive one fixed written price after a free survey.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need?">
-<p>For small moves, one to three days. For shops and offices, one to two weeks. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="How do you handle stair carries in older Deira buildings without a service lift?">
+<p>We check the floor count and stairwell width when quoting so we send enough carriers and dismantling tools from the start. Handrails, door frames and walls are padded, large wardrobes and beds are dismantled for tight landings, and heavy appliances are carried upright with straps.</p>
 </FaqItem>
-<FaqItem question="Can you move on weekends and at night?">
-<p>Yes, subject to building or street rules.</p>
+<FaqItem question="How do your trucks access narrow streets and limited parking in Naif, Al Rigga and Al Sabkha?">
+<p>We ask for your building pin and nearest landmark before dispatch, plan arrival outside busy trading peaks, and position our closed 3-ton trucks in the closest legal loading bay or street zone. When carrying distance is longer, we add crew so loading stays on schedule.</p>
 </FaqItem>
-<FaqItem question="Do you move furniture up and down stairs?">
-<p>Yes. Tell us the number of floors.</p>
+<FaqItem question="Can you move a single room or just my belongings from a shared apartment in Deira?">
+<p>Yes. We regularly move individual tenants out of shared flats around Al Rigga, Salah Al Din and Al Muraqqabat without disturbing flatmates or shared furniture. Send us your item list and floor for a fixed price rather than an open-ended hourly rate.</p>
 </FaqItem>
-<FaqItem question="Can you move a single item?">
-<p>Yes.</p>
+<FaqItem question="Can you relocate a Deira shop or trading office overnight outside trading hours?">
+<p>Yes, where street access and building rules permit. Moving after closing or early in the morning lets us load shelving, display counters and labelled stock cartons before market foot traffic and delivery carts fill the street.</p>
 </FaqItem>
-<FaqItem question="Do you dismantle furniture?">
-<p>Yes.</p>
+<FaqItem question="How do I book a quote for a Deira apartment or shop move, and is my load insured?">
+<p>Call or WhatsApp 052 4848007 with your area, building, floor, lift status and move date. Noble Movers and Packers is licensed by Dubai Municipality, and every Deira move includes cargo and transit insurance, subject to policy terms, confirmed in writing with your quote.</p>
 </FaqItem>
-<FaqItem question="Can you move a shop overnight?">
-<p>Yes, where access allows.</p>
+<FaqItem question="Can you move me from Deira to Sharjah, Ajman or another Dubai neighbourhood?">
+<p>Yes. We handle daily moves from Deira across the Creek to Bur Dubai, Business Bay and JVC, as well as inter-emirate relocations to Sharjah and Ajman along Al Ittihad Road, timed around peak bridge traffic and heavy-vehicle restrictions.</p>
 </FaqItem>
-<FaqItem question="Do you provide packing materials?">
-<p>Yes.</p>
-</FaqItem>
-<FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="Can you move me from Deira to Sharjah or Ajman?">
-<p>Yes.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your building, floor and date.</p>
+<FaqItem question="Are same-day moves available in Deira?">
+<p>Yes, we can arrange same-day residential and small-load moves in Deira, subject to availability and permits. Calling early in the day gives us the best chance to fit your building&apos;s loading hours.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

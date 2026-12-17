@@ -213,10 +213,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-ajman#question-9",
-          "name": "Which payment methods do you accept?",
+          "name": "How long does a move between Ajman and Dubai usually take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "The drive between Ajman and Dubai takes around 45 to 75 minutes depending on traffic along Sheikh Mohammed Bin Zayed Road (E311) and Al Ittihad Road (E11). Most studio, one-bedroom and two-bedroom moves are completed in a single day, with early-morning loading to avoid peak commuter congestion. Larger villas in areas like Al Mowaihat or Al Jurf may be planned across two days, and we confirm the schedule in your written quote."
           }
         }
       ]
@@ -349,7 +349,7 @@ table={<>
 </table>
 </TableBox>
 <div className="mt-5 space-y-3">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges. Moves within Ajman or between emirates are quoted separately.</p>
+<p>Each quote bundles packing materials, trained movers, a covered truck, and furniture dismantling and reassembly. Your exact cost reflects how much furniture is being moved, stair or lift access at your Ajman building, and the route length. For villas and offices, we conduct a free on-site or video assessment and issue one firm written price with zero hidden fees or building access surcharges. Moves inside Ajman and inter-emirate relocations are priced separately.</p>
 </div>
 </>}
 side={<>
@@ -477,8 +477,8 @@ side={<>
 <FaqItem question="Do you charge more to move between Ajman and Dubai?">
 <p>The price depends on the volume, the access at both buildings and the distance, not on which emirate you are in. A move between Ajman and Dubai is quoted as one fixed price after a quick survey, with no charges added on the day. Timing matters most, because the roads between Ajman and Dubai are slowest at rush hour, so we usually load early.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="How long does a move between Ajman and Dubai usually take?">
+<p>The drive between Ajman and Dubai takes around 45 to 75 minutes depending on traffic along Sheikh Mohammed Bin Zayed Road (E311) and Al Ittihad Road (E11). Most studio, one-bedroom and two-bedroom moves are completed in a single day, with early-morning loading to avoid peak commuter congestion. Larger villas in areas like Al Mowaihat or Al Jurf may be planned across two days, and we confirm the schedule in your written quote.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

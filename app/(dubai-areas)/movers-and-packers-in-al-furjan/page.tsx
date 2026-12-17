@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-furjan",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves villas, townhouses and apartments in Al Furjan, the Nakheel community between Discovery Gardens, Jebel Ali and Ibn Battuta. Al Furjan has two quite different kinds of move. On the villa side, the job is about size, garden furniture and the community permit. Around the metro stations it is about apartment buildings, lift slots and parking. We plan for the one you have and give you one fixed written price.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Operating in Dubai since 2018 with a Dubai Municipality licence, Noble brings more than 2,500 completed moves, a 4.9 rating across 700+ reviews, and cargo and transit insurance to every Al Furjan home.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="al-furjan-at-a-glance-for-movers" heading="Al Furjan at a glance for movers">
@@ -336,6 +337,7 @@ side={<>
 <p>2,500+ moves, a 4.9 rating from over 700 reviews, a Dubai Municipality licence and cargo and transit insurance on every job. Questions get an answer 24 hours a day.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Whether you are relocating a Nakheel townhouse or a metro-side flat, see our dedicated <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> and <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> pages for full service details.</p>
 </Band>
 <ReviewsSection heading="What Al Furjan customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Al Furjan"

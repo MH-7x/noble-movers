@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-villanova",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves townhouses and villas in Villanova, the Dubai Properties community in Dubailand reached from Al Ain Road (E66) and Emirates Road (E611). Some people search for it as Villa Nova or Villanova Dubailand. Most homes here are family townhouses across the Amaranta, La Quinta, La Rosa and La Violeta clusters, so most of our planning is about staircases, garden furniture and the community&apos;s move permit. You get one fixed written price after a free survey, in person or by video.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and insures every move for cargo and transit.</p>
+<p>Operating under a Dubai Municipality licence with cargo and transit insurance on every relocation, Noble brings 2,500+ completed moves since 2018 and a 4.9 rating from over 700 reviews to families moving in Villanova.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="villanova-at-a-glance-for-movers" heading="Villanova at a glance for movers">
@@ -323,6 +324,7 @@ actions={<>
 <p>From May to October we load early, before the heat builds. Support stays open 24 hours by phone and WhatsApp if your handover or permit date shifts.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Relocating across Dubailand or stepping up to a larger standalone villa? Explore our <Link href="/movers-and-packers-in-dubailand" className="link">movers and packers in Dubailand</Link> and <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Villanova customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Villanova"

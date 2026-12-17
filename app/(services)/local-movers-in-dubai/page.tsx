@@ -10,7 +10,7 @@ import { ContactSection } from "@/components/contact/contact-section";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
-import { Hero, Band, SplitRow, CardGrid, Card, NumberedList, NumberedItem, CheckItem, TableBox, SidePanel, IconRow, PriceBand } from "@/components/page/blocks";
+import { Hero, Band, SplitRow, Prose, CardGrid, Card, NumberedList, NumberedItem, CheckItem, TableBox, SidePanel, IconRow, PriceBand } from "@/components/page/blocks";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -224,10 +224,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/local-movers-in-dubai#question-10",
-          "name": "Which payment methods do you accept?",
+          "name": "Can I book a local move between two buildings in the same Dubai community?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Yes. Short hops between two towers in Dubai Marina, two clusters in JLT or neighbouring villas in the same community are among our most common local bookings. We bring a covered 3-ton truck and crew, wrap every piece properly and coordinate around both buildings' service-lift windows."
           }
         },
         {
@@ -399,7 +399,7 @@ table={<>
 </table>
 </TableBox>
 <div className="mt-5 space-y-3">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Each full-home local quote covers cartons, protective wrap, trained crew, a covered 3-ton truck, and furniture dismantling and reassembly, scaled to your item volume, building lift access and cross-city distance. Multi-bedroom villas and commercial offices are quoted in writing after a free in-person or video survey, with zero hidden fees or access surcharges.</p>
 </div>
 </>}
 side={<>
@@ -490,8 +490,13 @@ side={<>
 </ul>
 </SplitRow>
 <ReviewsSection>
-<p>Since 2018, Noble Movers and Packers has completed 2,500 successful moves and earned a reported 4.9★ rating based on 700+ customer reviews.</p>
+<p>Across more than 2,500 local and city-wide Dubai moves since 2018, residents and businesses have rated Noble Movers and Packers 4.9★ across 700+ reviews.</p>
 </ReviewsSection>
+<Band id="local-moving-areas-and-related-services" tone="neutral" heading="Browse Dubai Areas and Related Moving Services">
+<Prose>
+<p>Planning a move to a specific neighbourhood? Browse our full directory of <Link href="/areas-we-serve" className="link">areas we serve across Dubai</Link> for community-by-community moving guides. For dedicated residential packages, see our <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link>, <Link href="/house-movers-in-dubai" className="link">house movers in Dubai</Link> and <Link href="/affordable-movers-in-dubai" className="link">affordable movers in Dubai</Link> pages.</p>
+</Prose>
+</Band>
 <FaqAccordion heading="Frequently Asked Questions About Local Movers in Dubai">
 <FaqItem question="What counts as a local move in Dubai?" open>
 <p>A local move transfers belongings between addresses within Dubai. It can be a few items, a partial household move or a complete relocation. It differs from a move to another emirate or overseas.</p>
@@ -520,8 +525,8 @@ side={<>
 <FaqItem question="Can you move belongings within the same building or community?">
 <p>Yes. We can arrange local moving assistance within a building or community. The inventory, available lifts, handling requirements and access rules will determine the work involved.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="Can I book a local move between two buildings in the same Dubai community?">
+<p>Yes. Short hops between two towers in Dubai Marina, two clusters in JLT or neighbouring villas in the same community are among our most common local bookings. We bring a covered 3-ton truck and crew, wrap every piece properly and coordinate around both buildings&apos; service-lift windows.</p>
 </FaqItem>
 <FaqItem question="How far in advance should I book local movers?">
 <p>A week ahead is usually enough for a studio or one-bedroom move, and one to two weeks for larger homes. Month-end dates fill first. If your move is urgent, call us in the morning and we will check for a same-day slot.</p>

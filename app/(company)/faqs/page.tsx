@@ -72,7 +72,7 @@ const schema = {
           "name": "What if my inventory changes after the quote?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tell us as soon as you know. Adding a bedroom of furniture or a piano changes the crew and the vehicle, so we re-issue the quotation rather than adjust the price on moving day."
+            "text": "Tell us as soon as you know. Adding a bedroom of furniture or a large item changes the crew and the vehicle, so we re-issue the quotation rather than adjust the price on moving day."
           }
         },
         {
@@ -261,7 +261,7 @@ actions={<>
 <p>The quotation lists exactly what is agreed: the crew, the vehicle, the packing materials, loading and unloading, transport, and furniture dismantling and reassembly where it applies. Unpacking and handyman work are available and are priced separately so you can decide what you actually need.</p>
 </Card>
 <Card heading="What if my inventory changes after the quote?" tone="neutral" icon={ReceiptText}>
-<p>Tell us as soon as you know. Adding a bedroom of furniture or a piano changes the crew and the vehicle, so we re-issue the quotation rather than adjust the price on moving day.</p>
+<p>Tell us as soon as you know. Adding a bedroom of furniture or a large item changes the crew and the vehicle, so we re-issue the quotation rather than adjust the price on moving day.</p>
 </Card>
 <Card heading="How much notice do you need?" tone="neutral" icon={Clock}>
 <p>A week is comfortable for a household move and lets you arrange any building approvals without pressure. We do take shorter-notice bookings when a crew and vehicle are free, so it is always worth asking.</p>

@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah-golf-estates",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves golf villas and apartments in Jumeirah Golf Estates, the gated golf community on Sheikh Mohammed Bin Zayed Road (E311), next to Dubai Sports City. Most homes are villas set along the fairways, many of them large and full of high-value furniture. JGE has strict community rules for contractors and vehicles, so a move here starts with the gate pass. We survey every villa and give you one fixed written price.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Operating since 2018 under a Dubai Municipality licence, Noble has completed over 2,500 moves with a 4.9 rating from 700+ reviews, and every JGE villa or apartment relocation carries cargo and transit insurance.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="jumeirah-golf-estates-at-a-glance-for-movers" heading="Jumeirah Golf Estates at a glance for movers">
@@ -325,6 +326,7 @@ side={<>
 <p>Noble has completed more than 2,500 moves since 2018, is licensed by Dubai Municipality and includes cargo and transit insurance on every move, with support around the clock.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Moving a villa elsewhere in the city or along the coast? See our <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> and <Link href="/movers-and-packers-in-jumeirah" className="link">movers and packers in Jumeirah</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Jumeirah Golf Estates customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Jumeirah Golf Estates"

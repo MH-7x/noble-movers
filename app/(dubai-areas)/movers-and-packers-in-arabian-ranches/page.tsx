@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -151,91 +152,73 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-1",
-          "name": "How much does a move in Arabian Ranches cost?",
+          "name": "How are Arabian Ranches 1, 2 and 3 villa moves priced, and how do I book a survey?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Arabian Ranches villas and townhouses are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or community access charges. For comparison, apartment moves with Noble Movers and Packers start from AED 550 for a studio and AED 1,550 for a 3-bedroom, including packing materials, crew, truck, dismantling and reassembly."
+            "text": "Every Arabian Ranches villa or townhouse is priced as one fixed written figure after a free in-person or video survey so we can count the bedrooms, maid's room, garage and garden accurately. Call or WhatsApp 052 4848007 with your cluster, villa type and preferred date to schedule your survey. For reference, standard apartment moves start from AED 550 for a studio up to AED 1,550 for a 3-bedroom flat."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-2",
-          "name": "How much notice do you need?",
+          "name": "How do Emaar community gate passes and move permits work in Arabian Ranches?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "One to two weeks. Call +971 52 484 8007 to check availability."
+            "text": "Arabian Ranches clusters are gated and managed by Emaar Community Management, which requires a resident-submitted move-in or move-out permit before commercial vehicles can enter. You apply through your community portal or landlord, and we provide our trade licence copy, truck plate number and crew names so security clears the vehicle smoothly."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-3",
-          "name": "Do I need a permit to move in?",
+          "name": "Why does road distance along Emirates Road and Dubai-Al Ain Road affect an Arabian Ranches quote?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Communities usually require a move permit. Check with community management."
+            "text": "Because Arabian Ranches sits on the outer edge of Dubai, travel time to and from central neighbourhoods or other emirates adds to the crew's working day and requires planning around timed heavy-vehicle restrictions. We include the route and travel time in your written quote up front so nothing changes on moving day."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-4",
-          "name": "Can you move me on a weekend?",
+          "name": "Can you dismantle trampolines, garden sheds and outdoor dining sets in Arabian Ranches?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if the community allows it."
+            "text": "Yes. Our crews regularly dismantle and wrap outdoor sofas, pergolas where modular, trampolines, children's play equipment and garden sheds, then reassemble them at your new villa. Show us these items during the video survey so we bring the right tools and allow space in our 3-ton trucks."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-5",
-          "name": "Can you dismantle a trampoline or shed?",
+          "name": "Do you move heavy villa items such as home gyms, safes or pianos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "We dismantle and move multi-station home gyms, treadmills, stone dining tables and household safes when planned at the survey stage. However, we do not move pianos — acoustic and grand pianos require a dedicated specialist piano mover."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-6",
-          "name": "Do you provide packing boxes?",
+          "name": "What should I do before moving into a newly handed-over Arabian Ranches 3 townhouse?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "Complete your snagging inspection and have curtain rails or light fixtures installed before the moving trucks arrive. Once your keys and community permit are confirmed, we protect your new floors, stair rails and door frames with runners and guards before carrying furniture inside."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-7",
-          "name": "Is distance charged?",
+          "name": "Are Arabian Ranches villa moves insured against transit damage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, and it should be shown in the quote."
+            "text": "Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Arabian Ranches relocation includes cargo and transit insurance, subject to policy terms. We share the insurance details in writing alongside your fixed quote."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-8",
-          "name": "Is my move insured?",
+          "name": "Can you move an Arabian Ranches villa over a weekend or during school holidays?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-9",
-          "name": "Can you deliver furniture to a new home?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-arabian-ranches#question-10",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your community, bedrooms and date."
+            "text": "Yes, provided your cluster's community rules permit weekend moving hours. Late June through August is peak season for Arabian Ranches families moving between school terms, so booking one to two weeks ahead helps secure your preferred morning slot."
           }
         }
       ]
@@ -395,7 +378,7 @@ side={<>
 <p>A full home move in Arabian Ranches with Noble Movers and Packers starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Almost every home here is a villa or townhouse, so most Arabian Ranches moves are priced after a free survey; the garage, garden, maid’s room and the distance to your new home all change the time.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Every written quote covers heavy-duty packing materials, crew, closed 3-ton trucks, and full dismantling and reassembly of beds, wardrobes and outdoor sets. Because Arabian Ranches homes vary widely in volume, garden contents and road distance from central Dubai, we assess every villa or townhouse through a complimentary video or on-site survey and lock in one fixed price with no hidden community access charges.</p>
 </IconRow>
 <IconRow heading="What should the quote say?" icon={ReceiptText} tone="dark">
 <p>Crew, truck count, time window, packing materials, dismantling and any distance or waiting charge. Ask about Salik and fuel too. In Arabian Ranches, it should also list the distance — a move within Arabian Ranches costs less than one from Jumeirah, which costs less than one from Sharjah, because the truck spends more time on the road — and the access plan: gated community entry, truck restrictions, and the allowed hours for the move. It must also count the garden, garage, and maid’s room separately, and list heavy items that need a separate plan: gym equipment, home cinema and audio, and billiard tables, plus any large item that will not go through the door.</p>
@@ -426,13 +409,13 @@ side={<>
 </CardGrid>
 </Band>
 <Band id="how-do-you-move-heavy-items-from-a-large-villa" tone="neutral" heading="How do you move heavy items from a large villa?" intro={<>
-<p>Big villas hold big items. A four-bedroom home can contain a large American-style fridge, a home gym, a billiard table, a piano, a home cinema, a safe and several oversized wardrobes. Each of these needs a plan before moving day.</p>
+<p>Big villas hold big items. A four-bedroom home can contain a large American-style fridge, a home gym, a billiard table, a home cinema, a safe and several oversized wardrobes. Each of these needs a plan before moving day.</p>
 </>}>
 
 
 <CardGrid cols={3}>
 <Card heading="Which items need a separate plan?" tone="white" icon={ClipboardCheck}>
-<p>Anything over the weight two people can carry safely, and anything that will not fit through a door in one piece. Pianos, safes, billiard tables, gym machines and stone or marble tables all fall into this group. Tell us what you have at the survey, with photos and rough weights or model numbers.</p>
+<p>Anything over the weight two people can carry safely, and anything that will not fit through a door in one piece. Safes, billiard tables, gym machines and stone or marble tables all fall into this group (note that we do not move pianos, which require a specialist piano mover). Tell us what you have at the survey, with photos and rough weights or model numbers.</p>
 </Card>
 <Card heading="How do we handle gym equipment?" tone="white" icon={Briefcase}>
 <p>Multi-station gyms and treadmills are dismantled where possible. Weights are packed in small, strong boxes so no one carries a loose plate down the stairs. We keep the assembly instructions or take photos of the setup before we take it apart.</p>
@@ -567,6 +550,7 @@ side={<>
 
 
 </Band>
+<ReviewsSection heading="What Arabian Ranches customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Arabian Ranches"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -578,35 +562,29 @@ footer={<>
 </div>
 </>}
 >
-<FaqItem question="How much does a move in Arabian Ranches cost?" open>
-<p>Arabian Ranches villas and townhouses are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or community access charges. For comparison, apartment moves with Noble Movers and Packers start from AED 550 for a studio and AED 1,550 for a 3-bedroom, including packing materials, crew, truck, dismantling and reassembly.</p>
+<FaqItem question="How are Arabian Ranches 1, 2 and 3 villa moves priced, and how do I book a survey?" open>
+<p>Every Arabian Ranches villa or townhouse is priced as one fixed written figure after a free in-person or video survey so we can count the bedrooms, maid&apos;s room, garage and garden accurately. Call or WhatsApp 052 4848007 with your cluster, villa type and preferred date to schedule your survey. For reference, standard apartment moves start from AED 550 for a studio up to AED 1,550 for a 3-bedroom flat.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need?">
-<p>One to two weeks. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="How do Emaar community gate passes and move permits work in Arabian Ranches?">
+<p>Arabian Ranches clusters are gated and managed by Emaar Community Management, which requires a resident-submitted move-in or move-out permit before commercial vehicles can enter. You apply through your community portal or landlord, and we provide our trade licence copy, truck plate number and crew names so security clears the vehicle smoothly.</p>
 </FaqItem>
-<FaqItem question="Do I need a permit to move in?">
-<p>Communities usually require a move permit. Check with community management.</p>
+<FaqItem question="Why does road distance along Emirates Road and Dubai-Al Ain Road affect an Arabian Ranches quote?">
+<p>Because Arabian Ranches sits on the outer edge of Dubai, travel time to and from central neighbourhoods or other emirates adds to the crew&apos;s working day and requires planning around timed heavy-vehicle restrictions. We include the route and travel time in your written quote up front so nothing changes on moving day.</p>
 </FaqItem>
-<FaqItem question="Can you move me on a weekend?">
-<p>Yes, if the community allows it.</p>
+<FaqItem question="Can you dismantle trampolines, garden sheds and outdoor dining sets in Arabian Ranches?">
+<p>Yes. Our crews regularly dismantle and wrap outdoor sofas, pergolas where modular, trampolines, children&apos;s play equipment and garden sheds, then reassemble them at your new villa. Show us these items during the video survey so we bring the right tools and allow space in our 3-ton trucks.</p>
 </FaqItem>
-<FaqItem question="Can you dismantle a trampoline or shed?">
-<p>Yes.</p>
+<FaqItem question="Do you move heavy villa items such as home gyms, safes or pianos?">
+<p>We dismantle and move multi-station home gyms, treadmills, stone dining tables and household safes when planned at the survey stage. However, we do not move pianos — acoustic and grand pianos require a dedicated specialist piano mover.</p>
 </FaqItem>
-<FaqItem question="Do you provide packing boxes?">
-<p>Yes.</p>
+<FaqItem question="What should I do before moving into a newly handed-over Arabian Ranches 3 townhouse?">
+<p>Complete your snagging inspection and have curtain rails or light fixtures installed before the moving trucks arrive. Once your keys and community permit are confirmed, we protect your new floors, stair rails and door frames with runners and guards before carrying furniture inside.</p>
 </FaqItem>
-<FaqItem question="Is distance charged?">
-<p>Yes, and it should be shown in the quote.</p>
+<FaqItem question="Are Arabian Ranches villa moves insured against transit damage?">
+<p>Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Arabian Ranches relocation includes cargo and transit insurance, subject to policy terms. We share the insurance details in writing alongside your fixed quote.</p>
 </FaqItem>
-<FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="Can you deliver furniture to a new home?">
-<p>Yes.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your community, bedrooms and date.</p>
+<FaqItem question="Can you move an Arabian Ranches villa over a weekend or during school holidays?">
+<p>Yes, provided your cluster&apos;s community rules permit weekend moving hours. Late June through August is peak season for Arabian Ranches families moving between school terms, so booking one to two weeks ahead helps secure your preferred morning slot.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

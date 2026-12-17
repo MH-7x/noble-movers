@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-sufouh",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves villas and apartments in Al Sufouh, the coastal strip between Dubai Marina and Umm Suqeim that includes Al Sufouh 1, Al Sufouh 2, Dubai Knowledge Park and the land around the Palm Jumeirah entrance. Al Sufouh holds two very different moves: large villas on the beach side and apartment towers inland. We plan for the one you have and give you one fixed written price.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Licensed by Dubai Municipality and active since 2018, Noble has handled over 2,500 relocations with a 4.9 rating from 700+ reviews, backing every Al Sufouh move with cargo and transit insurance.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="al-sufouh-at-a-glance-for-movers" heading="Al Sufouh at a glance for movers">

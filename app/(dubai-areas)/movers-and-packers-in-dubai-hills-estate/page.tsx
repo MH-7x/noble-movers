@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -77,7 +78,7 @@ const schema = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Movers and Packers in Dubai Hills Estate",
+          "name": "Dubai Hills Estate",
           "item": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate"
         }
       ]
@@ -151,100 +152,73 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-1",
-          "name": "How much does a move in Dubai Hills cost?",
+          "name": "How much does a move in Dubai Hills Estate cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Dubai Hills Estate starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Townhouses and villas in Maple, Sidra and the other villa clusters are confirmed after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Apartment moves in Park Heights, Collective, Acacia and Executive Residences start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, covering packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Townhouses and villas in Maple, Sidra, Mulberry, Fairway and Golf Place are priced after a free video or on-site survey, with one fixed written rate."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-2",
-          "name": "How much notice do you need?",
+          "name": "How do I apply for an Emaar move-in permit in Dubai Hills Estate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "One to two weeks. Apply for the permit as soon as your date is set. Call +971 52 484 8007."
+            "text": "Residents apply online through Emaar Community Management channels at least one business day before moving, uploading Ejari, Emirates ID and passport copies if renting. Noble does not apply on your behalf, but we supply our Dubai Municipality trade licence, truck registration and crew details as soon as you book."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-3",
-          "name": "Do I need a permit to move into Dubai Hills?",
+          "name": "Why do Dubai Hills Estate move-in permits sometimes get delayed or refused?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Access is denied without a move-in permit."
+            "text": "The most frequent cause is unpaid community service charges on the villa or apartment account, which blocks tenant applications until the landlord settles the balance. Ask your landlord or agent to confirm the account is clear as soon as you sign the tenancy contract."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-4",
-          "name": "How long before the move should I apply?",
+          "name": "Should I finish snagging before moving furniture into a newly handed-over Dubai Hills villa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At least one business day before, and earlier if you can."
+            "text": "Yes. Complete your developer snagging inspection and repairs before delivery so paint, flooring and joinery defects are easy to see and rectify. Once snagging is signed off, our crew lays floor runners and door-frame guards to protect new surfaces on moving day."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-5",
-          "name": "Why was my permit refused?",
+          "name": "Can you collect and assemble new furniture from showrooms for a Dubai Hills handover?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A common reason is unpaid service fees on the property. Ask your landlord to clear the account."
+            "text": "Yes. We collect from showrooms and warehouses in Al Quoz, Dubai Investments Park and across the UAE, inspect items for visible transit marks, deliver them on a single permit day, assemble everything and remove the packaging."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-6",
-          "name": "Do I need access cards for vehicles?",
+          "name": "Do Dubai Hills communities allow weekend or same-day moves?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Residents receive vehicle access cards through the community. Check the current fee and rules."
+            "text": "Weekend moves depend on your specific cluster or apartment building's permitted moving hours, while same-day moves are available subject to availability and permits. Confirm approved days and times with Emaar Community Management before locking in your slot."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-7",
-          "name": "Can you move me on a weekend?",
+          "name": "How do vehicle access cards work when moving into or out of Dubai Hills Estate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if your permit and building rules allow it."
+            "text": "Community management issues vehicle access cards to residents up to the unit's assigned parking spaces, and cards expire at the end of a tenancy. Return your cards to the landlord on move-out and check current card fees directly with Emaar Community Management."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-8",
-          "name": "Can you deliver and assemble new furniture?",
+          "name": "Does Noble provide transit insurance for Dubai Hills villa and apartment moves?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-9",
-          "name": "Is my move insured?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-10",
-          "name": "Can you move me to another emirate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubai-hills-estate#question-11",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your community, home type and date."
+            "text": "Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Dubai Hills Estate relocation includes cargo and transit insurance, subject to policy terms. Ask us to include the written policy terms alongside your fixed quote."
           }
         }
       ]
@@ -381,7 +355,7 @@ actions={<>
 
 <ul role="list" className="grid grid-cols-1 gap-4">
 <IconRow heading="House and Apartment Moving" icon={Building2} tone="white">
-<p>We handle moves from studio apartments to five-bedroom villas. Our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> include furniture protection, loading and transportation.</p>
+<p>We handle moves from studio apartments to five-bedroom villas, backed by our <Link href="/apartment-movers-in-dubai" className="link"><strong>apartment movers in Dubai</strong></Link> and <Link href="/villa-movers-in-dubai" className="link"><strong>villa movers in Dubai</strong></Link> teams as well as our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> for full furniture protection, loading and transportation.</p>
 </IconRow>
 <IconRow heading="Packing and Unpacking" icon={PackageOpen} tone="white">
 <p>Choose full or partial packing based on your needs. Our <Link href="/house-movers-in-dubai" className="link"><strong>packing and unpacking services in Dubai</strong></Link> help prepare household belongings for transport, with packing materials supplied according to the service arranged.</p>
@@ -393,7 +367,7 @@ actions={<>
 <p>Bought furniture for your new home? We can help coordinate collection from showrooms or warehouses, delivery, assembly and placement. See our <Link href="/furniture-movers-in-dubai" className="link"><strong>furniture movers in Dubai</strong></Link> page for related services.</p>
 </IconRow>
 <IconRow heading="Same-day moves" icon={Clock} tone="white">
-<p>If your permit is approved and the crew is available.</p>
+<p>Available subject to availability and permits, once Emaar Community Management approves your gate access and a crew is open.</p>
 <SiteImage file="moving-costs-in-dubai-hills.webp" alt="Noble Movers and Packers crew preparing packed furniture for a home relocation" ratio="8/3" sizes="(min-width: 1024px) 640px, 100vw" />
 </IconRow>
 </ul>
@@ -419,7 +393,7 @@ side={<>
 <p>A full home move in Dubai Hills Estate with Noble Movers and Packers starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Apartments in Park Heights, Collective and Acacia follow these prices; villas and townhouses are priced after a free survey because garages, gardens and extra rooms add volume.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Each apartment rate covers cartons, wrapping, crew, a closed 3-ton truck, and bed or wardrobe dismantling and reassembly, with the final figure shaped by household volume, building lift access and route distance. Dubai Hills villas, townhouses and business park offices are quoted after a complimentary video or on-site walkthrough, giving you one written fixed price with no hidden access fees.</p>
 </IconRow>
 <IconRow heading="What should the quote say?" icon={ReceiptText} tone="dark">
 <p>Crew, truck size, time window, packing, dismantling, extras and waiting time. Ask about Salik as well, since routes from other parts of Dubai may cross toll gates.</p>
@@ -604,6 +578,7 @@ side={<>
 
 
 </Band>
+<ReviewsSection heading="What Dubai Hills Estate customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about Movers and Packers in Dubai Hills Estate"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -616,38 +591,29 @@ footer={<>
 </div>
 </>}
 >
-<FaqItem question="How much does a move in Dubai Hills cost?" open>
-<p>A full home move in Dubai Hills Estate starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Townhouses and villas in Maple, Sidra and the other villa clusters are confirmed after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<FaqItem question="How much does a move in Dubai Hills Estate cost?" open>
+<p>Apartment moves in Park Heights, Collective, Acacia and Executive Residences start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, covering packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Townhouses and villas in Maple, Sidra, Mulberry, Fairway and Golf Place are priced after a free video or on-site survey, with one fixed written rate.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need?">
-<p>One to two weeks. Apply for the permit as soon as your date is set. Call +971 52 484 8007.</p>
+<FaqItem question="How do I apply for an Emaar move-in permit in Dubai Hills Estate?">
+<p>Residents apply online through Emaar Community Management channels at least one business day before moving, uploading Ejari, Emirates ID and passport copies if renting. Noble does not apply on your behalf, but we supply our Dubai Municipality trade licence, truck registration and crew details as soon as you book.</p>
 </FaqItem>
-<FaqItem question="Do I need a permit to move into Dubai Hills?">
-<p>Yes. Access is denied without a move-in permit.</p>
+<FaqItem question="Why do Dubai Hills Estate move-in permits sometimes get delayed or refused?">
+<p>The most frequent cause is unpaid community service charges on the villa or apartment account, which blocks tenant applications until the landlord settles the balance. Ask your landlord or agent to confirm the account is clear as soon as you sign the tenancy contract.</p>
 </FaqItem>
-<FaqItem question="How long before the move should I apply?">
-<p>At least one business day before, and earlier if you can.</p>
+<FaqItem question="Should I finish snagging before moving furniture into a newly handed-over Dubai Hills villa?">
+<p>Yes. Complete your developer snagging inspection and repairs before delivery so paint, flooring and joinery defects are easy to see and rectify. Once snagging is signed off, our crew lays floor runners and door-frame guards to protect new surfaces on moving day.</p>
 </FaqItem>
-<FaqItem question="Why was my permit refused?">
-<p>A common reason is unpaid service fees on the property. Ask your landlord to clear the account.</p>
+<FaqItem question="Can you collect and assemble new furniture from showrooms for a Dubai Hills handover?">
+<p>Yes. We collect from showrooms and warehouses in Al Quoz, Dubai Investments Park and across the UAE, inspect items for visible transit marks, deliver them on a single permit day, assemble everything and remove the packaging.</p>
 </FaqItem>
-<FaqItem question="Do I need access cards for vehicles?">
-<p>Residents receive vehicle access cards through the community. Check the current fee and rules.</p>
+<FaqItem question="Do Dubai Hills communities allow weekend or same-day moves?">
+<p>Weekend moves depend on your specific cluster or apartment building&apos;s permitted moving hours, while same-day moves are available subject to availability and permits. Confirm approved days and times with Emaar Community Management before locking in your slot.</p>
 </FaqItem>
-<FaqItem question="Can you move me on a weekend?">
-<p>Yes, if your permit and building rules allow it.</p>
+<FaqItem question="How do vehicle access cards work when moving into or out of Dubai Hills Estate?">
+<p>Community management issues vehicle access cards to residents up to the unit&apos;s assigned parking spaces, and cards expire at the end of a tenancy. Return your cards to the landlord on move-out and check current card fees directly with Emaar Community Management.</p>
 </FaqItem>
-<FaqItem question="Can you deliver and assemble new furniture?">
-<p>Yes.</p>
-</FaqItem>
-<FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="Can you move me to another emirate?">
-<p>Yes.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your community, home type and date.</p>
+<FaqItem question="Does Noble provide transit insurance for Dubai Hills villa and apartment moves?">
+<p>Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Dubai Hills Estate relocation includes cargo and transit insurance, subject to policy terms. Ask us to include the written policy terms alongside your fixed quote.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

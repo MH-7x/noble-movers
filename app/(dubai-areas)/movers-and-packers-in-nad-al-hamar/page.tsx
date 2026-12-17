@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-nad-al-hamar",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves family villas in Nad Al Hamar, the residential area off Ras Al Khor Road between Al Warqa, Mirdif and Rashidiya. You may also see it written as Nadd Al Hamar or Nad Al Hammar. Homes here are mostly large standalone villas on open streets, and many moves are short hops to a nearby area. Permits are rarely an issue; the size of the household is what we plan for. We survey the villa and give you one fixed written price.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Operating since 2018 with over 2,500 moves completed and a 4.9 rating across 700+ reviews, Noble is licensed by Dubai Municipality and backs every Nad Al Hamar villa move with cargo and transit insurance.</p>
 </Hero>
 <TrustBarMarquee />
 <Band id="whole-home-relocation-in-nad-al-hamar" heading="Whole-home relocation in Nad Al Hamar" intro={<>
@@ -249,7 +250,7 @@ actions={<>
 </div>
 </Band>
 <Band id="how-much-does-a-move-in-nad-al-hamar-cost" tone="neutral" heading="How much does a move in Nad Al Hamar cost?" intro={<>
-<p>Villas are priced after a free survey, in person or by video, and you receive one fixed written price. It includes packing materials, crew, truck, dismantling and reassembly. Curtain hanging, TV mounting, AC disconnection and reconnection, and crating for art or mirrors are added as separate lines in the same quote.</p>
+<p>Every Nad Al Hamar villa is surveyed free of charge—either on site or over video—so you receive one fixed written quote with no hidden add-ons. That figure covers packing materials, crew, 3-ton trucks, dismantling and reassembly. Curtain hanging, TV mounting, AC disconnection and reconnection, and crating for art or mirrors are added as separate lines in the same quote.</p>
 <p>In Nad Al Hamar, the price mostly depends on the size of the household, the number of truck loads, heavy items needing extra crew and the distance to the new home. Our starting prices for apartments are AED 550 for a studio, AED 800 for one bedroom, AED 1,350 for two and AED 1,550 for three.</p>
 </>} />
 <Band id="how-moving-day-runs-in-nad-al-hamar" heading="How moving day runs in Nad Al Hamar" intro={<>
@@ -297,6 +298,7 @@ actions={<>
 <p>2,500+ moves since 2018 and a 4.9 rating from over 700 reviews. Every move runs under our Dubai Municipality licence, with cargo and transit insurance and 24-hour support.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Moving a full household to another part of Dubai? See our dedicated <Link href="/house-movers-in-dubai" className="link">house movers in Dubai</Link> and <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages for our complete residential scope.</p>
 </Band>
 <ReviewsSection heading="What Nad Al Hamar customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Nad Al Hamar"

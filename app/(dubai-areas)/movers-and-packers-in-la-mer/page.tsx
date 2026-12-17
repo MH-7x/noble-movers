@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-la-mer",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves villas, townhouses and apartments at La Mer, the beachfront development on Jumeirah 1, next to the area now called J1 Beach. La Mer is a managed community with a beach, shops and restaurants sharing the same roads as residents. Moving here means working with the community&apos;s access rules, booked loading points and busy visitor hours, and protecting furniture from sand and salt air. You get one fixed written price after a free survey.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Licensed by Dubai Municipality with cargo and transit insurance on every job, Noble brings the experience of 2,500+ Dubai moves since 2018 and a 4.9 rating across more than 700 reviews to every beachfront relocation at La Mer.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="la-mer-at-a-glance-for-movers" heading="La Mer at a glance for movers">
@@ -284,7 +285,7 @@ table={<TableBox label="How much does a move at La Mer cost?" dark price>
 </TableBox>}
 side={<>
 <IconRow icon={CircleCheck} tone="dark">
-<p>Apartment prices include packing materials, crew, truck, dismantling and reassembly. Villas and townhouses are priced after a free survey, in person or by video, with one fixed written price. At La Mer the price depends on the size of the home, the walk from the loading point to your door, outdoor furniture, and any extras such as art crating, curtain hanging or TV mounting.</p>
+<p>Apartment prices include packing materials, crew, truck, dismantling and reassembly. For beachfront villas and townhouses at La Mer, we carry out a free video or on-site survey and issue one fixed written quote with no hidden charges. Your final figure reflects the home size, the carry distance from the permitted loading bay to your door, outdoor furniture volume, and any extras such as art crating, curtain hanging or TV mounting.</p>
 </IconRow>
 </>} />
 <Band id="how-moving-day-runs-at-la-mer" heading="How moving day runs at La Mer" intro={<>
@@ -322,6 +323,7 @@ side={<>
 <p>More than 2,500 moves, a 4.9 rating from over 700 reviews, a Dubai Municipality licence and cargo and transit insurance. Support runs 24 hours.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Moving between a beachfront home and another part of the city? See our dedicated <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> and <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> pages for full citywide coverage.</p>
 </Band>
 <ReviewsSection heading="What La Mer customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in La Mer"

@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-dubailand",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves villas, townhouses and apartments across Dubailand, the large district spread along Sheikh Mohammed Bin Zayed Road (E311), Al Qudra Road and Al Ain Road that holds dozens of separate communities. Each community in Dubailand has its own developer, its own gate or building management and its own move permit. Tell us which community you are moving in, and we plan the move to its rules.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>With over 2,500 completed relocations since 2018, a 4.9 rating from more than 700 reviews and a Dubai Municipality licence, Noble includes cargo and transit insurance on every Dubailand move.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="which-dubailand-community-are-you-moving-in" heading="Which Dubailand community are you moving in?">
@@ -224,6 +225,7 @@ actions={<>
 <tr><th scope="row">Remraam</th><td>Apartments</td><td>Building and community management</td><td><Link href="/movers-and-packers-in-remraam" className="link">Movers in Remraam</Link></td></tr>
 <tr><th scope="row">Arabian Ranches</th><td>Villas</td><td>Emaar</td><td><Link href="/movers-and-packers-in-arabian-ranches" className="link">Movers in Arabian Ranches</Link></td></tr>
 <tr><th scope="row">Al Barari</th><td>Luxury villas</td><td>Al Barari community</td><td><Link href="/movers-and-packers-in-al-barari" className="link">Movers in Al Barari</Link></td></tr>
+<tr><th scope="row">Tilal Al Ghaf</th><td>Villas and townhouses</td><td>Majid Al Futtaim</td><td><Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Movers in Tilal Al Ghaf</Link></td></tr>
 </tbody>
 </table>
 </TableBox>
@@ -311,6 +313,7 @@ side={<>
 <p>Operating since 2018, licensed by Dubai Municipality, insured on every move and rated 4.9 from 700+ reviews. Support is open 24/7.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Looking for community-specific permit and access details? Explore our dedicated pages for <Link href="/movers-and-packers-in-villanova" className="link">Villanova</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link>, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link> and <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, or view our city-wide <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> and <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> services.</p>
 </Band>
 <ReviewsSection heading="What Dubailand customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Dubailand"

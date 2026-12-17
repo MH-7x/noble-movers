@@ -1,9 +1,37 @@
 "use server";
 
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
 import { BUSINESS } from "./constants";
 import type { QuoteField, QuoteState } from "./quote-types";
+
+const RATE_LIMIT_MAX = 5;
+const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
+
+const rateLimitMap = new Map<string, { count: number; resetAt: number }>();
+
+function isRateLimited(ip: string): boolean {
+  const now = Date.now();
+  for (const [key, entry] of rateLimitMap) {
+    if (entry.resetAt <= now) {
+      rateLimitMap.delete(key);
+    }
+  }
+
+  const existing = rateLimitMap.get(ip);
+  if (!existing) {
+    rateLimitMap.set(ip, { count: 1, resetAt: now + RATE_LIMIT_WINDOW_MS });
+    return false;
+  }
+
+  if (existing.count >= RATE_LIMIT_MAX) {
+    return true;
+  }
+
+  existing.count += 1;
+  return false;
+}
 
 /* =========================================================
    VALIDATION
@@ -249,6 +277,21 @@ export async function submitQuote(
   // Behave as if it worked so the bot gets no signal, and send nothing.
   if (get("website")) {
     redirect("/thank-you");
+  }
+
+  const hdrs = await headers();
+  const ip =
+    hdrs.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    hdrs.get("x-real-ip") ||
+    "unknown";
+
+  if (isRateLimited(ip)) {
+    return {
+      status: "error",
+      message: "Too many requests. Please try again in 15 minutes.",
+      errors: {},
+      values,
+    };
   }
 
   const errors: Partial<Record<QuoteField, string>> = {};

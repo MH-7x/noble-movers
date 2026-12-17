@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, Prose, CardGrid, Card, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -77,7 +78,7 @@ const schema = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Movers and Packers in Mirdif",
+          "name": "Mirdif",
           "item": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif"
         }
       ]
@@ -151,100 +152,73 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-1",
-          "name": "How much does a Mirdif villa move cost?",
+          "name": "How much does a Mirdif villa or apartment move cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A Mirdif villa or townhouse move is priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees. Apartment moves in Mirdif and Uptown Mirdif start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, truck, dismantling and reassembly."
+            "text": "Mirdif villas and townhouses are priced after a free video or on-site survey that counts all six zones—majlis, kitchen, bedrooms, maid's room, garage and garden—giving you one fixed written price. Apartments in Uptown Mirdif, Ghoroob and Shorooq start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-2",
-          "name": "How much notice do you need for a villa move?",
+          "name": "Do you move carved majlis furniture and floor seating in Mirdif villas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "One to two weeks for a survey and quote. Call +971 52 484 8007 to check availability."
+            "text": "Yes. We wrap carved wooden frames and low tables in padded covers with corner protection, bag floor cushions in clean heavy-duty sacks and box decorative pieces separately so nothing is scuffed on narrow villa staircases."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-3",
-          "name": "Can you move on a Friday or Saturday?",
+          "name": "How do access and permits work in Uptown Mirdif, Ghoroob and Shorooq?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, subject to your community’s rules."
+            "text": "Gated communities such as Uptown Mirdif, Ghoroob and Shorooq set their own move-in forms, gate permissions and parking rules, while older Mirdif sections have narrow inner lanes. You submit any community move form as the resident, and we supply our trade licence, truck plate and crew names beforehand."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-4",
-          "name": "Do you move majlis furniture?",
+          "name": "Can you dismantle garden furniture, trampolines and sheds?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We wrap wooden pieces and move cushions in large bags."
+            "text": "Yes, where it is safe to dismantle and rebuild them. Mention outdoor sets, heavy ceramic planters, trampolines or sheds during your free video survey so we include the extra tools, crew and truck space in your fixed quote."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-5",
-          "name": "Can you dismantle a trampoline or shed?",
+          "name": "How do you plan moves from Mirdif to Sharjah or Ajman?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, where it is safe to do so."
+            "text": "We handle Mirdif to Sharjah and Ajman moves regularly with the same room-by-room crew, scheduling departure times around northern highway traffic and evening heavy-vehicle restrictions on Emirates Road so unloading stays on schedule."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-6",
-          "name": "Do you provide packing boxes?",
+          "name": "Can you coordinate a Mirdif villa clear-out around a flight date?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "Yes. Because Mirdif sits close to Dubai International Airport, many residents move around fixed departure dates. Tell us your flight and landlord handover dates early so we can sequence room packing, optional donation or disposal loads, and final clearance cleanly."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-7",
-          "name": "Can you move me from Mirdif to Sharjah?",
+          "name": "Do you offer weekend or same-day moves in Mirdif?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "We operate 24/7 and handle Friday, Saturday and same-day moves subject to availability and permits, provided your community allows weekend moving hours. For full 4- or 5-bedroom Mirdif villas, booking one to two weeks ahead gives time for a thorough survey."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-8",
-          "name": "Is my move insured?",
+          "name": "Is my Mirdif villa move covered by cargo and transit insurance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-9",
-          "name": "Can you take away furniture I do not want?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tell us in advance. Disposal is planned as a separate load."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-10",
-          "name": "What if my move date depends on my visa or flight?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tell us early. We can plan a compact schedule."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-mirdif#question-11",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your area, bedrooms and date."
+            "text": "Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Mirdif move includes cargo and transit insurance, subject to policy terms. Ask us to send the written policy terms alongside your fixed quote."
           }
         }
       ]
@@ -361,7 +335,7 @@ actions={<>
 <p>Moving a sofa, fridge or just a few boxes? <a href="https://wa.me/971524848007?text=Hi%20Noble%20Movers%2C%20I%20need%20a%20moving%20quote." className="link">Contact our team</a> to discuss your items, access requirements and transport arrangements.</p>
 </IconRow>
 <IconRow heading="Same-Day Moves" icon={Clock} tone="neutral">
-<p>Need to move on short notice? Same-day service depends on crew and truck availability. Contact us early to check availability and arrange building access.</p>
+<p>Need to move on short notice? Same-day moves in Mirdif are available subject to availability and permits. Contact us early on 052 4848007 to check open crew slots and confirm community access.</p>
 <TableBox label="Same-Day Moves">
 <table>
 <thead><tr><th scope="col"><strong>Note:</strong> Need a villa move planned properly? Call +971 52 484 8007 for a video survey and written quote.</th></tr></thead>
@@ -391,7 +365,7 @@ table={<TableBox label="How much do movers cost in Mirdif?" dark price>
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Uptown Mirdif and apartment starting rates cover boxes, wrap, trained movers, a closed 3-ton truck and furniture dismantling and reassembly, with the exact total guided by household volume, floor access and route distance. Mirdif family villas, townhouses and offices receive one fixed written quote after a free video or on-site walkthrough, with no hidden gate or access charges.</p>
 </IconRow>
 <IconRow heading="What should the quote list?" icon={ReceiptText} tone="dark">
 <p>Crew, trucks, time window, materials, dismantling, extra items such as garden equipment, and waiting time. Ask about Salik and parking too. The quote should list crew size, truck size or number of trucks, time window, packing materials, dismantling, extra items such as garden equipment, trampolines and sheds, and waiting time. Ask about Salik and parking too. For a Mirdif villa, the quote must also count the majlis, the maid’s room, the garage or storeroom, and outdoor items separately — those are the zones most often missed, and they are what push a move from one day to two, or from one truck to two.</p>
@@ -400,7 +374,7 @@ side={<>
 <p>Because some are based on a survey and some are not. A quote given over the phone without knowing the number of rooms, garage contents and outdoor items is a guess, and the price on the day moves. Ask each company how they arrived at the number. Two other reasons quotes differ in Mirdif. First, access: older Mirdif streets have narrow inner roads, while Uptown Mirdif, Ghoroob, and Shorooq have managed access, gates, and parking rules — a truck that cannot park close, or a community that needs a permit, adds time. Second, volume: a Mirdif villa is not just its bedrooms. The majlis, garage, storeroom, and garden often hold as much as another room. A survey that walks through all six zones gives a firm number; a phone quote that only asks bedrooms does not.</p>
 </IconRow>
 <IconRow heading="What changes the price of a move in Mirdif?" icon={ReceiptText} tone="dark">
-<p>Volume matters more than bedroom count. Packing materials are already included in our starting prices. Specialist items (heavy carved majlis pieces, pianos, trampolines, sheds, heavy planters) add crew and dismantling time. Community permits, gate access, and parking distance add waiting time. Timing matters: October to March is busier, and summer heat slows loading, so an early morning start is planned. Moving from Mirdif to Sharjah or Ajman is priced as an inter-emirate move — distance, tolls and time change it — and it is quoted as one fixed price after the survey.</p>
+<p>Volume matters more than bedroom count. Packing materials are already included in our starting prices. Specialist items (heavy carved majlis pieces, trampolines, sheds and heavy planters) add crew and dismantling time; pianos are not moved by Noble and require a specialist piano mover. Community permits, gate access, and parking distance add waiting time. Timing matters: October to March is busier, and summer heat slows loading, so an early morning start is planned. Moving from Mirdif to Sharjah or Ajman is priced as an inter-emirate move — distance, tolls and time change it — and it is quoted as one fixed price after the survey.</p>
 <SiteImage file="mirdif-villa-inspection-and-moving-guide.webp" alt="Movers preparing household furniture outside a Mirdif villa" ratio="8/3" sizes="(min-width: 1024px) 640px, 100vw" />
 </IconRow>
 </>} />
@@ -586,6 +560,7 @@ side={<>
 </div>
 
 </Band>
+<ReviewsSection heading="What Mirdif customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Mirdif"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -598,38 +573,29 @@ footer={<>
 </div>
 </>}
 >
-<FaqItem question="How much does a Mirdif villa move cost?" open>
-<p>A Mirdif villa or townhouse move is priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees. Apartment moves in Mirdif and Uptown Mirdif start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, truck, dismantling and reassembly.</p>
+<FaqItem question="How much does a Mirdif villa or apartment move cost?" open>
+<p>Mirdif villas and townhouses are priced after a free video or on-site survey that counts all six zones—majlis, kitchen, bedrooms, maid&apos;s room, garage and garden—giving you one fixed written price. Apartments in Uptown Mirdif, Ghoroob and Shorooq start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need for a villa move?">
-<p>One to two weeks for a survey and quote. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="Do you move carved majlis furniture and floor seating in Mirdif villas?">
+<p>Yes. We wrap carved wooden frames and low tables in padded covers with corner protection, bag floor cushions in clean heavy-duty sacks and box decorative pieces separately so nothing is scuffed on narrow villa staircases.</p>
 </FaqItem>
-<FaqItem question="Can you move on a Friday or Saturday?">
-<p>Yes, subject to your community’s rules.</p>
+<FaqItem question="How do access and permits work in Uptown Mirdif, Ghoroob and Shorooq?">
+<p>Gated communities such as Uptown Mirdif, Ghoroob and Shorooq set their own move-in forms, gate permissions and parking rules, while older Mirdif sections have narrow inner lanes. You submit any community move form as the resident, and we supply our trade licence, truck plate and crew names beforehand.</p>
 </FaqItem>
-<FaqItem question="Do you move majlis furniture?">
-<p>Yes. We wrap wooden pieces and move cushions in large bags.</p>
+<FaqItem question="Can you dismantle garden furniture, trampolines and sheds?">
+<p>Yes, where it is safe to dismantle and rebuild them. Mention outdoor sets, heavy ceramic planters, trampolines or sheds during your free video survey so we include the extra tools, crew and truck space in your fixed quote.</p>
 </FaqItem>
-<FaqItem question="Can you dismantle a trampoline or shed?">
-<p>Yes, where it is safe to do so.</p>
+<FaqItem question="How do you plan moves from Mirdif to Sharjah or Ajman?">
+<p>We handle Mirdif to Sharjah and Ajman moves regularly with the same room-by-room crew, scheduling departure times around northern highway traffic and evening heavy-vehicle restrictions on Emirates Road so unloading stays on schedule.</p>
 </FaqItem>
-<FaqItem question="Do you provide packing boxes?">
-<p>Yes.</p>
+<FaqItem question="Can you coordinate a Mirdif villa clear-out around a flight date?">
+<p>Yes. Because Mirdif sits close to Dubai International Airport, many residents move around fixed departure dates. Tell us your flight and landlord handover dates early so we can sequence room packing, optional donation or disposal loads, and final clearance cleanly.</p>
 </FaqItem>
-<FaqItem question="Can you move me from Mirdif to Sharjah?">
-<p>Yes.</p>
+<FaqItem question="Do you offer weekend or same-day moves in Mirdif?">
+<p>We operate 24/7 and handle Friday, Saturday and same-day moves subject to availability and permits, provided your community allows weekend moving hours. For full 4- or 5-bedroom Mirdif villas, booking one to two weeks ahead gives time for a thorough survey.</p>
 </FaqItem>
-<FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="Can you take away furniture I do not want?">
-<p>Tell us in advance. Disposal is planned as a separate load.</p>
-</FaqItem>
-<FaqItem question="What if my move date depends on my visa or flight?">
-<p>Tell us early. We can plan a compact schedule.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your area, bedrooms and date.</p>
+<FaqItem question="Is my Mirdif villa move covered by cargo and transit insurance?">
+<p>Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Mirdif move includes cargo and transit insurance, subject to policy terms. Ask us to send the written policy terms alongside your fixed quote.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

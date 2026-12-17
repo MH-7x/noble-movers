@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-motor-city",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves apartments, villas and offices in Motor City, the community off Sheikh Mohammed Bin Zayed Road (E311) beside Dubai Sports City and Arabian Ranches. Motor City has two very different kinds of home: low-rise apartment buildings in Uptown Motor City, and family villas and townhouses in the Green Community. Each needs its own permit and its own plan. You get one fixed written price.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Every Motor City relocation is carried out under our Dubai Municipality licence with cargo and transit insurance included—backed by 2,500+ moves completed since 2018 and a 4.9 rating from over 700 reviews.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="motor-city-at-a-glance-for-movers" heading="Motor City at a glance for movers">
@@ -256,7 +257,7 @@ table={<TableBox label="How much does a move in Motor City cost?" dark price>
 </TableBox>}
 side={<>
 <IconRow icon={CircleCheck} tone="dark">
-<p>Prices include packing materials, crew, truck, dismantling and reassembly. Villas and offices are priced after a free survey, with one fixed written price. In Uptown Motor City the walk from the truck to the lift can add time, and in the Green Community the size of the villa and garden matters most.</p>
+<p>Prices include packing materials, crew, truck, dismantling and reassembly. Green Community villas and Motor City offices are quoted in writing after a free on-site or video survey, with no surprise fees on moving day. In Uptown Motor City the walk from the truck to the lift can add time, and in the Green Community the size of the villa and garden matters most.</p>
 </IconRow>
 </>} />
 <Band id="how-moving-day-runs-in-motor-city" tone="neutral" heading="How moving day runs in Motor City" intro={<>
@@ -302,6 +303,7 @@ side={<>
 <p>A 4.9 rating from more than 700 reviews, 2,500+ moves since 2018, a Dubai Municipality licence, cargo and transit insurance and 24/7 support.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Planning a move across Dubai from Uptown or the Green Community? See our citywide <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> and <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages for full service details.</p>
 </Band>
 <ReviewsSection heading="What Motor City customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Motor City"

@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -151,82 +152,73 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-1",
-          "name": "How much does a move in Al Quoz cost?",
+          "name": "How much does a home or commercial move in Al Quoz cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Al Quoz starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Warehouse, showroom and office moves are priced after a site visit. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Residential apartment moves in Al Quoz start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, including packing materials, crew, a 3-ton truck, dismantling and reassembly. Warehouses, showrooms, workshops and villas are quoted as one fixed written price after a free site or video survey."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-2",
-          "name": "How much notice do you need for a warehouse move?",
+          "name": "How do you survey and quote for an Al Quoz warehouse or showroom relocation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two to four weeks, depending on size. Call +971 52 484 8007 to check availability."
+            "text": "Call or WhatsApp 052 4848007 with your Al Quoz zone, unit type and target date. We arrange a free site visit or video walk-through to inspect roller-shutter clearance, racking, stock volume and loading yards before issuing a written itemised quote."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-3",
-          "name": "Can you dismantle and reassemble racking?",
+          "name": "Can you dismantle, label and reassemble warehouse racking in Al Quoz?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, and we label each section. Ask us about certification needs."
+            "text": "Yes. We label every upright, beam and shelf by bay code, bag the bolts by section, and rebuild the racking at your new unit once the floor is ready. If your racking requires third-party safety certification after reinstallation, let us know so we can schedule around your supplier."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-4",
-          "name": "Can you move stock without losing count?",
+          "name": "How do you keep stock counts accurate during an Al Quoz warehouse move?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, with counts signed at both ends."
+            "text": "Each pallet and carton is tagged with its contents and destination bay. We agree a signed count with your warehouse supervisor at the old unit and sign off again at the new unit so nothing is mixed or lost in transit."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-5",
-          "name": "Can you move artwork?",
+          "name": "Can you move an Al Quoz showroom or Alserkal Avenue gallery overnight?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Wrapping and crating are available."
+            "text": "Yes, where compound access and landlord rules allow. Many Al Quoz showrooms and studios schedule evening, overnight or Friday moves to avoid losing trading hours and to beat midday commercial traffic."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-6",
-          "name": "Can you move overnight?",
+          "name": "Are commercial stock, artwork and home moves in Al Quoz insured?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, where access allows."
+            "text": "Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Al Quoz residential or commercial move includes cargo and transit insurance, subject to policy terms. Artwork and glass displays can also be individually wrapped or crated."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-7",
-          "name": "Can you move a home in Al Quoz?",
+          "name": "Can you collect furniture from Al Quoz showrooms and deliver it to my home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "Yes. We regularly collect single items or full room sets from Al Quoz furniture showrooms and warehouses, wrap them for transit, deliver them anywhere in Dubai and assemble them in your home."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-8",
-          "name": "Can you collect furniture from Al Quoz showrooms?",
+          "name": "How do you handle roller-shutter access and heavy-vehicle traffic in Al Quoz Industrial Areas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, and deliver to your home."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-al-quoz#question-9",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with the unit, contents and date."
+            "text": "We check yard width, gate height and whether your unit has a dock or street-level shutter during the survey. Our closed 3-ton trucks navigate shared industrial yards easily, and we schedule loading in early mornings or evenings to avoid midday delivery bottlenecks."
           }
         }
       ]
@@ -288,7 +280,7 @@ actions={<>
 <p>We label each rack, beam and upright with a position code. Bolts and clips are bagged and tagged to each section. If your racking supplier needs to inspect or certify the new install, book them first, since some warranties and safety rules depend on it.</p>
 </IconRow>
 <IconRow heading="How do we move pallets and stock?" icon={MapPin} tone="white">
-<p>Palletised stock is moved with pallet trucks and, where the site and our equipment allow, forklifts. Cartons are moved in labelled crates or on pallets, and each pallet gets a tag with its contents and destination bay. For anything that needs a forklift or hydraulic lift, ask for \[equipment available — add details\] and confirm it on the survey. We do not promise equipment we have not confirmed.</p>
+<p>Palletised stock is moved with pallet trucks and, where the site and our equipment allow, forklifts. Cartons are moved in labelled crates or on pallets, and each pallet gets a tag with its contents and destination bay. For anything that needs a forklift or hydraulic lift, ask about our available handling equipment and confirm it on the survey. We do not promise equipment we have not confirmed.</p>
 </IconRow>
 <IconRow heading="How do we keep stock counts accurate?" icon={Users} tone="white">
 <p>We agree a count at the old unit and at the new one. You or your team sign both. Barcodes or labels are scanned where you have a system. If you do not, a simple list by pallet number works and takes little time.</p>
@@ -382,7 +374,7 @@ actions={<>
 <p>Collection from Al Quoz showrooms and warehouses and <Link href="/house-movers-in-dubai" className="link">delivery to homes across Dubai</Link>.</p>
 </Card>
 <Card heading="Small moves and single items" tone="neutral" icon={Truck}>
-<p>Fridges, sofas, machines and a few boxes.</p>
+<p>Fridges, sofas, machines and a few boxes, handled by our <Link href="/local-movers-in-dubai" className="link">local movers in Dubai</Link>.</p>
 </Card>
 </CardGrid>
 </Band>
@@ -407,7 +399,7 @@ side={<>
 <p>A full home move in Al Quoz with Noble Movers and Packers starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Warehouse, showroom and workshop moves are priced after a site survey, because racking, stock, equipment and downtime set the crew and the time.</p>
 </IconRow>
 <IconRow icon={Users} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Residential rates include cartons, wrapping, our crew, a 3-ton truck, and full dismantling and reassembly, with the final figure shaped by load volume, lift or stair access and route distance. Commercial warehouses, showrooms, villas and offices are assessed through a complimentary site visit or video survey so you receive one binding written price with zero hidden access surcharges.</p>
 </IconRow>
 <IconRow heading="What should a commercial quote say?" icon={ReceiptText} tone="dark">
 <p>Crew, truck count, equipment, time window, packing materials, racking and dismantling, stock handling, insurance and waiting time. It should also say what is excluded, such as specialist rigging or electrical work. In Al Quoz, a commercial quote should also list the order of the move, racking and shelving dismantling and reassembly, pallets and stock handling, stock-count accuracy, office space inside the warehouse if any, loading conditions, and heavy-vehicle restrictions. For a showroom or retail move it must also list display-item protection, signage and installations, and whether the move is overnight. For a home, staff accommodation, villa, or apartment move it must list home type, floor, lift, and parking, as for other Dubai home moves. Equipment availability must be stated in the quote — equipment that is not available on the day is a delay, not a detail.</p>
@@ -542,6 +534,7 @@ side={<>
 
 
 </Band>
+<ReviewsSection heading="What Al Quoz customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Al Quoz"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -554,32 +547,29 @@ footer={<>
 </div>
 </>}
 >
-<FaqItem question="How much does a move in Al Quoz cost?" open>
-<p>A full home move in Al Quoz starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Warehouse, showroom and office moves are priced after a site visit. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<FaqItem question="How much does a home or commercial move in Al Quoz cost?" open>
+<p>Residential apartment moves in Al Quoz start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, including packing materials, crew, a 3-ton truck, dismantling and reassembly. Warehouses, showrooms, workshops and villas are quoted as one fixed written price after a free site or video survey.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need for a warehouse move?">
-<p>Two to four weeks, depending on size. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="How do you survey and quote for an Al Quoz warehouse or showroom relocation?">
+<p>Call or WhatsApp 052 4848007 with your Al Quoz zone, unit type and target date. We arrange a free site visit or video walk-through to inspect roller-shutter clearance, racking, stock volume and loading yards before issuing a written itemised quote.</p>
 </FaqItem>
-<FaqItem question="Can you dismantle and reassemble racking?">
-<p>Yes, and we label each section. Ask us about certification needs.</p>
+<FaqItem question="Can you dismantle, label and reassemble warehouse racking in Al Quoz?">
+<p>Yes. We label every upright, beam and shelf by bay code, bag the bolts by section, and rebuild the racking at your new unit once the floor is ready. If your racking requires third-party safety certification after reinstallation, let us know so we can schedule around your supplier.</p>
 </FaqItem>
-<FaqItem question="Can you move stock without losing count?">
-<p>Yes, with counts signed at both ends.</p>
+<FaqItem question="How do you keep stock counts accurate during an Al Quoz warehouse move?">
+<p>Each pallet and carton is tagged with its contents and destination bay. We agree a signed count with your warehouse supervisor at the old unit and sign off again at the new unit so nothing is mixed or lost in transit.</p>
 </FaqItem>
-<FaqItem question="Can you move artwork?">
-<p>Yes. Wrapping and crating are available.</p>
+<FaqItem question="Can you move an Al Quoz showroom or Alserkal Avenue gallery overnight?">
+<p>Yes, where compound access and landlord rules allow. Many Al Quoz showrooms and studios schedule evening, overnight or Friday moves to avoid losing trading hours and to beat midday commercial traffic.</p>
 </FaqItem>
-<FaqItem question="Can you move overnight?">
-<p>Yes, where access allows.</p>
+<FaqItem question="Are commercial stock, artwork and home moves in Al Quoz insured?">
+<p>Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Al Quoz residential or commercial move includes cargo and transit insurance, subject to policy terms. Artwork and glass displays can also be individually wrapped or crated.</p>
 </FaqItem>
-<FaqItem question="Can you move a home in Al Quoz?">
-<p>Yes.</p>
+<FaqItem question="Can you collect furniture from Al Quoz showrooms and deliver it to my home?">
+<p>Yes. We regularly collect single items or full room sets from Al Quoz furniture showrooms and warehouses, wrap them for transit, deliver them anywhere in Dubai and assemble them in your home.</p>
 </FaqItem>
-<FaqItem question="Can you collect furniture from Al Quoz showrooms?">
-<p>Yes, and deliver to your home.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with the unit, contents and date.</p>
+<FaqItem question="How do you handle roller-shutter access and heavy-vehicle traffic in Al Quoz Industrial Areas?">
+<p>We check yard width, gate height and whether your unit has a dock or street-level shutter during the survey. Our closed 3-ton trucks navigate shared industrial yards easily, and we schedule loading in early mornings or evenings to avoid midday delivery bottlenecks.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

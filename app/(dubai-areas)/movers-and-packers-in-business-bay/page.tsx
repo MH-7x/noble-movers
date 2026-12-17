@@ -7,6 +7,7 @@ import { TrustBarMarquee } from "@/components/trust/trust-bar-marquee";
 import { QuoteV2 } from "@/components/quote/quote-v2";
 import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { Hero, Band, SplitRow, Prose, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -149,109 +150,73 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-1",
-          "name": "How much does a move in Business Bay cost?",
+          "name": "How much does an apartment or office move in Business Bay cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Business Bay starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Office floors, shops, clinics and showroom units are confirmed after the lift, loading bay and permit window are known. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Apartment moves in Business Bay start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, covering packing materials, crew, a 3-ton truck, dismantling and reassembly. Offices, podium shops, clinics and showrooms are priced as one fixed written figure after a free survey."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-2",
-          "name": "How much notice do you need for an office move?",
+          "name": "Can you quote for a Business Bay office or tower apartment by video call?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For a small office, one to two weeks. For a larger office, three to four weeks so we can survey and plan. Call +971 52 484 8007 to check availability."
+            "text": "Yes. Call or WhatsApp 052 4848007 with your tower name, floor and move date. We complete a quick video walk-through for apartments or small offices, or visit on site for full office floors, then send an itemised written quote covering crew, trucks and loading-bay timing."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-3",
-          "name": "Can you move us after office hours?",
+          "name": "How do Business Bay move-in permits and RealConnect approvals work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, where the building allows it. We schedule crews to your permitted window."
+            "text": "Most Business Bay towers require a move permit, Ejari, Emirates ID and a reserved service lift or loading-bay slot, with Dubai Properties towers typically using the RealConnect portal about two business days ahead. You submit the permit request to building management, and we supply our trade licence, truck plate and crew names."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-4",
-          "name": "Do you pack confidential files?",
+          "name": "Can you relocate a Business Bay office after hours or over a weekend?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Boxes are sealed and counted, and we deliver them to your named contact. Tell us if you need extra handling for sensitive material."
+            "text": "Yes, wherever your commercial tower allows evening or weekend access. Many Business Bay offices book after-hours crews to avoid peak commuter lift traffic and keep their team productive on Monday morning."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-5",
-          "name": "Can you handle IT equipment?",
+          "name": "How do you handle Business Bay towers with busy lifts or no dedicated service lift?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We move it carefully, and your IT provider disconnects and reconnects. We label cables and equipment."
+            "text": "In mixed-use towers along Marasi Drive or Al Abraj Street, we book mid-morning weekday or early weekend slots to avoid the 8–9 am and 5–7 pm rush. Where a tower only has padded passenger lifts, we assign extra crew and dismantle long items ahead of time to keep lift trips short."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-6",
-          "name": "Do you move furniture from serviced apartments?",
+          "name": "Do you dismantle modular workstations, handle IT equipment and seal confidential files?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only what belongs to you. Furnished units have landlord-owned furniture that stays. We move your personal items."
+            "text": "Yes. We dismantle and rebuild desks, boardroom tables and modular workstations, pack confidential archives in sealed numbered cartons handed directly to your named contact, and wrap monitors and servers once your IT provider disconnects them."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-7",
-          "name": "What if my building does not allow evening moves?",
+          "name": "Are Business Bay apartment and commercial moves covered by transit insurance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We plan a daytime slot with extra crew to shorten the lift phase."
+            "text": "Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every residential or commercial move in Business Bay includes cargo and transit insurance, subject to policy terms, plus lift padding and door-frame guards to protect your security deposit."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-8",
-          "name": "Will you dismantle office partitions and workstations?",
+          "name": "Can you handle a same-day move or investor unit turnaround in Business Bay?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. We dismantle and reassemble desks, tables and modular workstations."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-9",
-          "name": "Is Salik or parking included in the quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ask for it in writing. A good quote states what is included."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-10",
-          "name": "Can you move a single item or a small load?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Small moves and single items can be booked."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-11",
-          "name": "What areas near Business Bay do you also serve?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Downtown Dubai, DIFC, Al Quoz, Al Barsha, Jumeirah, Dubai Hills, JVC, Nad Al Sheba and Al Sufouh."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-business-bay#question-12",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with the tower, floor, date and a list of large items."
+            "text": "Yes, we take same-day requests and short-notice investor flat turnarounds in Business Bay, subject to availability and permits. As soon as your building approves the lift booking and gate pass, our crew can be dispatched."
           }
         }
       ]
@@ -271,7 +236,7 @@ actions={<>
 <Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
-<p>Business Bay is a business district and a residential district on the same streets. On one floor you find a law firm, on the next a family renting a two-bedroom. , Noble Movers and Packers moves both: apartments, serviced units, small offices and full office floors, with after-hours scheduling and lift booking built into the plan. Call +971 52 484 8007 to get a quote for your tower.</p>
+<p>Business Bay is a business district and a residential district on the same streets. On one floor you find a law firm, on the next a family renting a two-bedroom. Noble Movers and Packers moves both: apartments, serviced units, small offices and full office floors, with after-hours scheduling and lift booking built into the plan. Call +971 52 484 8007 to get a quote for your tower.</p>
 <Callout>
 <p><strong>Note:</strong> <Link href="/office-movers-in-dubai" className="link">Moving an office</Link> or apartment in Business Bay? Call or WhatsApp <a href="tel:+971524848007" className="link">+971 52 484 8007</a> with your tower, floor and preferred date.</p>
 </Callout>
@@ -346,7 +311,7 @@ actions={<>
 <p>Desks, IT, files, safes, pantry and reception. After-hours crews. Floor plans for placement.</p>
 </Card>
 <Card heading="Apartment and villa moves" tone="white" icon={Building2}>
-<p>Studios to four-bedroom apartments, with packing, dismantling and reassembly.</p>
+<p>Studios to four-bedroom flats handled by our <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link>, with packing, dismantling and reassembly.</p>
 </Card>
 <Card heading="Packing services" tone="white" icon={Package}>
 <p>Full packing for homes, and document and archive packing for offices, with inventory lists.</p>
@@ -355,7 +320,7 @@ actions={<>
 <p>Workstations, wardrobes, beds and meeting tables. Hardware is bagged and labelled.</p>
 </Card>
 <Card heading="Same-day moves" tone="white" icon={Clock}>
-<p>When the building allows, we handle same-day requests. Tell us the tower and time on the first call.</p>
+<p>We handle same-day requests subject to availability and permits. Tell us the tower and time on the first call.</p>
 </Card>
 </CardGrid>
 </Band>
@@ -377,7 +342,7 @@ table={<TableBox label="How much do movers and packers in Business Bay cost?" da
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Apartment prices include cartons, protective wrapping, our crew, a closed 3-ton truck, and furniture dismantling and reassembly. Final rates reflect your load size, tower lift and loading-bay access, and travel distance. Commercial offices, podium shops and larger units are surveyed free of charge — in person or via video — and confirmed as one fixed written quote with zero hidden tower surcharges.</p>
 </IconRow>
 <IconRow heading="What should an office moving quote include?" icon={ReceiptText} tone="dark">
 <p>Crew size, truck count, time window, number of workstations, IT handling, packing materials, insurance cover and any waiting time. Ask if the quote covers a second trip or an extra floor. Ask what happens if the building extends the lift booking or changes the time. In Business Bay, an office quote should also list the lift and loading bay slot, booked by the hour, the access cards and permits, and whether the move is after office hours or over a weekend. It must list confidential-file packing separately, IT equipment separately, office partitions and workstations separately, and whether Salik and parking are included or charged separately — a quote that does not say is not comparable. For an apartment, serviced apartment, or investor unit, it must list floor, lift access, parking, and whether the move-out cleaning or clearance for the deposit is included. For a shop, clinic, or showroom unit, it must list display and equipment handling separately.</p>
@@ -496,6 +461,7 @@ side={<>
 </IconRow>
 </ul>
 </SplitRow>
+<ReviewsSection heading="What Business Bay customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Business Bay"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -508,41 +474,29 @@ footer={<>
 </div>
 </>}
 >
-<FaqItem question="How much does a move in Business Bay cost?" open>
-<p>A full home move in Business Bay starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Office floors, shops, clinics and showroom units are confirmed after the lift, loading bay and permit window are known. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<FaqItem question="How much does an apartment or office move in Business Bay cost?" open>
+<p>Apartment moves in Business Bay start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom flat, covering packing materials, crew, a 3-ton truck, dismantling and reassembly. Offices, podium shops, clinics and showrooms are priced as one fixed written figure after a free survey.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need for an office move?">
-<p>For a small office, one to two weeks. For a larger office, three to four weeks so we can survey and plan. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="Can you quote for a Business Bay office or tower apartment by video call?">
+<p>Yes. Call or WhatsApp 052 4848007 with your tower name, floor and move date. We complete a quick video walk-through for apartments or small offices, or visit on site for full office floors, then send an itemised written quote covering crew, trucks and loading-bay timing.</p>
 </FaqItem>
-<FaqItem question="Can you move us after office hours?">
-<p>Yes, where the building allows it. We schedule crews to your permitted window.</p>
+<FaqItem question="How do Business Bay move-in permits and RealConnect approvals work?">
+<p>Most Business Bay towers require a move permit, Ejari, Emirates ID and a reserved service lift or loading-bay slot, with Dubai Properties towers typically using the RealConnect portal about two business days ahead. You submit the permit request to building management, and we supply our trade licence, truck plate and crew names.</p>
 </FaqItem>
-<FaqItem question="Do you pack confidential files?">
-<p>Yes. Boxes are sealed and counted, and we deliver them to your named contact. Tell us if you need extra handling for sensitive material.</p>
+<FaqItem question="Can you relocate a Business Bay office after hours or over a weekend?">
+<p>Yes, wherever your commercial tower allows evening or weekend access. Many Business Bay offices book after-hours crews to avoid peak commuter lift traffic and keep their team productive on Monday morning.</p>
 </FaqItem>
-<FaqItem question="Can you handle IT equipment?">
-<p>We move it carefully, and your IT provider disconnects and reconnects. We label cables and equipment.</p>
+<FaqItem question="How do you handle Business Bay towers with busy lifts or no dedicated service lift?">
+<p>In mixed-use towers along Marasi Drive or Al Abraj Street, we book mid-morning weekday or early weekend slots to avoid the 8–9 am and 5–7 pm rush. Where a tower only has padded passenger lifts, we assign extra crew and dismantle long items ahead of time to keep lift trips short.</p>
 </FaqItem>
-<FaqItem question="Do you move furniture from serviced apartments?">
-<p>Only what belongs to you. Furnished units have landlord-owned furniture that stays. We move your personal items.</p>
+<FaqItem question="Do you dismantle modular workstations, handle IT equipment and seal confidential files?">
+<p>Yes. We dismantle and rebuild desks, boardroom tables and modular workstations, pack confidential archives in sealed numbered cartons handed directly to your named contact, and wrap monitors and servers once your IT provider disconnects them.</p>
 </FaqItem>
-<FaqItem question="What if my building does not allow evening moves?">
-<p>We plan a daytime slot with extra crew to shorten the lift phase.</p>
+<FaqItem question="Are Business Bay apartment and commercial moves covered by transit insurance?">
+<p>Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every residential or commercial move in Business Bay includes cargo and transit insurance, subject to policy terms, plus lift padding and door-frame guards to protect your security deposit.</p>
 </FaqItem>
-<FaqItem question="Will you dismantle office partitions and workstations?">
-<p>Yes. We dismantle and reassemble desks, tables and modular workstations.</p>
-</FaqItem>
-<FaqItem question="Is Salik or parking included in the quote?">
-<p>Ask for it in writing. A good quote states what is included.</p>
-</FaqItem>
-<FaqItem question="Can you move a single item or a small load?">
-<p>Yes. Small moves and single items can be booked.</p>
-</FaqItem>
-<FaqItem question="What areas near Business Bay do you also serve?">
-<p>Downtown Dubai, DIFC, Al Quoz, Al Barsha, Jumeirah, Dubai Hills, JVC, Nad Al Sheba and Al Sufouh.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with the tower, floor, date and a list of large items.</p>
+<FaqItem question="Can you handle a same-day move or investor unit turnaround in Business Bay?">
+<p>Yes, we take same-day requests and short-notice investor flat turnarounds in Business Bay, subject to availability and permits. As soon as your building approves the lift booking and gate pass, our crew can be dispatched.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

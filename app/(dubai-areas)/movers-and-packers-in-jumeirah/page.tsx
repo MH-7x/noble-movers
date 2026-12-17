@@ -9,6 +9,7 @@ import { FaqAccordion, FaqItem } from "@/components/faq/faq-accordion";
 import { ProcessRoute, ProcessStep } from "@/components/process/process-route";
 import { processIcons } from "@/components/process/process-icons";
 import { Hero, Band, SplitRow, CardGrid, Card, Callout, CtaBar, TableBox, IconRow, PriceBand } from "@/components/page/blocks";
+import { ReviewsSection } from "@/components/reviews/reviews-section";
 import { JsonLd } from "@/components/ui/json-ld";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -77,7 +78,7 @@ const schema = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Movers and Packers in Jumeirah",
+          "name": "Jumeirah",
           "item": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah"
         }
       ]
@@ -154,88 +155,70 @@ const schema = {
           "name": "How much does a move in Jumeirah cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A full home move in Jumeirah starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Jumeirah and Umm Suqeim villas, art and antiques are confirmed after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees."
+            "text": "Apartments in Jumeirah and on Palm Jumeirah start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Jumeirah, Umm Suqeim and Al Wasl villas, plus homes with fine art, antiques or large gardens, receive one fixed written quote after a free video or on-site survey."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-2",
-          "name": "How much notice do you need for a villa move?",
+          "name": "What if my Jumeirah street is too narrow or has low trees for a large truck?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "One to two weeks for a survey and quote. Call +971 52 484 8007 to check availability."
+            "text": "Send us a Google Maps pin and a photo of your villa gate before moving day. We dispatch a truck profile that clears overhanging branches and narrow Jumeirah 1, 2 and 3 lanes, or stage from the nearest legal bay with extra carriers so the schedule stays on track."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-3",
-          "name": "Can you move me to or from Palm Jumeirah?",
+          "name": "Can you move villas and apartments to or from Palm Jumeirah?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Apply for the permit early and give us the frond and building details."
+            "text": "Yes. Apply for your Nakheel or building move permit early and share your frond or tower name so we can plan around Palm trunk traffic and gate security checks."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-4",
-          "name": "Can you move antiques?",
+          "name": "How do you pack antiques, carved wood and framed artwork in Jumeirah villas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Tell us what you have so we plan wrapping and crew."
+            "text": "Carved furniture is wrapped in padded blankets and corner guards and carried upright, while mirrors and framed art receive face protection and dedicated cartons or custom crating after a survey. Hand-made rugs are rolled dry and wrapped without folding."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-5",
-          "name": "Can you move artwork?",
+          "name": "Do you relocate clinics, salons and offices operating in converted Jumeirah villas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, with wrapping and crating options."
+            "text": "Yes. We schedule commercial villa moves after hours or on a closed day to protect your trading hours, boxing and sealing client files while moving furniture and disconnected equipment."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-6",
-          "name": "Do you dismantle furniture?",
+          "name": "How does coastal humidity or rain affect packing in Jumeirah?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes."
+            "text": "Near the beach, wood and upholstery can hold moisture that causes mould if sealed in plastic too soon. We check items are dry before wrapping, carry waterproof covers for winter rain and keep boxes sealed against wind-blown sand."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-7",
-          "name": "Can you move a clinic or salon?",
+          "name": "Can you arrange a same-day move in Jumeirah?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, after hours or on a closed day."
+            "text": "Same-day moves in Jumeirah are available subject to availability and permits—call 052 4848007 before 10 am with your street pin, home size and any community access requirements."
           }
         },
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-8",
-          "name": "Is my move insured?",
+          "name": "Are Jumeirah villa moves and high-value items covered by transit insurance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-9",
-          "name": "What if the street is too narrow for a large truck?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We send a smaller truck or carry from the nearest allowed point."
-          }
-        },
-        {
-          "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah#question-10",
-          "name": "How do I request a quote?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or WhatsApp +971 52 484 8007 with your area, home type, date and special items."
+            "text": "Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Jumeirah move includes cargo and transit insurance, subject to policy terms. We can also prepare a written itemised inventory for antiques and artwork and provide policy terms in writing."
           }
         }
       ]
@@ -348,7 +331,7 @@ actions={<>
 <p>Hand-made rugs are rolled, wrapped and moved without folding. Damp rugs must be dry before rolling. We advise on cleaning before the move.</p>
 </IconRow>
 <IconRow heading="Can you take an inventory of valuables?" icon={Users} tone="white">
-<p>Yes. We list and photograph high-value items before loading and check them at delivery. Ask for \[insurance details\] and the terms of cover.</p>
+<p>Yes. We list and photograph high-value items before loading and check them at delivery. Ask for our cargo and transit insurance policy terms in writing.</p>
 <TableBox label="Can you take an inventory of valuables?">
 <table>
 <thead><tr><th scope="col"><strong>Note:</strong> Moving valuable furniture or art? Call +971 52 484 8007 and tell us what you have. We plan wrapping and crating before quoting.</th></tr></thead>
@@ -385,7 +368,7 @@ actions={<>
 
 <ul role="list" className="grid grid-cols-1 gap-4">
 <IconRow heading="Villa and Apartment Moving" icon={Building2} tone="white">
-<p>We handle villa and apartment relocations in Jumeirah, including furniture protection, packing, loading and transport. Explore our <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> for residential moves.</p>
+<p>We handle villa and apartment relocations in Jumeirah, including furniture protection, packing, loading and transport. Explore our <Link href="/villa-movers-in-dubai" className="link"><strong>villa movers in Dubai</strong></Link> and <Link href="/house-movers-in-dubai" className="link"><strong>home moving services in Dubai</strong></Link> for residential moves.</p>
 </IconRow>
 <IconRow heading="Packing and Unpacking" icon={PackageOpen} tone="white">
 <p>Our team packs household items room by room, using suitable materials for fragile belongings, artwork and valuable items. Learn more about our <Link href="/house-movers-in-dubai" className="link"><strong>packing and unpacking services in Dubai</strong></Link>.</p>
@@ -400,7 +383,7 @@ actions={<>
 <p>Some <Link href="/villa-movers-in-jumeirah-1-2-3" className="link">Jumeirah villas</Link> operate as clinics, salons, studios and offices. We help relocate office furniture, equipment and supplies, with planning based on property access and the items being moved. See our <Link href="/office-movers-in-dubai" className="link"><strong>office relocation services in Dubai</strong></Link>.</p>
 </IconRow>
 <IconRow heading="Same-day moves" icon={Clock} tone="white">
-<p>If access and crew are available. Call before 10 am.</p>
+<p>Available subject to availability and permits. Call 052 4848007 before 10 am.</p>
 <SiteImage file="jumeirah-clinic-move-with-noble-movers.webp" alt="Villa street with mature trees and overhead cables beside a moving truck" ratio="8/3" sizes="(min-width: 1024px) 640px, 100vw" />
 </IconRow>
 </ul>
@@ -443,10 +426,10 @@ table={<TableBox label="How much do movers cost in Jumeirah?" dark price>
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Apartment rates cover cartons, wrap, crew, a closed 3-ton truck and furniture dismantling and reassembly, adjusted only for total volume, building access and travel distance. Jumeirah villas, beachfront compounds and converted-villa clinics are surveyed free by video or on-site visit before we confirm one written fixed price with no hidden access surcharges.</p>
 </IconRow>
 <IconRow heading="Same-day moves" icon={Clock} tone="dark">
-<p>If access and crew are available. Call before 10 am.</p>
+<p>Available subject to availability and permits. Call 052 4848007 before 10 am.</p>
 </IconRow>
 </>} />
 <SplitRow id="what-should-a-jumeirah-quote-say" tone="neutral" heading="What should a Jumeirah quote say?" intro={<>
@@ -577,11 +560,12 @@ side={<>
 
 </Band>
 <Band id="moving-out-of-jumeirah-to-another-area" heading="Moving out of Jumeirah to another area" intro={<>
-<p>Jumeirah residents move to Dubai Hills, Arabian Ranches, Emirates Hills, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link> or Abu Dhabi. Some relocate abroad. We plan the route, the timing and the requirements at each end.</p>
+<p>Jumeirah residents move to Dubai Hills, Arabian Ranches, Emirates Hills, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link>, <Link href="/movers-and-packers-in-jumeirah-golf-estates" className="link">Jumeirah Golf Estates</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link> or Abu Dhabi. We plan the route, the timing and the requirements at each end across the UAE.</p>
 </>}>
 
 
 </Band>
+<ReviewsSection heading="What Jumeirah customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Jumeirah"
 footer={<>
 <h3 className="text-lg sm:text-xl">Nearby Areas We Serve</h3>
@@ -595,34 +579,28 @@ footer={<>
 </>}
 >
 <FaqItem question="How much does a move in Jumeirah cost?" open>
-<p>A full home move in Jumeirah starts from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom apartment, including packing materials, crew, truck, dismantling and reassembly. Jumeirah and Umm Suqeim villas, art and antiques are confirmed after a survey. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees.</p>
+<p>Apartments in Jumeirah and on Palm Jumeirah start from AED 550 for a studio, AED 800 for a 1-bedroom, AED 1,350 for a 2-bedroom and AED 1,550 for a 3-bedroom, including packing materials, crew, a closed 3-ton truck, dismantling and reassembly. Jumeirah, Umm Suqeim and Al Wasl villas, plus homes with fine art, antiques or large gardens, receive one fixed written quote after a free video or on-site survey.</p>
 </FaqItem>
-<FaqItem question="How much notice do you need for a villa move?">
-<p>One to two weeks for a survey and quote. Call +971 52 484 8007 to check availability.</p>
+<FaqItem question="What if my Jumeirah street is too narrow or has low trees for a large truck?">
+<p>Send us a Google Maps pin and a photo of your villa gate before moving day. We dispatch a truck profile that clears overhanging branches and narrow Jumeirah 1, 2 and 3 lanes, or stage from the nearest legal bay with extra carriers so the schedule stays on track.</p>
 </FaqItem>
-<FaqItem question="Can you move me to or from Palm Jumeirah?">
-<p>Yes. Apply for the permit early and give us the frond and building details.</p>
+<FaqItem question="Can you move villas and apartments to or from Palm Jumeirah?">
+<p>Yes. Apply for your Nakheel or building move permit early and share your frond or tower name so we can plan around Palm trunk traffic and gate security checks.</p>
 </FaqItem>
-<FaqItem question="Can you move antiques?">
-<p>Yes. Tell us what you have so we plan wrapping and crew.</p>
+<FaqItem question="How do you pack antiques, carved wood and framed artwork in Jumeirah villas?">
+<p>Carved furniture is wrapped in padded blankets and corner guards and carried upright, while mirrors and framed art receive face protection and dedicated cartons or custom crating after a survey. Hand-made rugs are rolled dry and wrapped without folding.</p>
 </FaqItem>
-<FaqItem question="Can you move artwork?">
-<p>Yes, with wrapping and crating options.</p>
+<FaqItem question="Do you relocate clinics, salons and offices operating in converted Jumeirah villas?">
+<p>Yes. We schedule commercial villa moves after hours or on a closed day to protect your trading hours, boxing and sealing client files while moving furniture and disconnected equipment.</p>
 </FaqItem>
-<FaqItem question="Do you dismantle furniture?">
-<p>Yes.</p>
+<FaqItem question="How does coastal humidity or rain affect packing in Jumeirah?">
+<p>Near the beach, wood and upholstery can hold moisture that causes mould if sealed in plastic too soon. We check items are dry before wrapping, carry waterproof covers for winter rain and keep boxes sealed against wind-blown sand.</p>
 </FaqItem>
-<FaqItem question="Can you move a clinic or salon?">
-<p>Yes, after hours or on a closed day.</p>
+<FaqItem question="Can you arrange a same-day move in Jumeirah?">
+<p>Same-day moves in Jumeirah are available subject to availability and permits—call 052 4848007 before 10 am with your street pin, home size and any community access requirements.</p>
 </FaqItem>
-<FaqItem question="Is my move insured?">
-<p>Noble Movers and Packers is fully licensed by Dubai Municipality, and every move includes cargo and transit insurance, subject to policy terms. Ask for the policy in writing.</p>
-</FaqItem>
-<FaqItem question="What if the street is too narrow for a large truck?">
-<p>We send a smaller truck or carry from the nearest allowed point.</p>
-</FaqItem>
-<FaqItem question="How do I request a quote?">
-<p>Call or WhatsApp +971 52 484 8007 with your area, home type, date and special items.</p>
+<FaqItem question="Are Jumeirah villa moves and high-value items covered by transit insurance?">
+<p>Yes. Noble Movers and Packers is licensed by Dubai Municipality, and every Jumeirah move includes cargo and transit insurance, subject to policy terms. We can also prepare a written itemised inventory for antiques and artwork and provide policy terms in writing.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

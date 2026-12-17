@@ -25,6 +25,9 @@ export default function ThankYouPage() {
           hours a day. If your move is urgent, call or WhatsApp us on{" "}
           {siteConfig.phoneDisplay}.
         </p>
+        <p className="mt-3 text-sm font-semibold sm:text-base">
+          We typically respond within 1 hour.
+        </p>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
           <Button action="link" href="/" size="lg">
             Back to Home

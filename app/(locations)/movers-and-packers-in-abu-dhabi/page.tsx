@@ -240,10 +240,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-abu-dhabi#question-12",
-          "name": "Which payment methods do you accept?",
+          "name": "Do I need a move-in or move-out permit for Abu Dhabi communities like Al Reem Island or Yas Island?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "Many managed towers and master communities in Abu Dhabi — including Aldar properties on Al Reem Island, Yas Island, Saadiyat Island and Al Raha Beach — require a move-in or move-out permit and a service-lift booking before a crew can enter. You apply as the resident or tenant through building management or Live Aldar, and we supply our trade licence and insurance certificate for your file and schedule our arrival around your approved slot."
           }
         }
       ]
@@ -347,7 +347,7 @@ table={<>
 </TableBox>
 <div className="mt-5 space-y-3">
 <p>For an initial budget, the table below shows Noble Movers and Packers starting prices for a full home move within Dubai. Abu Dhabi and inter-emirate moves add travel distance, so request a local quote to find out what your particular Abu Dhabi move will cost.</p>
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges. Moves within Abu Dhabi or between emirates are quoted separately.</p>
+<p>Every quotation covers packing materials, the moving crew, our covered truck, and standard furniture dismantling and reassembly. What you pay is shaped by your actual inventory volume, lift or stair access at both Abu Dhabi addresses, and the travel leg. Villas and commercial offices receive a complimentary in-person or video survey followed by a single written fixed price, with no hidden extras or surprise access fees. Local Abu Dhabi moves and Dubai–Abu Dhabi routes are quoted individually.</p>
 </div>
 </>}
 side={<>
@@ -478,8 +478,8 @@ side={<>
 <FaqItem question="Does a move from Dubai to Abu Dhabi cost more?">
 <p>Yes, a little, because the distance adds driving time for the crew and truck. You still get one fixed price in writing after a free survey, with no charges added on the day.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="Do I need a move-in or move-out permit for Abu Dhabi communities like Al Reem Island or Yas Island?">
+<p>Many managed towers and master communities in Abu Dhabi — including Aldar properties on Al Reem Island, Yas Island, Saadiyat Island and Al Raha Beach — require a move-in or move-out permit and a service-lift booking before a crew can enter. You apply as the resident or tenant through building management or Live Aldar, and we supply our trade licence and insurance certificate for your file and schedule our arrival around your approved slot.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

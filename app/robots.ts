@@ -8,6 +8,14 @@ import { abs } from "@/lib/schema";
  * crawlers at the sitemap and keep Next's internals out of the index.
  */
 export default function robots(): MetadataRoute.Robots {
+  const isProduction = process.env.VERCEL_ENV === "production" || !process.env.VERCEL_ENV;
+
+  if (!isProduction) {
+    return {
+      rules: [{ userAgent: "*", disallow: "/" }],
+    };
+  }
+
   return {
     rules: [
       {

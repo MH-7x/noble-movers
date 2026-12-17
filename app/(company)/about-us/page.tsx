@@ -121,7 +121,7 @@ const schema = {
           "name": "Which areas do you serve?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We serve Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain and Fujairah. Contact us to confirm availability for your move."
+            "text": "We serve Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain, Fujairah and Umm Al Quwain. Contact us to confirm availability for your move."
           }
         },
         {
@@ -148,7 +148,7 @@ const schema = {
           "name": "Which moving services do you provide?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We offer local, house, furniture, office, apartment and villa moving, plus same-day moves, unpacking, handyman work and appliance disconnection."
+            "text": "We offer local, house, furniture, office, apartment and villa moving, plus same-day moves (subject to availability and permits), unpacking, handyman work and appliance disconnection."
           }
         }
       ]
@@ -167,7 +167,7 @@ actions={<>
 <Button action="link" href="/contact-us#quote" size="md" variant="neutral">Get a Free Moving Quote</Button>
 </>}
 >
-<p>We&apos;re a Dubai-based moving and packing company helping families and businesses relocate across the UAE since 2018. Our team handles packing, furniture dismantling, transport and reassembly, with unpacking, appliance disconnection and same-day moves available when you need them.</p>
+<p>We&apos;re a Dubai-based moving and packing company helping families and businesses relocate across the UAE since 2018. Our team handles packing, furniture dismantling, transport and reassembly, with unpacking, appliance disconnection and same-day moves available, subject to availability and permits.</p>
 <p>Having completed more than 2,500 moves, we know how much the details matter: booking the service lift, protecting fragile belongings and making sure you understand the cost before moving day.</p>
 </Hero>
 <SplitRow id="our-story-moving-dubai-since-2018" heading="Our Story — Moving Dubai Since 2018" aside={<SiteImage file="noble-movers-and-packers-crew-carrying-furniture-from-apartment-tower.webp" alt="Noble Movers and Packers crew carrying furniture from a Dubai apartment tower to a covered truck" ratio="4/3" sizes="(min-width: 1024px) 480px, 100vw" />}>
@@ -272,7 +272,7 @@ valuesHeading="Our Core Values">
 <p>Yes. We help coordinate building access and moving approvals where required. Requirements vary by building and community, so tell us about any restrictions when requesting your quote.</p>
 </FaqItem>
 <FaqItem question="Which areas do you serve?">
-<p>We serve Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain and Fujairah. Contact us to confirm availability for your move.</p>
+<p>We serve Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Al Ain, Fujairah and Umm Al Quwain. Contact us to confirm availability for your move.</p>
 </FaqItem>
 <FaqItem question="Which payment methods do you accept?">
 <p>We accept cash, debit and credit cards, and bank transfer. The amount and payment method are confirmed in writing before moving day.</p>
@@ -281,7 +281,7 @@ valuesHeading="Our Core Values">
 <p>Call or WhatsApp +971 52 484 8007, or use our website quote form.</p>
 </FaqItem>
 <FaqItem question="Which moving services do you provide?">
-<p>We offer local, house, furniture, office, apartment and villa moving, plus same-day moves, unpacking, handyman work and appliance disconnection.</p>
+<p>We offer local, house, furniture, office, apartment and villa moving, plus same-day moves (subject to availability and permits), unpacking, handyman work and appliance disconnection.</p>
 </FaqItem>
 </FaqAccordion>
 <Band id="planning-a-move-talk-to-our-team" heading="Planning a Move? Talk to Our Team" intro={<>

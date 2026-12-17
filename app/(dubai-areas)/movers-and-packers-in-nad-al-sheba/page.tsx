@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-nad-al-sheba",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves family villas in Nad Al Sheba, the residential area south of Ras Al Khor and east of Meydan, sometimes spelled Nad Al Shiba. Nad Al Sheba has two kinds of home. Older family villas in Nad Al Sheba 1 to 4 sit on open streets with large plots and heavy traditional furniture. The newer Nad Al Sheba Gardens homes are inside a gated, developer-managed community with its own move rules. We plan each kind differently and give you one fixed written price after a free survey.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>With more than 2,500 Dubai moves completed since 2018 and a 4.9 rating from 700+ customer reviews, our Dubai Municipality-licensed crews include full cargo and transit insurance on every Nad Al Sheba relocation.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="established-family-villas-or-new-gardens-homes" heading="Established family villas or new Gardens homes?">
@@ -251,7 +252,7 @@ actions={<>
 </div>
 </Band>
 <Band id="how-much-does-a-move-in-nad-al-sheba-cost" tone="neutral" heading="How much does a move in Nad Al Sheba cost?" intro={<>
-<p>Villas are priced after a free survey, in person or by video, and you get one fixed written price. It includes packing materials, crew, truck, dismantling and reassembly. Curtain hanging, TV mounting, AC disconnection and art crating can be added as separate lines.</p>
+<p>We price Nad Al Sheba villas after a complimentary in-person or video survey, confirming one fixed amount in writing with zero hidden charges. Packing materials, crew, 3-ton trucks, dismantling and reassembly are all included. Curtain hanging, TV mounting, AC disconnection and art crating can be added as separate lines.</p>
 <p>In Nad Al Sheba the price mostly depends on how much the home holds, the number of truck loads, heavy pieces that need extra crew, and the distance to your new home. For apartments, our starting prices are AED 550 for a studio, AED 800 for one bedroom, AED 1,350 for two and AED 1,550 for three.</p>
 </>} />
 <Band id="how-a-nad-al-sheba-move-runs" heading="How a Nad Al Sheba move runs" intro={<>
@@ -306,6 +307,7 @@ actions={<>
 <p>Since 2018 Noble has completed more than 2,500 moves, holds a 4.9 rating from 700+ reviews, is licensed by Dubai Municipality and insures every move. Support is open 24/7.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Relocating a family home from Nad Al Sheba to another neighbourhood? Explore our <Link href="/house-movers-in-dubai" className="link">house movers in Dubai</Link> and <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> pages for full citywide options.</p>
 </Band>
 <ReviewsSection heading="What Nad Al Sheba customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Nad Al Sheba"

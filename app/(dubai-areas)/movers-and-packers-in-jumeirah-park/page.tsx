@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-jumeirah-park",
@@ -209,7 +210,7 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves villas in Jumeirah Park, the Nakheel villa community between Sheikh Zayed Road, Jumeirah Islands and Al Furjan. Jumeirah Park is almost all standalone villas with gardens, in three main styles: Legacy, Regional and Heritage. A move here depends on two things: getting the Nakheel move permit approved, and handling a large amount of garden and outdoor furniture. We survey every villa and give you one fixed written price.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and includes cargo and transit insurance on every move.</p>
+<p>Families across Jumeirah Park rely on our Dubai Municipality-licensed crews—backed by more than 2,500 completed moves since 2018, a 4.9 rating from over 700 customer reviews, and cargo and transit insurance included as standard.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="jumeirah-park-at-a-glance-for-movers" heading="Jumeirah Park at a glance for movers">
@@ -258,7 +259,7 @@ actions={<>
 <CtaBar><strong>Send us your Jumeirah Park street, villa number and move date.</strong> Call <a href="tel:+971524848007" className="link">+971 52 484 8007</a>, <a href="https://wa.me/971524848007?text=Hi%20Noble%20Movers%2C%20I%20need%20a%20moving%20quote." className="link">WhatsApp us</a> or email <a href="mailto:noblemoversandpackers@gmail.com" className="link">noblemoversandpackers@gmail.com</a>. We answer 24 hours a day.</CtaBar>
 </SplitRow>
 <Band id="how-much-does-a-move-in-jumeirah-park-cost" heading="How much does a move in Jumeirah Park cost?" intro={<>
-<p>Villas are priced after a free survey, in person or by video, with one fixed written price. It includes packing materials, crew, truck, dismantling and reassembly. Curtain hanging, TV mounting, AC disconnection and art crating are listed separately in the same quote.</p>
+<p>Every Jumeirah Park villa is quoted after a complimentary in-person or video survey, giving you a single written price with no hidden extras. That figure covers packing materials, crew, 3-ton trucks, dismantling and reassembly. Curtain hanging, TV mounting, AC disconnection and art crating are listed separately in the same quote.</p>
 <p>The main factors in Jumeirah Park are the villa style and size, the amount of garden furniture and play equipment, the number of truck loads and the distance to your new home. For apartments elsewhere in Dubai, our prices start from AED 550 for a studio, AED 800 for one bedroom, AED 1,350 for two and AED 1,550 for three.</p>
 </>} />
 <Band id="how-moving-day-runs-in-jumeirah-park" tone="neutral" heading="How moving day runs in Jumeirah Park" intro={<>
@@ -312,6 +313,7 @@ actions={<>
 <p>Licensed by Dubai Municipality, with cargo and transit insurance on every move, 2,500+ moves since 2018 and a 4.9 rating from 700+ reviews. Support runs 24/7.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Comparing options across the wider coastal belt or planning a larger relocation? Explore our <Link href="/movers-and-packers-in-jumeirah" className="link">movers and packers in Jumeirah</Link> page or review our full <Link href="/villa-movers-in-dubai" className="link">villa movers in Dubai</Link> service.</p>
 </Band>
 <ReviewsSection heading="What Jumeirah Park customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Jumeirah Park"

@@ -634,7 +634,7 @@ side={<>
 <p>, with no hidden fees or building access charges.</p>
 </Card>
 <Card heading="Open 24 hours" tone="white" icon={Clock}>
-<p>, with same-day, weekend and night moves when the building allows them.</p>
+<p>, with same-day, weekend and night moves, subject to availability and permits.</p>
 </Card>
 </CardGrid>
 

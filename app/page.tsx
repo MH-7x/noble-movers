@@ -62,7 +62,7 @@ const schema = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://noblemoversandpackersdubai.ae#webpage",
+      "@id": "https://noblemoversandpackersdubai.ae/#webpage",
       url: "https://noblemoversandpackersdubai.ae/",
       name: "Movers and Packers in Dubai | Noble Movers and Packers",
       description:
@@ -75,18 +75,18 @@ const schema = {
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
-        "@id": "https://noblemoversandpackersdubai.ae#primaryimage",
+        "@id": "https://noblemoversandpackersdubai.ae/#primaryimage",
       },
       about: {
-        "@id": "https://noblemoversandpackersdubai.ae#service",
+        "@id": "https://noblemoversandpackersdubai.ae/#service",
       },
       mainEntity: {
-        "@id": "https://noblemoversandpackersdubai.ae#service",
+        "@id": "https://noblemoversandpackersdubai.ae/#service",
       },
     },
     {
       "@type": "ImageObject",
-      "@id": "https://noblemoversandpackersdubai.ae#primaryimage",
+      "@id": "https://noblemoversandpackersdubai.ae/#primaryimage",
       url: "https://noblemoversandpackersdubai.ae/images/noble-movers-and-packers-in-dubai-truck.webp",
       contentUrl:
         "https://noblemoversandpackersdubai.ae/images/noble-movers-and-packers-in-dubai-truck.webp",
@@ -95,7 +95,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      "@id": "https://noblemoversandpackersdubai.ae#service",
+      "@id": "https://noblemoversandpackersdubai.ae/#service",
       name: "Movers and Packers in Dubai",
       serviceType: "Moving and Packing Services",
       url: "https://noblemoversandpackersdubai.ae/",
@@ -113,10 +113,10 @@ const schema = {
       description:
         "Movers and packers in Dubai for house, villa, apartment, office and furniture moves. Insured, fixed quotes from AED 550, open 24/7. Call +971 52 484 8007.",
       mainEntityOfPage: {
-        "@id": "https://noblemoversandpackersdubai.ae#webpage",
+        "@id": "https://noblemoversandpackersdubai.ae/#webpage",
       },
       image: {
-        "@id": "https://noblemoversandpackersdubai.ae#primaryimage",
+        "@id": "https://noblemoversandpackersdubai.ae/#primaryimage",
       },
       offers: {
         "@type": "Offer",
@@ -152,14 +152,14 @@ const schema = {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://noblemoversandpackersdubai.ae#faq",
+      "@id": "https://noblemoversandpackersdubai.ae/#faq",
       isPartOf: {
-        "@id": "https://noblemoversandpackersdubai.ae#webpage",
+        "@id": "https://noblemoversandpackersdubai.ae/#webpage",
       },
       mainEntity: [
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-1",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-1",
           name: "How much do movers and packers in Dubai cost?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -168,7 +168,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-2",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-2",
           name: "What services do movers and packers provide?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -177,7 +177,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-3",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-3",
           name: "Is Noble Movers and Packers licensed and insured?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -186,7 +186,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-4",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-4",
           name: "Do you dismantle and reassemble furniture?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -195,7 +195,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-5",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-5",
           name: "Do you handle moving NOCs and lift bookings?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -204,7 +204,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-6",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-6",
           name: "Can you move apartments and villas in Dubai?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -213,7 +213,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-7",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-7",
           name: "Do you provide office moving services?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -222,7 +222,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-8",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-8",
           name: "Which areas of Dubai do you serve?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -231,7 +231,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-9",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-9",
           name: "Do you provide moving services outside Dubai?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -240,7 +240,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-10",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-10",
           name: "How does Noble Movers and Packers handle moves during Dubai's summer?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -249,7 +249,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-11",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-11",
           name: "How far in advance should I book movers in Dubai?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -258,7 +258,7 @@ const schema = {
         },
         {
           "@type": "Question",
-          "@id": "https://noblemoversandpackersdubai.ae#question-12",
+          "@id": "https://noblemoversandpackersdubai.ae/#question-12",
           name: "Which payment methods do you accept?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -782,8 +782,8 @@ export default function HomePage() {
         <CardGrid cols={3}>
           <Card heading="Same-day moves" tone="white" icon={Clock}>
             <p>
-              Call in the morning. If a crew, a truck and your building&apos;s
-              lift are free, we can move you the same day.
+              Same-day moves are available, subject to availability and permits.
+              Call in the morning and we will tell you what is possible.
             </p>
           </Card>
           <Card heading="Weekend and night moves" tone="white" icon={Clock}>

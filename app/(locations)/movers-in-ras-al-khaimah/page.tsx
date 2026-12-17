@@ -211,10 +211,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-ras-al-khaimah#question-9",
-          "name": "Which payment methods do you accept?",
+          "name": "How long does a move between Dubai and Ras Al Khaimah take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "The drive between Dubai and Ras Al Khaimah along Emirates Road (E611) or Sheikh Mohammed Bin Zayed Road (E311) takes around 75 to 90 minutes, depending on whether you are in Al Hamra Village, Mina Al Arab, Al Marjan Island or RAK City. Most apartment moves are completed in a single day, while larger coastal villas are scheduled across two days where required and confirmed in your written quote."
           }
         }
       ]
@@ -289,7 +289,7 @@ table={<>
 </TableBox>
 <div className="mt-5 space-y-3">
 <p>For initial budgeting, the table below shows Noble Movers and Packers starting prices for a full home move within Dubai. Ras Al Khaimah moves add travel distance, so ask our team for a price specific to your RAK move.</p>
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Standard quotes include packing supplies, the crew, a covered truck, and dismantling and reassembly of furniture. Your confirmed RAK price depends on how much furniture you are moving, floor, lift or community-gate access, and the driving distance. Villas and offices are surveyed free of charge—either on site or via video—and confirmed with one fixed written price free of hidden fees or access surcharges.</p>
 </div>
 </>}
 side={<>
@@ -431,8 +431,8 @@ side={<>
 <FaqItem question="Can I change the items included in my moving quote?">
 <p>Let us know before moving day if you add furniture, change addresses or need extra services. We can review the agreed scope and explain any resulting price changes before proceeding.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="How long does a move between Dubai and Ras Al Khaimah take?">
+<p>The drive between Dubai and Ras Al Khaimah along Emirates Road (E611) or Sheikh Mohammed Bin Zayed Road (E311) takes around 75 to 90 minutes, depending on whether you are in Al Hamra Village, Mina Al Arab, Al Marjan Island or RAK City. Most apartment moves are completed in a single day, while larger coastal villas are scheduled across two days where required and confirmed in your written quote.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

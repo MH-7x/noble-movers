@@ -213,10 +213,10 @@ const schema = {
         {
           "@type": "Question",
           "@id": "https://noblemoversandpackersdubai.ae/movers-in-fujairah#question-9",
-          "name": "Which payment methods do you accept?",
+          "name": "How long does a move between Dubai and Fujairah take across the Hajar Mountains?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed."
+            "text": "The drive between Dubai and Fujairah via Sharjah–Kalba Road (E102) or Sheikh Khalifa Bin Zayed Highway (E84) takes around 90 minutes to two hours depending on your exact neighbourhood, such as Fujairah City, Al Aqah or Dibba Al Fujairah. We load early in the morning so most apartment and standard home moves finish in one continuous day, with every piece padded and strapped for the mountain highway."
           }
         }
       ]
@@ -291,7 +291,7 @@ table={<>
 </TableBox>
 <div className="mt-5 space-y-3">
 <p>Use these Noble Movers and Packers starting prices for a full home move within Dubai as a starting point for budgeting. Fujairah moves add travel distance, so your actual quotation may differ.</p>
-<p>Prices include packing materials, crew, truck, furniture dismantling and reassembly. The final price depends on the volume of furniture, floor and lift access, and distance. Villas and offices are priced after a free survey, in person or by video, with one fixed price in writing and no hidden fees or building access charges.</p>
+<p>Our rates include packing materials, the moving team, covered transport, and furniture dismantling and reassembly. For Fujairah relocations, the exact figure reflects your household volume, stair or lift access at both ends, and the east-coast highway distance. Villas and commercial spaces are quoted in writing after a free in-person or video survey, locking in one all-inclusive price with no hidden fees or building access charges.</p>
 </div>
 </>}
 side={<>
@@ -309,7 +309,7 @@ side={<>
 <p>Operating since 2018, Noble Movers and Packers has completed more than 2,500 moves across its business. Our team handles household furniture, delicate furnishings and commercial equipment.</p>
 </NumberedItem>
 <NumberedItem number={2} heading="Highly Rated Moving Company">
-<p>Our company-wide rating is 4.9 out of 5, based on more than 500 customer reviews.</p>
+<p>Our company-wide rating is 4.9 out of 5, based on more than 700 customer reviews.</p>
 </NumberedItem>
 <NumberedItem number={3} heading="Licensed and Insured Movers">
 <p>Noble Movers and Packers is a licensed moving company based in Dubai. Cargo and transit insurance is included on all moves, subject to policy terms and exclusions.</p>
@@ -425,8 +425,8 @@ side={<>
 <FaqItem question="What should I keep with me on moving day?">
 <p>Keep keys, identification, tenancy documents, medication and daily essentials separate from packed boxes. Carry important items personally so you can access them during the journey and immediately after arrival.</p>
 </FaqItem>
-<FaqItem question="Which payment methods do you accept?">
-<p>You can pay by cash, card or bank transfer. Your written quote shows the full amount, so what you pay on the day is what you agreed.</p>
+<FaqItem question="How long does a move between Dubai and Fujairah take across the Hajar Mountains?">
+<p>The drive between Dubai and Fujairah via Sharjah–Kalba Road (E102) or Sheikh Khalifa Bin Zayed Highway (E84) takes around 90 minutes to two hours depending on your exact neighbourhood, such as Fujairah City, Al Aqah or Dibba Al Fujairah. We load early in the morning so most apartment and standard home moves finish in one continuous day, with every piece padded and strapped for the mountain highway.</p>
 </FaqItem>
 </FaqAccordion>
 <QuoteV2

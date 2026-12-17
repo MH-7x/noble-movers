@@ -116,7 +116,8 @@ const schema = {
         "priceSpecification": {
           "@type": "PriceSpecification",
           "minPrice": 550,
-          "priceCurrency": "AED"
+          "priceCurrency": "AED",
+          "valueAddedTaxIncluded": false
         },
         "description": "Studio apartment move from AED 550; 1-bedroom from AED 800; 2-bedroom from AED 1,350; 3-bedroom from AED 1,550. Villas and offices priced after a free survey.",
         "url": "https://noblemoversandpackersdubai.ae/movers-and-packers-in-majan",
@@ -209,11 +210,13 @@ actions={<>
 </>}
 >
 <p>Noble Movers and Packers moves apartments and furniture in Majan, the residential district in Dubailand off Sheikh Mohammed Bin Zayed Road (E311), near Al Barari, Living Legends and Falcon City. Majan has no single master gate. Each building sets its own move rules, forms and lift times, so a move here is planned building by building. You get one fixed written price that includes packing materials, crew, truck, dismantling and reassembly.</p>
-<p>Noble has completed more than 2,500 moves since 2018, holds a 4.9 rating from over 700 reviews, is licensed by Dubai Municipality and insures every move for cargo and transit.</p>
+<p>Since 2018, our Dubai Municipality-licensed crews have handled over 2,500 relocations across the emirate, earning a 4.9 rating from 700+ reviews with cargo and transit insurance included on every Majan move.</p>
 </Hero>
 <TrustBarMarquee />
 <SplitRow id="building-by-building-rules-in-majan" heading="Building-by-building rules in Majan" intro={<>
 <p>Majan grew one plot at a time, with buildings from many different developers. That means there is no single community office for movers. The management of your building decides what you need, and the management at your new address may ask for something different.</p>
+<p>Along the Sheikh Mohammed Bin Zayed Road (E311) corridor, established mid-rise towers such as Madison Residency and Sherena Residence sit beside newer apartment blocks with very different loading layouts. Some buildings route our closed 3-ton trucks into a ground-level loading bay right beside the service corridor, while others restrict commercial vehicles to street-side bays because basement parking ramps have tight height clearance. Confirming your building name early lets us plan trolley routes and crew numbers before moving day.</p>
+<p>Most moves in Majan are studio, one-bedroom and two-bedroom flats where booking the dedicated service lift is the main bottleneck. Securing an early-morning lift slot avoids competing with deliveries and maintenance teams, keeps corridors clear, and lets our crew dismantle wardrobes, load boxes and finish well within your building&apos;s permitted moving hours.</p>
 </>}>
 <ul role="list" className="grid grid-cols-1 gap-4">
 <IconRow heading="What most Majan buildings ask for" icon={Building2} tone="neutral">
@@ -317,6 +320,7 @@ cta={<CtaBar><strong>Send us your Majan building name, floor and move date.</str
 <p>Since 2018 we have completed over 2,500 moves. Each one is carried out under our Dubai Municipality licence, covered by cargo and transit insurance and backed by 24/7 support.</p>
 </Card>
 </CardGrid>
+<p className="mt-8 text-base leading-relaxed">Moving elsewhere in the district or comparing transparent flat-rate options? Visit our <Link href="/movers-and-packers-in-dubailand" className="link">movers and packers in Dubailand</Link>, <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> and <Link href="/affordable-movers-in-dubai" className="link">affordable movers in Dubai</Link> pages.</p>
 </Band>
 <ReviewsSection heading="What Majan customers say about Noble Movers and Packers" />
 <FaqAccordion heading="Frequently asked questions about movers and packers in Majan"

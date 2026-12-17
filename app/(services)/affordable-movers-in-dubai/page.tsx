@@ -264,7 +264,7 @@ table={<TableBox label="How much do affordable movers in Dubai cost?" dark price
 </TableBox>}
 side={<>
 <IconRow icon={MapPin} tone="dark">
-<p>These starting prices include packing materials, crew, truck, dismantling and reassembly. Villas and offices are priced after a free survey, in person or by video, and you get one fixed price in writing with no hidden fees or building access charges.</p>
+<p>All published apartment starting rates bundle cartons, protective wrap, trained crew, a covered 3-ton truck, and furniture dismantling and reassembly. Larger villas and commercial offices are quoted individually after a free in-person or video survey, giving you one written fixed figure with zero surprise add-ons or access surcharges.</p>
 </IconRow>
 <IconRow heading="What changes your moving cost" icon={ReceiptText} tone="dark">
 <ul>
@@ -273,7 +273,7 @@ side={<>
 <li>Furniture that needs to be taken apart and put back together.</li>
 <li>The distance between the two addresses.</li>
 <li>Stairs, lift access, parking and how far the truck is from your door.</li>
-<li>Items that need special handling, such as large glass, artwork or a piano.</li>
+<li>Items that need special handling, such as large glass, marble tables or framed artwork (pianos require a specialist mover).</li>
 <li>Appliance disconnection or AC removal, if you need it.</li>
 </ul>
 <p>Tell us about these early. It&apos;s the best way to get a quote that fits the job.</p>
@@ -380,7 +380,7 @@ side={<>
 
 <ul role="list" className="grid grid-cols-1 gap-4">
 <IconRow heading="When the cheapest option isn&apos;t the right one" icon={Clock} tone="white">
-<p>Some things shouldn&apos;t be moved on the tightest budget. Antiques, pianos, large marble tables and valuable artwork may need extra people, extra padding or a custom crate. Point them out during the survey so we can plan for them.</p>
+<p>Some things shouldn&apos;t be moved on the tightest budget. Antiques, large marble tables, household safes and valuable artwork may need extra crew, extra padding or a custom crate (pianos require a specialist piano mover). Point them out during the survey so we can plan for them.</p>
 </IconRow>
 </ul>
 </SplitRow>
@@ -469,6 +469,11 @@ side={<>
 <ReviewsSection heading="What our customers say">
 
 </ReviewsSection>
+<Band id="budget-friendly-areas-and-services" tone="neutral" heading="Popular Budget-Friendly Moving Areas and Services">
+<Prose>
+<p>Many of our fixed-price budget relocations take place in high-value residential communities such as <Link href="/movers-and-packers-in-jvc" className="link">Jumeirah Village Circle (JVC)</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link> and <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>. For full flat relocations with building permit guidance, visit our <Link href="/apartment-movers-in-dubai" className="link">apartment movers in Dubai</Link> page, or check our <Link href="/local-movers-in-dubai" className="link">local movers in Dubai</Link> service for smaller loads and same-day moves (subject to availability and permits).</p>
+</Prose>
+</Band>
 <FaqAccordion heading="Frequently asked questions">
 <FaqItem question="How much do cheap movers in Dubai charge?" open>
 <p>Studio moves start from AED 550, 1-bedroom apartments from AED 800, 2-bedroom apartments from AED 1,350 and 3-bedroom apartments from AED 1,550. Your fixed quote depends on volume, packing, access and distance.</p>
