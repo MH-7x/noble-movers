@@ -7,21 +7,18 @@ import { SITE_URL } from "@/lib/constants";
 import { rootSchema } from "@/lib/root-schema";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
+import { GoogleTagManager } from "@next/third-parties/google";
 
-/**
- * Brand fonts, served from this site (no external font requests).
- * One "Mont" family: Mont Bold is 700 (H3 to H6, buttons, bold text) and
- * Mont Heavy is 900 (H1 and H2). Myanmar Text is the 400 body face.
- *
- * The overrides below fix how each font sits in its line box. Myanmar Text
- * has a very tall ascent and descent, which pushes its letters about 0.15em
- * above the centre of the line; the override pulls them back to the centre.
- * Mont Heavy ships with a 0.378em line gap, which is dropped.
- */
+const trackingEnabled = process.env.NODE_ENV === "production";
+
 const mont = localFont({
   src: [
-    { path: "./fonts/Mont-Bold.woff2", weight: "700", style: "normal" },
-    { path: "./fonts/MontDemo-Heavy.woff2", weight: "900", style: "normal" },
+    { path: "./fonts/Montserrat-Bold.woff2", weight: "700", style: "normal" },
+    {
+      path: "./fonts/Montserrat-ExtraBold.woff2",
+      weight: "800",
+      style: "normal",
+    },
   ],
   variable: "--font-mont",
   display: "swap",
@@ -84,6 +81,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       dir="ltr"
       className={`${mont.variable} ${myanmar.variable} h-full antialiased`}
     >
+      {trackingEnabled && <GoogleTagManager gtmId={siteConfig.gtmId} />}
       <body className="flex min-h-full flex-col font-sans">
         <JsonLd id="root-schema" data={rootSchema} />
         <a

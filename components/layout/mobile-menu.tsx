@@ -2,6 +2,7 @@ import { ChevronDown, Menu, MessageCircle, Phone, X } from "lucide-react";
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
 
+import { MobileMenuCloser } from "@/components/layout/mobile-menu-closer";
 import { Logo } from "@/components/layout/logo";
 import {
   DubaiAreaLinks,
@@ -73,6 +74,7 @@ export function MobileMenu() {
         aria-label="Main menu"
         className="mobile-menu"
       >
+        <MobileMenuCloser menuId={MENU_ID} />
         <div className="flex min-h-full flex-col px-6 pb-8 sm:px-8">
           <div className="flex h-[72px] items-center justify-between">
             <div className="w-36">

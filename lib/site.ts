@@ -14,6 +14,7 @@ export const siteConfig = {
   serviceArea: "Serving Dubai and all of the UAE",
   hours: "Open 24 hours, 7 days a week",
   copyrightYear: 2026,
+  gtmId: "GTM-MP9DVM3W",
   /**
    * Public site URL, no trailing slash. Set SITE_URL in .env / the host.
    * Only metadataBase and the sitemap read it; the page JSON-LD and canonical

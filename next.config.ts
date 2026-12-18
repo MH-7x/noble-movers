@@ -1,14 +1,8 @@
 import type { NextConfig } from "next";
 
-/**
- * Security headers. The site loads nothing from other hosts (fonts, images and
- * scripts are all served from the site itself), so the CSP stays tight. If a
- * tool such as Google Tag Manager is added later, its hosts must be added to
- * script-src, img-src, connect-src and frame-src here, or the browser blocks
- * it. 'unsafe-inline' is required for style-src because next/image emits
- * inline styles, and for script-src because Next inlines its bootstrap
- * script; both are unavoidable without nonce-based middleware.
- */
+const gtm = "https://*.googletagmanager.com";
+const ga = "https://*.google-analytics.com https://*.analytics.google.com";
+
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -25,11 +19,13 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline'",
+      `script-src 'self' 'unsafe-inline' ${gtm}`,
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: blob:",
+      `img-src 'self' data: blob: ${gtm} ${ga}`,
       "font-src 'self'",
-      "connect-src 'self'",
+      `connect-src 'self' ${gtm} ${ga}`,
+      // The <noscript> fallback in app/layout.tsx is a GTM iframe.
+      `frame-src ${gtm}`,
       "form-action 'self'",
       "frame-ancestors 'self'",
       "base-uri 'self'",
