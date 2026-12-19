@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#2b2a2f">
+<title>Final Delivery Report | Noble Movers and Packers</title>
+<link rel="icon" href="icons/favicon-32x32.png">
+<style>
+@font-face{font-family:Mont;src:url(final-report/Montserrat-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Mont;src:url(final-report/Montserrat-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--pink:#ee3972;--deep:#c9235a;--blush:#f8a9c4;--tint:#fde8ef;--ink:#2b2a2f;--body:#5b5b5b;--soft:#f3f1f0;--stone:#e5e1e2;--white:#fff;
+  --head:Mont,"Century Gothic",system-ui,sans-serif;--thin:"Century Gothic","Avenir Next",Avenir,"Segoe UI Light","Segoe UI",Roboto,sans-serif;
+  --top:calc(56px + env(safe-area-inset-top));--bottom:calc(68px + env(safe-area-inset-bottom))}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{font:400 16px/1.5 Calibri,Carlito,system-ui,-apple-system,Roboto,sans-serif;color:var(--ink);background:var(--ink);-webkit-text-size-adjust:100%}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+
+/* deck: native swipe through scroll snapping */
+.deck{display:flex;height:100vh;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;background:var(--soft);
+  padding:calc(var(--top) + 20px) max(20px,env(safe-area-inset-right)) calc(var(--bottom) + 20px) max(20px,env(safe-area-inset-left))}
+.slide.dark{background:var(--ink);color:var(--white)}
+.slide.white{background:var(--white)}
+.wrap{width:100%;max-width:1160px;margin:auto}
+
+/* type */
+h1,h2,h3{font-family:var(--head);line-height:1.12}
+h1{font-size:clamp(38px,11vw,76px);font-weight:800;text-transform:uppercase}
+h2{font-size:clamp(26px,7.2vw,44px);font-weight:800;text-transform:uppercase;margin-bottom:18px}
+h3{font-size:18px;font-weight:700}
+.num{font-family:var(--thin);font-weight:300;line-height:1;color:var(--deep);font-variant-numeric:tabular-nums}
+.dark .num{color:var(--blush)}
+.big{font-size:clamp(110px,34vw,230px);color:var(--pink)!important;letter-spacing:-.02em}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--deep);font-weight:700}
+.dark .kicker{color:var(--blush)}
+.muted{color:var(--body)} .dark .muted{color:var(--stone)}
+.note{font-style:italic;font-size:14px;margin-top:16px;color:var(--body)} .dark .note{color:var(--stone)}
+.arrow{display:block;height:1px;background:var(--pink);width:min(260px,70%);position:relative;margin:22px 0}
+.arrow::after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border-top:1px solid var(--pink);border-right:1px solid var(--pink);transform:rotate(45deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;background:var(--pink);color:var(--white);font-family:var(--head);font-weight:700;text-decoration:none;font-size:15px}
+.btn:hover{background:var(--deep)}
+
+/* chrome */
+.top{position:fixed;inset:0 0 auto;height:var(--top);padding:env(safe-area-inset-top) max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:5;background:var(--soft);border-bottom:1px solid var(--stone);transition:background .3s}
+.top img{height:30px;width:auto}
+.top span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--body);text-align:right}
+.top .light-logo{display:none}
+body.on-dark .top{background:var(--ink);border-color:#4a494f}
+body.on-dark .top span{color:var(--stone)}
+body.on-dark .top .light-logo{display:block} body.on-dark .top .dark-logo{display:none}
+body.on-cover .top{opacity:0;pointer-events:none}
+.bar{position:fixed;inset:auto 0 0;height:var(--bottom);padding:0 12px env(safe-area-inset-bottom);display:grid;grid-template-columns:48px 1fr 48px;align-items:center;gap:8px;background:var(--ink);color:var(--white);z-index:5}
+.bar .step{width:48px;height:48px;display:grid;place-items:center;border:1px solid #5a595f;font-size:20px}
+.bar .step:disabled{opacity:.3;cursor:default}
+.bar #next{background:var(--pink);border-color:var(--pink)}
+.menu-btn{justify-self:center;min-height:48px;padding:0 16px;font-size:14px;display:flex;align-items:center;gap:10px}
+.menu-btn b{font-family:var(--head);font-size:13px}
+.progress{position:absolute;left:0;top:0;height:3px;background:var(--pink);transition:width .35s}
+dialog{border:0;padding:0;background:var(--white);color:var(--ink)}
+dialog::backdrop{background:rgba(20,19,22,.82)}
+.menu{margin:auto auto var(--bottom);width:min(440px,calc(100% - 24px));max-height:70dvh;overflow:auto}
+.menu li button{width:100%;text-align:left;display:flex;gap:14px;align-items:center;min-height:46px;padding:6px 18px;border-bottom:1px solid var(--stone)}
+.menu li button b{font-family:var(--head);color:var(--deep);width:24px;font-size:13px}
+.menu li button[aria-current]{background:var(--tint)}
+.zoom{margin:auto;max-width:96vw;max-height:92dvh;background:transparent;overflow:hidden}
+.zoom .frame{max-width:96vw;max-height:80dvh;overflow:auto;overscroll-behavior:contain}
+.zoom img{display:block;max-width:96vw;max-height:80dvh;width:auto;height:auto;margin:auto}
+.zoom button{display:block;margin:10px auto 0;color:var(--white);min-height:44px;padding:0 20px;border:1px solid var(--white)}
+
+/* entrance */
+.js .slide [data-in]{opacity:0;transform:translateY(16px)}
+.js .slide.active [data-in]{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease;transition-delay:calc(var(--i,0) * 70ms)}
+
+/* cover */
+.cover{background:var(--ink);color:var(--white);padding-top:calc(24px + env(safe-area-inset-top))}
+.cover .logo{height:48px;width:auto;margin-bottom:28px}
+.cover .sub{font-family:var(--thin);color:var(--blush);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(14px,4vw,21px);margin-bottom:10px}
+.people{display:flex;flex-wrap:wrap;gap:16px 44px;margin:6px 0 22px}
+.people dt{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--blush)}
+.people dd{font-family:var(--head);font-weight:700;font-size:17px}
+
+/* devices */
+.shot{display:block;padding:0;cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto}
+.devices{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:end;justify-items:center}
+.devices .laptop{grid-column:1/-1;width:100%}
+.devices .phone{grid-column:span 2;width:min(100%,150px)}
+.devices.two{grid-template-columns:3.3fr 1fr;gap:8px}
+.devices.two .laptop,.devices.two .phone{grid-column:auto}
+.more-cue{position:fixed;left:50%;bottom:calc(var(--bottom) + 10px);transform:translateX(-50%);z-index:4;background:var(--ink);color:var(--white);border:1px solid #5a595f;border-radius:99px;min-height:36px;padding:0 16px;font-size:13px}
+.more-cue[hidden]{display:none}
+.hint{font-size:13px;margin-top:14px;text-align:center;color:var(--body)} .dark .hint{color:var(--stone)}
+
+/* lists */
+.rows li{display:flex;gap:18px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--stone)}
+.rows li:last-child{border-bottom:0}
+.dark .rows li{border-color:#4a494f}
+.rows .num{font-size:24px;min-width:36px}
+.rows p{font-size:14px;margin-top:3px}
+.cards{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.card{background:var(--white);padding:16px;color:var(--ink)}
+.card .num{font-size:30px;display:block;margin-bottom:16px;color:var(--deep)}
+.card h3{font-size:15px}
+.card p{font-size:14px;margin-top:4px}
+.card.ink{background:var(--ink);color:var(--white)} .card.ink .num{color:var(--blush)}
+.card.stone{background:var(--stone)}
+.card.blush{background:var(--blush)} .card.blush .num{color:var(--ink)}
+.white .card:not(.ink,.stone,.blush){background:var(--soft)}
+
+/* services status */
+.status li{background:var(--white);display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;margin-bottom:8px}
+.pill{flex:none;font-weight:700;font-size:13px;padding:6px 12px;background:var(--stone);min-width:98px;text-align:center}
+.pill.now{background:var(--tint);color:var(--deep)}
+
+/* chart */
+.pages button{display:grid;grid-template-columns:44px 1fr;gap:0 12px;width:100%;text-align:left;padding:9px 10px;border-bottom:1px solid var(--stone);min-height:48px}
+.pages button .num{grid-row:span 2;font-size:26px;align-self:center}
+.pages button b{font-family:var(--head);font-size:15px}
+.pages button small{font-size:13px;color:var(--body)}
+.pages button[aria-pressed=true]{background:var(--tint)}
+.donut{position:relative;background:var(--ink);color:var(--white);padding:22px;margin-bottom:12px}
+.donut svg{display:block;width:min(100%,230px);margin:auto;transform:rotate(-90deg)}
+.donut circle{fill:none;stroke-width:6;cursor:pointer;transition:stroke-width .2s,opacity .2s}
+.donut .dim{opacity:.3} .donut .hot{stroke-width:8}
+.donut output{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}
+.donut output b{font-family:var(--thin);font-weight:300;font-size:52px;line-height:1}
+.donut output span{font-size:13px;color:var(--stone);max-width:120px}
+
+/* areas */
+.area{background:var(--soft);color:var(--ink);padding:18px}
+.area.more{background:var(--blush)}
+.area header{display:flex;align-items:center;gap:18px;border-bottom:1px solid var(--body);padding-bottom:10px;margin-bottom:12px}
+.area header .num{font-size:64px;font-family:var(--head);font-weight:800;color:var(--deep)}
+.area.more header .num{color:var(--ink)}
+.area ul{display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;font-size:15px}
+.area li::before{content:"\2713";margin-right:8px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips li{border:1px solid #5a595f;padding:6px 12px;font-size:14px}
+.box{background:var(--ink);color:var(--white);padding:18px;margin-top:12px}
+.box.tint{background:var(--tint);color:var(--ink)}
+
+.scores{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.score{background:var(--white);padding:12px;text-align:center}
+.white .score{background:var(--soft)}
+.score .num{display:grid;place-content:center;width:66px;height:66px;margin:0 auto 6px;border:4px solid #0c7a43;border-radius:50%;font-size:22px;color:#0c7a43}
+.score span{font-size:13px}
+
+.month{background:var(--white);color:var(--ink);padding:18px;margin-bottom:10px}
+.month:nth-child(1){background:var(--stone)} .month:nth-child(2){background:var(--soft)}
+.month ul{list-style:disc;padding-left:18px;margin-top:8px;font-size:15px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.photos img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+
+.price{font-size:clamp(68px,21vw,150px);white-space:nowrap}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--stone);padding:18px;margin-top:20px}
+.terms dt{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--deep);margin-bottom:6px}
+.terms dd{font-family:var(--head);font-weight:700;font-size:15px}
+
+.days{background:var(--ink);color:var(--white);padding:20px;margin-bottom:10px}
+.days .num{font-size:110px;color:var(--pink)}
+.thanks img.portrait{width:100%;max-width:420px;aspect-ratio:4/3;object-fit:cover;display:block}
+.mail{color:var(--stone);display:inline-block;min-height:44px;line-height:44px;word-break:break-all}
+
+@media (min-width:860px){
+  .slide{padding-left:48px;padding-right:48px}
+  .top{padding-left:48px;padding-right:48px}
+  .top img{height:36px}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .split.narrow-left{grid-template-columns:1fr 1.6fr}
+  .split.wide-left{grid-template-columns:1.55fr 1fr}
+  .cover .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:32px;align-items:center}
+  .devices.three{grid-template-columns:3.4fr 1fr 1fr}
+  .devices.three .laptop,.devices.three .phone{grid-column:auto}
+  .cards.four{grid-template-columns:repeat(4,1fr)}
+  .months{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end}
+  .month{margin:0;min-height:230px}
+  .month:nth-child(2){min-height:270px} .month:nth-child(3){min-height:310px}
+  .pages button{grid-template-columns:44px 150px 1fr;min-height:46px}
+  .pages button .num{grid-row:auto}
+  .pages button small{align-self:center}
+  .donut{margin:0;padding:40px}
+  .donut svg{width:min(100%,320px)}
+  .areas{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:stretch}
+  .area.more ul{grid-template-columns:1fr}
+  .scores{grid-template-columns:1fr 1fr}
+}
+@media (max-width:859px){
+  .gap-m>*+*{margin-top:18px}
+  .zoom img.wide{width:220vw;max-width:none;max-height:none}
+  .cover .devices{max-width:420px;margin:24px auto 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{
+  .more-cue{display:none}
+  html,body{height:auto;overflow:visible}
+  .deck{display:block;height:auto;overflow:visible}
+  .slide{height:auto;overflow:visible;break-after:page;padding:32px}
+  .top,.bar{display:none}
+  .js .slide [data-in]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="on-dark on-cover">
+
+<header class="top">
+  <img class="dark-logo" src="images/noble-movers-and-packers-logo.svg" alt="Noble Movers and Packers">
+  <img class="light-logo" src="images/noble-movers-and-packers-logo-white.svg" alt="Noble Movers and Packers">
+  <span>Final Delivery Report</span>
+</header>
+
+<main class="deck" id="deck">
+
+<section class="slide cover" data-title="Cover">
+  <div class="wrap">
+    <div>
+      <img class="logo" src="images/noble-movers-and-packers-logo-white.svg" alt="Noble Movers and Packers">
+      <p class="sub" data-in>Website, SEO and social media</p>
+      <h1 data-in style="--i:1">Final delivery report</h1>
+      <span class="arrow"></span>
+      <dl class="people" data-in style="--i:2">
+        <div><dt>Prepared for</dt><dd>Gohar Yousaf</dd></div>
+        <div><dt>Prepared by</dt><dd>Mashal Huraira</dd></div>
+      </dl>
+      <a class="btn" data-in style="--i:3" href="https://noblemoversandpackersdubai.ae/" target="_blank" rel="noopener">Visit website &rarr;</a>
+    </div>
+    <div class="devices two" data-in style="--i:4">
+      <button class="shot laptop"><img src="final-report/cover-laptop.webp" width="1400" height="803" alt="Your home page on a computer"></button>
+      <button class="shot phone"><img src="final-report/cover-phone.webp" width="500" height="1026" alt="Your home page on a phone"></button>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="Designed for your customers">
+  <div class="wrap split wide-left gap-m">
+    <div>
+      <h2>Designed for your customers</h2>
+      <div class="devices two" data-in>
+        <button class="shot laptop"><img src="final-report/about-laptop.webp" width="1400" height="803" alt="Your About page on a computer"></button>
+        <button class="shot phone"><img src="final-report/about-phone.webp" width="500" height="1026" alt="Your About page on a phone"></button>
+      </div>
+      <p class="hint">Your website, ready on computer and phone. Tap a screen to enlarge.</p>
+    </div>
+    <ol class="rows">
+      <li data-in style="--i:1"><span class="num">01</span>A clean design in your brand colours</li>
+      <li data-in style="--i:2"><span class="num">02</span>Easy menus to find services and areas</li>
+      <li data-in style="--i:3"><span class="num">03</span>Over 130 images across the website</li>
+      <li data-in style="--i:4"><span class="num">04</span>Clear starting prices for apartment moves</li>
+      <li data-in style="--i:5"><span class="num">05</span>Answers to common questions</li>
+      <li data-in style="--i:6"><span class="num">06</span>Comfortable to use on a mobile phone</li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide dark" data-title="Project at a glance">
+  <div class="wrap split gap-m">
+    <div>
+      <h2>Project at a glance</h2>
+      <p class="num big" data-count="59">59</p>
+      <p>pages covering your services and service areas</p>
+    </div>
+    <ol class="rows">
+      <li data-in style="--i:1"><span class="num">01</span><div><h3>Your new website is live</h3><p class="muted">noblemoversandpackersdubai.ae</p></div></li>
+      <li data-in style="--i:2"><span class="num">02</span><div><h3>Works on every screen</h3><p class="muted">Phones, tablets and computers</p></div></li>
+      <li data-in style="--i:3"><span class="num">03</span><div><h3>Prepared for Google</h3><p class="muted">So customers can find you</p></div></li>
+      <li data-in style="--i:4"><span class="num">04</span><div><h3>Next: 3 months of support</h3><p class="muted">SEO and social media</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide" data-title="What you receive">
+  <div class="wrap">
+    <h2>What you receive</h2>
+    <ul class="status">
+      <li data-in style="--i:1">Website design and development<span class="pill">Completed</span></li>
+      <li data-in style="--i:2">Search Engine Optimisation (SEO) setup on the website<span class="pill">Completed</span></li>
+      <li data-in style="--i:3">Ongoing SEO (3 months)<span class="pill now">Starts now</span></li>
+      <li data-in style="--i:4">Facebook and Instagram management (3 months)<span class="pill now">Starts now</span></li>
+    </ul>
+    <p class="note">SEO means improving your website so it can appear higher in Google search.</p>
+  </div>
+</section>
+
+<section class="slide white" data-title="Your website: 59 pages">
+  <div class="wrap">
+    <h2>Your website: 59 pages</h2>
+    <div class="split wide-left">
+      <div class="donut" style="order:2">
+        <svg id="donut" viewBox="0 0 40 40" role="img" aria-label="Chart of the 59 pages by section"></svg>
+        <output id="donut-label" aria-live="polite"><b>59</b><span>pages in total</span></output>
+      </div>
+      <ul class="pages" id="pages">
+        <li><button data-n="1" data-c="#8c8a90" aria-pressed="false"><span class="num">1</span><b>Home</b><small>Introduces your business</small></button></li>
+        <li><button data-n="7" data-c="#f8a9c4" aria-pressed="false"><span class="num">7</span><b>Services</b><small>One page for each moving service</small></button></li>
+        <li><button data-n="34" data-c="#ee3972" aria-pressed="false"><span class="num">34</span><b>Dubai areas</b><small>An overview page and 33 local pages</small></button></li>
+        <li><button data-n="7" data-c="#c9235a" aria-pressed="false"><span class="num">7</span><b>Other locations</b><small>Moving services outside Dubai</small></button></li>
+        <li><button data-n="5" data-c="#ffffff" aria-pressed="false"><span class="num">5</span><b>Company pages</b><small>About, Contact, FAQs, Privacy, Terms</small></button></li>
+        <li><button data-n="4" data-c="#e5e1e2" aria-pressed="false"><span class="num">4</span><b>Blog</b><small>A blog page and 3 moving guides</small></button></li>
+        <li><button data-n="1" data-c="#5b5b5b" aria-pressed="false"><span class="num">1</span><b>Thank-you page</b><small>Confirms a quote request was sent</small></button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="Your services online">
+  <div class="wrap">
+    <h2>Your services online</h2>
+    <p class="muted" style="margin-bottom:14px">Each service has its own page</p>
+    <ol class="cards four">
+      <li class="card ink" data-in style="--i:1"><span class="num">01</span><h3>Local Moving</h3></li>
+      <li class="card stone" data-in style="--i:2"><span class="num">02</span><h3>House Moving</h3></li>
+      <li class="card" data-in style="--i:3"><span class="num">03</span><h3>Villa Moving</h3></li>
+      <li class="card stone" data-in style="--i:4"><span class="num">04</span><h3>Apartment Moving</h3></li>
+      <li class="card" data-in style="--i:5"><span class="num">05</span><h3>Office Moving</h3></li>
+      <li class="card ink" data-in style="--i:6"><span class="num">06</span><h3>Furniture Moving</h3></li>
+      <li class="card" data-in style="--i:7"><span class="num">07</span><h3>Affordable Moving</h3></li>
+    </ol>
+    <p style="margin-top:16px"><strong style="color:var(--deep)">Why it matters:</strong> a customer searching for one service lands on a page about exactly that.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Page previews: services">
+  <div class="wrap">
+    <h2>Page previews</h2>
+    <div class="devices three" data-in>
+      <button class="shot laptop"><img src="final-report/local-laptop.webp" width="1400" height="803" alt="Local Movers page on a computer"></button>
+      <button class="shot phone"><img src="final-report/local-phone.webp" width="500" height="1026" alt="Local Movers page on a phone"></button>
+      <button class="shot phone"><img src="final-report/survey-phone.webp" width="500" height="1026" alt="Quote request form on a phone"></button>
+    </div>
+    <p class="hint">Tap a screen to enlarge.</p>
+  </div>
+</section>
+
+<section class="slide dark" data-title="Where customers can find you">
+  <div class="wrap">
+    <h2>Where customers can find you</h2>
+    <div class="areas gap-m">
+      <div class="area" data-in>
+        <header><span class="num" data-count="33">33</span><h3>Dubai area pages, including</h3></header>
+        <ul><li>Dubai Marina</li><li>Dubai Hills Estate</li><li>Downtown Dubai</li><li>Mirdif</li><li>Business Bay</li><li>Al Barsha</li><li>JVC</li><li>Jumeirah</li><li>Palm Jumeirah</li><li>Deira</li><li>Arabian Ranches</li></ul>
+      </div>
+      <div class="area more" data-in style="--i:2">
+        <header><span class="num" data-count="7">7</span><h3>More locations</h3></header>
+        <ul><li>Abu Dhabi</li><li>Al Ain</li><li>Sharjah</li><li>Ajman</li><li>Ras Al Khaimah</li><li>Fujairah</li><li>Umm Al Quwain</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="Page previews: locations">
+  <div class="wrap">
+    <h2>Page previews</h2>
+    <div class="devices three" data-in>
+      <button class="shot laptop"><img src="final-report/ajman-laptop.webp" width="1400" height="803" alt="Movers in Ajman page on a computer"></button>
+      <button class="shot phone"><img src="final-report/jumeirah-phone.webp" width="500" height="1026" alt="Movers in Jumeirah page on a phone"></button>
+      <button class="shot phone"><img src="final-report/prices-phone.webp" width="500" height="1026" alt="Starting prices on a phone"></button>
+    </div>
+    <p class="hint">Tap a screen to enlarge.</p>
+  </div>
+</section>
+
+<section class="slide white" data-title="Easy ways to contact you">
+  <div class="wrap">
+    <h2>Easy ways to contact you</h2>
+    <ol class="cards four">
+      <li class="card" data-in style="--i:1"><span class="num">01</span><h3>WhatsApp button</h3><p class="muted">On every page</p></li>
+      <li class="card" data-in style="--i:2"><span class="num">02</span><h3>Call button</h3><p class="muted">On every page</p></li>
+      <li class="card" data-in style="--i:3"><span class="num">03</span><h3>Quote request form</h3><p class="muted">Emails the enquiry to your business</p></li>
+      <li class="card" data-in style="--i:4"><span class="num">04</span><h3>Confirmation page</h3><p class="muted">Shown after a request is sent</p></li>
+    </ol>
+    <div class="box">
+      <p class="kicker" style="color:var(--blush)">Each quote request includes</p>
+      <ul class="chips"><li>Name</li><li>Phone number</li><li>Type of move</li><li>Moving date</li><li>Details</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide white" data-title="Built to be found on Google">
+  <div class="wrap split narrow-left gap-m">
+    <div>
+      <h2>Built to be found on Google</h2>
+      <p class="kicker">Google PageSpeed test, mobile</p>
+      <ul class="scores">
+        <li class="score"><span class="num" data-count="99">99</span><span>Performance</span></li>
+        <li class="score"><span class="num" data-count="100">100</span><span>Accessibility</span></li>
+        <li class="score"><span class="num" data-count="100">100</span><span>Best practices</span></li>
+        <li class="score"><span class="num" data-count="100">100</span><span>SEO</span></li>
+      </ul>
+      <p class="note">Tested on 18 December 2026 on the preview address, before going live.</p>
+    </div>
+    <ol class="rows">
+      <li data-in style="--i:1"><span class="num">01</span><div><h3>Titles and descriptions</h3><p class="muted">A unique title and short description for each page</p></div></li>
+      <li data-in style="--i:2"><span class="num">02</span><div><h3>Business information</h3><p class="muted">Extra details Google can read, such as your services, areas and opening hours</p></div></li>
+      <li data-in style="--i:3"><span class="num">03</span><div><h3>Site map</h3><p class="muted">A list of your pages for Google</p></div></li>
+      <li data-in style="--i:4"><span class="num">04</span><div><h3>Linked pages</h3><p class="muted">Pages link to each other so visitors and Google can move around</p></div></li>
+      <li data-in style="--i:5"><span class="num">05</span><div><h3>Image names</h3><p class="muted">Images have descriptive names</p></div></li>
+      <li data-in style="--i:6"><span class="num">06</span><div><h3>Social sharing</h3><p class="muted">A preview picture and text when a page is shared on social media</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide" data-title="Safe and ready to grow">
+  <div class="wrap">
+    <h2>Safe and ready to grow</h2>
+    <ol class="cards four">
+      <li class="card ink" data-in style="--i:1"><span class="num">01</span><h3>Secure connection</h3><p>The padlock in the browser</p></li>
+      <li class="card" data-in style="--i:2"><span class="num">02</span><h3>Spam protection</h3><p>Protects the quote form</p></li>
+      <li class="card stone" data-in style="--i:3"><span class="num">03</span><h3>Tag Manager</h3><p>For visitor and conversion tracking</p></li>
+      <li class="card blush" data-in style="--i:4"><span class="num">04</span><h3>Google Ads</h3><p>The website is ready for Google Ads</p></li>
+    </ol>
+    <p class="note">Running Google Ads and the advertising budget are not included in this package.</p>
+  </div>
+</section>
+
+<section class="slide dark" data-title="Next 3 months: SEO">
+  <div class="wrap">
+    <h2>Next 3 months: SEO</h2>
+    <p class="kicker">19 December 2026 to 19 March 2027</p>
+    <span class="arrow"></span>
+    <ol class="months">
+      <li class="month" data-in style="--i:1"><p class="kicker" style="color:var(--deep)">Month 1</p><h3>Set up</h3><ul><li>Connect the website to Google's free reporting tools</li><li>Check that Google can find your pages</li><li>Review your Google Business Profile</li></ul></li>
+      <li class="month" data-in style="--i:2"><p class="kicker" style="color:var(--deep)">Month 2</p><h3>Improve</h3><ul><li>See which searches bring visitors</li><li>Improve the pages that need it</li></ul></li>
+      <li class="month" data-in style="--i:3"><p class="kicker" style="color:var(--deep)">Month 3</p><h3>Grow and review</h3><ul><li>Add or update helpful content</li><li>Share results and suggested next steps</li></ul></li>
+    </ol>
+    <p class="note">Search results take time. No one can guarantee a specific position on Google.</p>
+  </div>
+</section>
+
+<section class="slide white" data-title="Next 3 months: social media">
+  <div class="wrap split gap-m">
+    <div>
+      <h2>Next 3 months: social media</h2>
+      <p class="kicker">Facebook and Instagram, 19 December 2026 to 19 March 2027</p>
+      <ol class="rows">
+        <li data-in style="--i:1"><span class="num">01</span>Posts about your services and moving work</li>
+        <li data-in style="--i:2"><span class="num">02</span>Keeping your page details up to date</li>
+      </ol>
+      <div class="box tint"><h3>How you can help</h3><p>Send us photos and videos from real moving jobs.</p></div>
+    </div>
+    <div class="photos" data-in style="--i:3">
+      <img src="final-report/social-facebook.webp" alt="Facebook business page on a laptop and phone">
+      <img src="final-report/social-instagram.webp" alt="Instagram on a phone">
+    </div>
+  </div>
+</section>
+
+<section class="slide white" data-title="Investment">
+  <div class="wrap split narrow-left gap-m">
+    <div>
+      <h2>Investment</h2>
+      <p>Website, 3 months of SEO and 3 months of social media</p>
+      <span class="arrow"></span>
+    </div>
+    <div>
+      <p class="muted">Total for the full package</p>
+      <p class="num price">AED <span data-count="600">600</span></p>
+      <dl class="terms">
+        <div><dt>Payment terms</dt><dd>100% payment after website delivery</dd></div>
+        <div><dt>Payment method</dt><dd>Bank transfer or cash</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="slide" data-title="Handover and support">
+  <div class="wrap">
+    <h2>Handover and support</h2>
+    <div class="split narrow-left">
+      <div class="days" data-in>
+        <p class="num" data-count="30">30</p>
+        <h3>days of free error fixes</h3>
+        <p style="color:var(--blush);margin-top:8px">Until 18 January 2027</p>
+      </div>
+      <ol class="cards" style="grid-template-columns:1fr">
+        <li class="card" data-in style="--i:1"><h3>You own it</h3><p class="muted">The website, its text and images, and your domain name</p></li>
+        <li class="card" data-in style="--i:2"><h3>Account logins</h3><p class="muted">Shared with you separately and securely</p></li>
+        <li class="card" data-in style="--i:3"><h3>New pages or design changes</h3><p class="muted">Quoted separately</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="slide dark thanks" data-title="Thank you">
+  <div class="wrap split gap-m">
+    <div>
+      <h1>Thank you</h1>
+      <span class="arrow"></span>
+      <p style="font-size:19px;margin-bottom:22px">Thank you, Gohar, for trusting us with your website.</p>
+      <p class="kicker">Questions or feedback?</p>
+      <h3 style="margin-top:8px">Mashal Huraira</h3>
+      <a class="mail" href="mailto:itsmashal2006@gmail.com">itsmashal2006@gmail.com</a><br>
+      <a class="btn" style="margin-top:10px" href="https://noblemoversandpackersdubai.ae/" target="_blank" rel="noopener">Visit website &rarr;</a>
+    </div>
+    <img class="portrait" data-in src="final-report/mashal.webp" alt="Mashal Huraira">
+  </div>
+</section>
+
+</main>
+
+<button class="more-cue" id="cue" hidden>More below &darr;</button>
+
+<nav class="bar" aria-label="Slides">
+  <span class="progress" id="progress"></span>
+  <button class="step" id="prev" aria-label="Previous slide">&larr;</button>
+  <button class="menu-btn" id="menu-btn" aria-haspopup="dialog"><b id="counter">1 / 17</b><span>All slides &#9662;</span></button>
+  <button class="step" id="next" aria-label="Next slide">&rarr;</button>
+</nav>
+
+<dialog class="menu" id="menu" aria-label="All slides"><ol id="menu-list"></ol></dialog>
+<dialog class="zoom" id="zoom" aria-label="Enlarged screen"><div class="frame" id="zoom-frame"><img id="zoom-img" alt=""></div><button>Close</button></dialog>
+
+<script>
+(function () {
+  document.documentElement.classList.add("js");
+  var $ = function (id) { return document.getElementById(id); };
+  var deck = $("deck"), menu = $("menu"), zoom = $("zoom");
+  var slides = [].slice.call(deck.querySelectorAll(".slide"));
+  var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var current = -1;
+
+  function go(i) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    deck.scrollTo({ left: i * deck.clientWidth, behavior: still ? "auto" : "smooth" });
+    show(i);
+  }
+
+  function countUp(el) {
+    var end = +el.dataset.count, start = null;
+    if (still) return;
+    requestAnimationFrame(function tick(t) {
+      start = start || t;
+      var p = Math.min(1, (t - start) / 800);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(tick);
+    });
+  }
+
+  function cue() {
+    var s = slides[current];
+    $("cue").hidden = !s || s.scrollHeight - s.clientHeight - s.scrollTop < 40;
+  }
+  $("cue").onclick = function () {
+    slides[current].scrollBy({ top: slides[current].clientHeight * .7, behavior: still ? "auto" : "smooth" });
+  };
+  slides.forEach(function (s) { s.addEventListener("scroll", cue, { passive: true }); });
+  addEventListener("load", cue);
+
+  function show(i) {
+    if (i === current) return;
+    current = i;
+    slides.forEach(function (s, n) { s.inert = n !== i; });
+    var s = slides[i];
+    s.classList.add("active");
+    s.querySelectorAll("[data-count]").forEach(countUp);
+    document.body.classList.toggle("on-dark", s.matches(".dark, .cover"));
+    document.body.classList.toggle("on-cover", s.matches(".cover"));
+    $("counter").textContent = (i + 1) + " / " + slides.length;
+    $("progress").style.width = ((i + 1) / slides.length * 100) + "%";
+    $("prev").disabled = i === 0;
+    $("next").disabled = i === slides.length - 1;
+    [].forEach.call($("menu-list").querySelectorAll("button"), function (b, n) {
+      if (n === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
+    });
+    history.replaceState(null, "", "#" + (i + 1));
+    cue();
+  }
+
+  slides.forEach(function (s, i) {
+    s.setAttribute("aria-label", s.dataset.title);
+    s.tabIndex = -1;
+    var li = document.createElement("li"), b = document.createElement("button"), n = document.createElement("b");
+    n.textContent = i + 1;
+    b.append(n, s.dataset.title);
+    b.onclick = function () { menu.close(); go(i); };
+    li.append(b);
+    $("menu-list").append(li);
+  });
+
+  $("prev").onclick = function () { go(current - 1); };
+  $("next").onclick = function () { go(current + 1); };
+  $("menu-btn").onclick = function () { menu.showModal(); };
+  menu.onclick = function (e) { if (e.target === menu) menu.close(); };
+  zoom.onclick = function (e) { if (e.target.id !== "zoom-img") zoom.close(); };
+  document.querySelectorAll(".shot").forEach(function (b) {
+    b.onclick = function () {
+      var img = b.querySelector("img");
+      $("zoom-img").src = img.src;
+      $("zoom-img").alt = img.alt;
+      $("zoom-img").classList.toggle("wide", b.classList.contains("laptop"));
+      zoom.showModal();
+      $("zoom-frame").scrollLeft = 0;
+    };
+  });
+
+  addEventListener("keydown", function (e) {
+    if (menu.open || zoom.open) return;
+    if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); go(current + 1); }
+    if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(current - 1); }
+  });
+
+  // Reveal a slide as soon as it starts to come into view, so a swipe never shows a blank one.
+  var seen = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add("active"); });
+  }, { root: deck, threshold: .1 });
+  slides.forEach(function (s) { seen.observe(s); });
+
+  // Swiping: follow whichever slide has settled in view.
+  var timer;
+  deck.addEventListener("scroll", function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () { show(Math.round(deck.scrollLeft / deck.clientWidth)); }, 90);
+  }, { passive: true });
+  addEventListener("resize", function () { deck.scrollTo({ left: current * deck.clientWidth }); cue(); });
+
+  // Page chart, linked to the list.
+  var rows = [].slice.call($("pages").querySelectorAll("button"));
+  var NS = "http://www.w3.org/2000/svg", used = 0, picked = -1;
+  var arcs = rows.map(function (row, i) {
+    var share = +row.dataset.n / 59 * 100, c = document.createElementNS(NS, "circle");
+    var attrs = { cx: 20, cy: 20, r: 15.9155, stroke: row.dataset.c, "stroke-dasharray": (share - .4) + " " + (100 - share + .4), "stroke-dashoffset": -used };
+    for (var k in attrs) c.setAttribute(k, attrs[k]);
+    used += share;
+    $("donut").append(c);
+    c.onclick = row.onclick = function () { pick(i); };
+    return c;
+  });
+  function pick(i) {
+    picked = picked === i ? -1 : i;
+    rows.forEach(function (r, n) {
+      r.setAttribute("aria-pressed", n === picked);
+      arcs[n].classList.toggle("hot", n === picked);
+      arcs[n].classList.toggle("dim", picked >= 0 && n !== picked);
+    });
+    var out = $("donut-label");
+    out.querySelector("b").textContent = picked < 0 ? 59 : rows[picked].dataset.n;
+    out.querySelector("span").textContent = picked < 0 ? "pages in total" : rows[picked].querySelector("b").textContent;
+  }
+
+  var from = parseInt(location.hash.slice(1), 10) || 1;
+  from = Math.max(1, Math.min(slides.length, from)) - 1;
+  deck.scrollLeft = from * deck.clientWidth;
+  show(from);
+})();
+</script>
+</body>
+</html>
