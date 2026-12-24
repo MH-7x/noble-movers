@@ -223,7 +223,7 @@ actions={<>
 <tr><th scope="row">Permit</th><td>Nakheel move-in or move-out permit, applied for by the resident through the My Nakheel app or website</td></tr>
 <tr><th scope="row">Lead time</th><td>Apply at least 24 hours before the move</td></tr>
 <tr><th scope="row">What Noble sends</th><td>Trade licence copy, truck plate, crew names</td></tr>
-<tr><th scope="row">Neighbours</th><td>Jumeirah Islands, Al Furjan, Discovery Gardens, JLT</td></tr>
+<tr><th scope="row">Neighbours</th><td>Jumeirah Islands, Al Furjan, Discovery Gardens, <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link></td></tr>
 <tr><th scope="row">Our trucks</th><td>Closed 3-ton trucks</td></tr>
 </tbody>
 </table>

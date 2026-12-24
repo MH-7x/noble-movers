@@ -234,8 +234,9 @@ export default function HouseMoversInDubaiPage() {
 <Hero
 title={<>Professional House <span className="text-primary">Movers in Dubai</span></>}
 aside={<HeroForm title="Get a Free Moving Quote"><QuoteForm buttonLabel="Get a Free Quote" className="grid w-full grid-cols-1 gap-x-5 gap-y-4 sm:grid-cols-2" /></HeroForm>}
+actions={<Button action="call" size="md" variant="dark">Call Now</Button>}
 >
-<p>Move your entire household with Noble Movers and Packers. Our house movers in Dubai handle packing, furniture dismantling, appliance relocation, insured transport and setup at your new home. We also coordinate building access and lift bookings, so you have fewer arrangements to manage on moving day.</p>
+<p>Move your entire household with Noble Movers and Packers. Our house movers in Dubai handle your home shifting from start to finish, including packing, furniture dismantling, appliance relocation, insured transport and setup at your new home. We also coordinate building access and lift bookings, so you have fewer arrangements to manage on moving day.</p>
 <p>Get a free home survey and a fixed, all-inclusive quote before you book.</p>
 <HeroFacts>
 <HeroFact>2,500 successful moves</HeroFact>
@@ -430,11 +431,11 @@ side={<>
 <p>Noble Movers and Packers provides house shifting services across Dubai&apos;s apartment districts, family neighbourhoods and gated communities, including:</p>
 <ul>
 <li>Downtown Dubai, DIFC, Business Bay and Al Jaddaf</li>
-<li>Dubai Marina, JLT, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, The Greens, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link> and <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link></li>
+<li>Dubai Marina, <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link>, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, The Greens, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link> and <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link></li>
 <li>Jumeirah Village Circle (JVC), Jumeirah Village Triangle (JVT), Al Barsha, Dubai Hills, The Springs, Emirates Hills, <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link> and <Link href="/movers-and-packers-in-jumeirah-golf-estates" className="link">Jumeirah Golf Estates</Link></li>
 <li>Arabian Ranches, DAMAC Hills, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link>, <Link href="/movers-and-packers-in-villanova" className="link">Villanova</Link>, Town Square, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link> and <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Sports City</Link></li>
 <li>Mirdif, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, Al Khawaneej and <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link></li>
-<li>Deira, Bur Dubai and Al Nahda</li>
+<li>Deira, Bur Dubai and <Link href="/movers-and-packers-in-al-nahda" className="link">Al Nahda</Link></li>
 <li><Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link>, <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link>, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ) and the rest of <Link href="/movers-and-packers-in-dubailand" className="link">Dubailand</Link></li>
 <li><Link href="/villa-movers-in-jumeirah-1-2-3" className="link">Jumeirah villas</Link> and <Link href="/movers-and-packers-in-la-mer" className="link">La Mer</Link> beach villas</li>
 </ul>

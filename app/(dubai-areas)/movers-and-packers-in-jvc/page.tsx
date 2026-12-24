@@ -239,6 +239,7 @@ actions={<>
 <Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
+<p>Noble Movers and Packers moves apartments, townhouses and villas in JVC. Studio moves start from AED 550, and you get a fixed quote in writing.</p>
 <p>JVC has thousands of apartments, townhouses and low-rise blocks built by many developers, and almost every one has different move rules. Noble Movers and Packers moves people in, out and around Jumeirah Village Circle with clear written quotes, packing, dismantling and lift-aware planning. Call +971 52 484 8007 for a quote for your building.</p>
 <Callout>
 <p><strong>Note:</strong> Moving in JVC? Send your building name, floor and date to +971 52 484 8007 on WhatsApp and get a written quote.</p>

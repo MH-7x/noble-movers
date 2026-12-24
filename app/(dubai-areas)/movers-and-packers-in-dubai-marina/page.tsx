@@ -478,7 +478,7 @@ side={<>
 
 </Band>
 <SplitRow id="moving-from-dubai-marina-to-other-areas" heading="Moving from Dubai Marina to other areas" intro={<>
-<p>Marina residents also move to JLT, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, Al Furjan, Jumeirah Park, Dubai Hills, Al Barsha, Business Bay, Jumeirah and the emirates outside Dubai. For each route we plan the roads, the toll gates and the timing.</p>
+<p>Marina residents also move to <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link>, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, Al Furjan, Jumeirah Park, Dubai Hills, Al Barsha, Business Bay, Jumeirah and the emirates outside Dubai. For each route we plan the roads, the toll gates and the timing.</p>
 </>}>
 
 

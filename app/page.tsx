@@ -199,7 +199,7 @@ const schema = {
           name: "Do you handle moving NOCs and lift bookings?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes, where required. Noble Movers and Packers proactively coordinates building NOCs, service-lift bookings and access arrangements for moves in Dubai buildings and communities. Requirements vary by property, so these details are checked as part of the moving plan.",
+            text: "We help with the paperwork. Your building issues the NOC to the resident or tenant, so the application comes from you. Noble Movers and Packers sends its trade licence, truck and crew details for it and plans the move around your approved lift slot. Requirements vary by property, so these details are checked as part of the moving plan.",
           },
         },
         {
@@ -1189,7 +1189,7 @@ export default function HomePage() {
             tone="white"
           >
             <p>
-              Our coverage includes Dubai Marina, JLT, JVC, JVT, The Greens, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link>, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link> and <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>.
+              Our coverage includes Dubai Marina, <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link>, JVC, JVT, The Greens, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link>, <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link> and <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>.
               These areas include a mix of towers and residential communities,
               so access, service lifts and property requirements are considered
               where relevant.
@@ -1213,7 +1213,7 @@ export default function HomePage() {
             tone="white"
           >
             <p>
-              We also serve Al Barsha, Mirdif, Deira, Bur Dubai, Al Nahda, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, Al Khawaneej, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Sports City</Link>, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ), and <Link href="/movers-and-packers-in-dubailand" className="link">Dubailand</Link> communities such as <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link> and <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link> for house, apartment, furniture and local moving
+              We also serve Al Barsha, Mirdif, Deira, Bur Dubai, <Link href="/movers-and-packers-in-al-nahda" className="link">Al Nahda</Link>, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link>, Al Khawaneej, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Sports City</Link>, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ), and <Link href="/movers-and-packers-in-dubailand" className="link">Dubailand</Link> communities such as <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link> and <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link> for house, apartment, furniture and local moving
               requirements.
             </p>
             <p>
@@ -1356,11 +1356,12 @@ export default function HomePage() {
         </FaqItem>
         <FaqItem question="Do you handle moving NOCs and lift bookings?">
           <p>
-            Yes, where required. Noble Movers and Packers proactively
-            coordinates building NOCs, service-lift bookings and access
-            arrangements for moves in Dubai buildings and communities.
-            Requirements vary by property, so these details are checked as part
-            of the moving plan.
+            We help with the paperwork. Your building issues the NOC to the
+            resident or tenant, so the application comes from you. Noble Movers
+            and Packers sends its trade licence, truck and crew details for it
+            and plans the move around your approved lift slot. Requirements vary
+            by property, so these details are checked as part of the moving
+            plan.
           </p>
         </FaqItem>
         <FaqItem question="Can you move apartments and villas in Dubai?">

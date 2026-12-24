@@ -238,6 +238,7 @@ actions={<>
 <Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
+<p>Noble Movers and Packers moves apartments, villas and offices in Al Barsha. Studio moves start from AED 550, and you get a fixed quote in writing.</p>
 <p>Al Barsha is not one kind of neighbourhood. Barsha 1, 2 and 3 have villas and low-rise homes, Barsha South is mostly newer apartments, and Barsha Heights near TECOM has towers and offices. Each needs a different crew, truck and plan. Noble Movers and Packers moves all of them. Call +971 52 484 8007 with your street or building and we will tell you what your move needs.</p>
 <Callout>
 <p><strong>Note:</strong> Moving in Al Barsha? Call or WhatsApp +971 52 484 8007 with your area, home type and date for a written quote.</p>

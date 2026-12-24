@@ -241,9 +241,10 @@ media={<SiteImage file="early-morning-apartment-loading-noble-movers-and-packers
 actions={<>
 <Button action="link" href="/affordable-movers-in-dubai#quote" size="md" variant="neutral">Get a free quote</Button>
 <Button action="whatsapp" size="md">WhatsApp us</Button>
+<Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
-<p>Looking for affordable movers in Dubai without surprise charges on moving day? Noble Movers and Packers gives you a fixed quote that covers the crew, the truck, packing materials, furniture dismantling and reassembly, and cargo insurance. And you pay after the work is done.</p>
+<p>Looking for cheap movers and packers in Dubai without surprise charges on moving day? Noble Movers and Packers gives you a fixed quote that covers the crew, the truck, packing materials, furniture dismantling and reassembly, and cargo insurance. And you pay after the work is done.</p>
 <p>We&apos;ve completed more than 2,500 moves since 2018. Studio moves start from AED 550. You can bring your bill down by packing some boxes yourself, picking a midweek or mid-month date, or moving only what you need.</p>
 </Hero>
 <PriceBand id="how-much-do-affordable-movers-in-dubai-cost" heading="How much do affordable movers in Dubai cost?" intro={<>
@@ -454,11 +455,11 @@ side={<>
 <Band id="areas-we-serve-in-dubai" heading="Areas we serve in Dubai" intro={<>
 <p>We move homes and offices across Dubai, including:</p>
 <ul>
-<li>Dubai Marina, JLT, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, The Greens, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link> and <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link></li>
+<li>Dubai Marina, <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link>, <Link href="/movers-and-packers-in-palm-jumeirah" className="link">Palm Jumeirah</Link>, The Greens, <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link> and <Link href="/movers-and-packers-in-jumeirah-park" className="link">Jumeirah Park</Link></li>
 <li>Downtown Dubai, DIFC, Business Bay and Al Jaddaf</li>
 <li>JVC, JVT, <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Sports City</Link>, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, Al Barsha, <Link href="/movers-and-packers-in-al-furjan" className="link">Al Furjan</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link>, <Link href="/movers-and-packers-in-majan" className="link">Majan</Link> and <Link href="/movers-and-packers-in-remraam" className="link">Remraam</Link></li>
 <li>Dubai Hills, Arabian Ranches, Emirates Hills, The Springs, DAMAC Hills, <Link href="/movers-and-packers-in-damac-hills-2" className="link">DAMAC Hills 2</Link>, <Link href="/movers-and-packers-in-tilal-al-ghaf" className="link">Tilal Al Ghaf</Link>, <Link href="/movers-and-packers-in-al-barari" className="link">Al Barari</Link>, <Link href="/movers-and-packers-in-villanova" className="link">Villanova</Link> and Town Square</li>
-<li>Deira, Bur Dubai, Al Nahda, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, Mirdif, Al Khawaneej, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link> and <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ)</li>
+<li>Deira, Bur Dubai, <Link href="/movers-and-packers-in-al-nahda" className="link">Al Nahda</Link>, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, Mirdif, Al Khawaneej, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-nad-al-sheba" className="link">Nad Al Sheba</Link> and <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ)</li>
 <li><Link href="/villa-movers-in-jumeirah-1-2-3" className="link">Jumeirah villas</Link>, <Link href="/movers-and-packers-in-la-mer" className="link">La Mer</Link> beach villas and <Link href="/movers-and-packers-in-jumeirah-golf-estates" className="link">Jumeirah Golf Estates</Link></li>
 </ul>
 <p>Moving out of Dubai? We also cover <Link href="/movers-in-sharjah" className="link">Sharjah</Link>, <Link href="/movers-in-ajman" className="link">Ajman</Link>, <Link href="/movers-and-packers-in-abu-dhabi" className="link">Abu Dhabi</Link>, <Link href="/movers-in-ras-al-khaimah" className="link">Ras Al Khaimah</Link>, <Link href="/movers-in-al-ain" className="link">Al Ain</Link>, <Link href="/movers-in-fujairah" className="link">Fujairah</Link> and <Link href="/movers-in-umm-al-quwain" className="link">Umm Al Quwain</Link>.</p>

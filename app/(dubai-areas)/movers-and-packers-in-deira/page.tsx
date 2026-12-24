@@ -580,7 +580,7 @@ side={<>
 
 </Band>
 <Band id="moving-out-of-deira-to-another-area" tone="neutral" heading="Moving out of Deira to another area" intro={<>
-<p>Residents and businesses in Deira move to Al Nahda, Al Qusais, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-in-sharjah" className="link">Sharjah</Link> and <Link href="/movers-in-ajman" className="link">Ajman</Link>, and to newer areas such as JVC and Dubai Hills. We plan the route, timing and building rules at both ends. If you move to Sharjah or Ajman, we schedule around evening restrictions for heavy vehicles.</p>
+<p>Residents and businesses in Deira move to <Link href="/movers-and-packers-in-al-nahda" className="link">Al Nahda</Link>, Al Qusais, <Link href="/movers-and-packers-in-al-warqa" className="link">Al Warqa</Link>, <Link href="/movers-and-packers-in-nad-al-hamar" className="link">Nad Al Hamar</Link>, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-in-sharjah" className="link">Sharjah</Link> and <Link href="/movers-in-ajman" className="link">Ajman</Link>, and to newer areas such as JVC and Dubai Hills. We plan the route, timing and building rules at both ends. If you move to Sharjah or Ajman, we schedule around evening restrictions for heavy vehicles.</p>
 </>}>
 
 

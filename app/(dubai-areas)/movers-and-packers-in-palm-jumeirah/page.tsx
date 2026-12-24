@@ -216,6 +216,7 @@ media={<SiteImage file="movers-and-packers-in-palm-jumeirah.webp" alt="Noble Mov
 actions={<>
 <Button action="whatsapp" size="md">Get a Free Moving Quote</Button>
 <Button action="call" size="md" variant="dark">Call Now</Button>
+<Button action="link" href="/movers-and-packers-in-palm-jumeirah#quote" size="md" variant="neutral">Get a Quote by Form</Button>
 </>}
 >
 <p>Noble Movers and Packers moves villas and apartments on Palm Jumeirah: frond villas, Shoreline and trunk apartments, and the homes on the Crescent. The Palm has one main road on and off, a community-managed permit system and homes full of high-value furniture, so every move here is planned around access first. You get one fixed written price after a free survey.</p>

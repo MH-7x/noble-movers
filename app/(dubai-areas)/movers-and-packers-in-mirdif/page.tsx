@@ -238,6 +238,7 @@ actions={<>
 <Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
+<p>Noble Movers and Packers moves villas, townhouses and apartments in Mirdif. Villas get a fixed written price after a free survey, and apartment moves start from AED 550.</p>
 <p>Mirdif is a villa suburb. Most homes here are three to five bedrooms, with a majlis, a maid’s room, a garage and a garden, and they are lived in by families who have collected furniture for years. Noble Movers and Packers plans Mirdif moves room by room, with enough crew to finish in a day and packing that matches what the home actually contains. Call +971 52 484 8007 for a written quote.</p>
 <CtaBar>Moving a villa in Mirdif? Call or WhatsApp +971 52 484 8007 with the number of bedrooms and your preferred date. We reply with a plan and a quote.</CtaBar>
 </Hero>

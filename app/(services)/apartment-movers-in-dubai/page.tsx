@@ -315,11 +315,11 @@ title={<>Apartment Movers in Dubai&nbsp;- <span className="text-primary">Trusted
 media={<SiteImage file="apartment-movers-in-dubai-noble-movers-and-packers.webp" alt="Noble Movers and Packers apartment movers taking furniture through a Dubai tower lobby to the service lift" ratio="4/3" sizes="(min-width: 1024px) 560px, 100vw" eager />}
 actions={<>
 <Button action="whatsapp" size="md">Get a Free Moving Quote</Button>
-<Button action="call" size="md" variant="dark">Call or WhatsApp</Button>
+<Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
 <p>Noble Movers and Packers is a Dubai Municipality licensed apartment moving company with 2,500 completed moves and a 4.9-star rating from over 700 reviews. We handle apartment relocations across Dubai, from studios to 3-bedroom units, with pricing starting from AED 550.</p>
-<p>Every apartment move includes professional packing, furniture dismantling and reassembly, full cargo and transit insurance, and building coordination — NOC follow-up, elevator booking, parking clearance. You focus on the new place. We handle the logistics of leaving the old one.</p>
+<p>Every apartment move includes professional packing, furniture dismantling and reassembly, full cargo and transit insurance, and building coordination — documents for your NOC, planning around your elevator slot, parking checks. You focus on the new place. We handle the logistics of leaving the old one.</p>
 </Hero>
 <TrustBarMarquee />
 <Band id="apartment-movers-and-packers-dubai-services-by-u" heading="Apartment movers and packers Dubai — services by unit size" intro={<>
@@ -407,7 +407,7 @@ actions={<>
 </IconRow>
 <IconRow heading="High-rise apartment moves" icon={Building2} tone="neutral">
 <p>Floor level affects timing but not the overall approach. The main consideration is whether your furniture fits in the service elevator. Oversized items like a king-size mattress or a large sectional sofa sometimes need staircase carry or creative maneuvering.</p>
-<p>We&apos;ve moved apartments in towers across Dubai Marina, Downtown, Business Bay, and JLT. We know which buildings have tight elevator dimensions and plan around them.</p>
+<p>We&apos;ve moved apartments in towers across Dubai Marina, Downtown, Business Bay, and <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link>. We know which buildings have tight elevator dimensions and plan around them.</p>
 <p>May – October Protocols</p>
 </IconRow>
 </ul>
@@ -525,7 +525,7 @@ side={<>
 <Prose>
 <p>Noble Movers has been operating in Dubai since 2018. In that time, we&apos;ve completed over 2,500 moves across every major residential community in the city. Studios, 1-bedrooms, 2-bedrooms, 3-bedrooms — across Dubai Marina, Downtown, JLT, JVC, Dubai Hills, and everywhere in between.</p>
 <p>Our Google reviews tell the story better than we can: 4.9 stars from more than 700 customers. We&apos;re fully licensed with Dubai Municipality, and every move is covered by full cargo and transit insurance.</p>
-<p>What actually sets us apart from other flat moving services in Dubai is what happens before and around the move itself. We don&apos;t just show up with a truck. We coordinate your NOC, book your elevator, arrange parking and gate clearances, and run summer heat protocols between May and October to protect your furniture from Dubai&apos;s extreme temperatures. We&apos;ve been doing this for every apartment move since we started.</p>
+<p>What actually sets us apart from other flat moving services in Dubai is what happens before and around the move itself. We don&apos;t just show up with a truck. We send the documents for your NOC, plan around your elevator slot, check parking and gate access, and run summer heat protocols between May and October to protect your furniture from Dubai&apos;s extreme temperatures. We&apos;ve been doing this for every apartment move since we started.</p>
 <p>If something is damaged during transit, our insurance covers it. You report the damage during the final walkthrough, and we start the claims process the same day. That said, our damage rate is low precisely because of how we pack, pad, and secure items — the insurance is a safety net, not a frequent-use policy.</p>
 <p>Pricing is fixed and all-inclusive. The quote you receive is what you pay. We don&apos;t add fuel surcharges, staircase fees, or access charges after the move is confirmed. You can reach our support team 24/7 before, during, or after your move.</p>
 <p>Licensed, Insured &amp; 4.9★ Rated</p>

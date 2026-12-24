@@ -253,7 +253,7 @@ title={<>Local Movers in Dubai&nbsp;- <span className="text-primary">Local Movin
 media={<SiteImage file="local-movers-in-dubai-noble-movers-and-packers.webp" alt="Local movers from Noble Movers and Packers unloading a small move from a covered truck in Dubai" ratio="4/3" sizes="(min-width: 1024px) 560px, 100vw" eager />}
 actions={<>
 <Button action="whatsapp" size="md">Get a Free Moving Quote</Button>
-<Button action="call" size="md" variant="dark">Call or WhatsApp: +971 52 484 8007</Button>
+<Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
 <p>Moving to another address in Dubai? Noble Movers and Packers handles local relocations of all sizes, from a few pieces of furniture to a complete apartment or office move.</p>
@@ -370,7 +370,7 @@ description={<>We&apos;ve completed 2,500 moves and hold a 4.9★ rating based o
 <p>Some buildings and residential communities require a move-in or move-out permit, often called a no-objection certificate (NOC). Requirements depend on the property and its management, so check what applies at both addresses. Noble Movers and Packers helps coordinate the relevant access arrangements, but approvals must come from the responsible management.</p>
 </IconRow>
 <IconRow heading="Service-Lift and Loading Area Coordination" icon={Building2} tone="white">
-<p>In high-rise areas such as Dubai Marina, JLT, Downtown Dubai and Business Bay, service-lift bookings and designated loading periods can affect the moving schedule. Tell us about any building rules during the survey so we can plan around the approved access window.</p>
+<p>In high-rise areas such as Dubai Marina, <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link>, Downtown Dubai and Business Bay, service-lift bookings and designated loading periods can affect the moving schedule. Tell us about any building rules during the survey so we can plan around the approved access window.</p>
 </IconRow>
 <IconRow heading="Moving in Gated Communities" icon={Fence} tone="white">
 <p>Gated developments may require vehicle registration, security clearance or a confirmed moving appointment. Our team assists with relevant community gate arrangements. Customers should confirm the applicable rules with their community management.</p>

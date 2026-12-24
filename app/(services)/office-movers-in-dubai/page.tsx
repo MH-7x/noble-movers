@@ -162,7 +162,7 @@ const schema = {
           "name": "Do you handle the NOC and building permits?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We handle NOC applications, service lift bookings, loading dock reservations, and moving permits for both your current and new building. For free zone offices (DIFC, DMCC, TECOM, JAFZA, DAFZA), we manage the authority-level permits as well."
+            "text": "We help with the documents, but the application comes from you. Your building or free zone issues the NOC. We send our trade licence, truck and crew details for your application, and plan the move around the approved slot. Free zone offices (DIFC, DMCC, TECOM, JAFZA, DAFZA) may also need a permit from the authority, so ask early."
           }
         },
         {
@@ -225,7 +225,7 @@ const schema = {
           "name": "What should we do before the movers arrive?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Have your staff back up their computers and clear personal items from desks. Provide us with a floor plan or seating chart for the new office. Confirm that NOCs and lift bookings are approved at both buildings (or let us handle that). Label any items that require special handling — fragile equipment, confidential boxes, items that should not be stacked."
+            "text": "Have your staff back up their computers and clear personal items from desks. Provide us with a floor plan or seating chart for the new office. Confirm that NOCs and lift bookings are approved at both buildings, and send us the approved times. Label any items that require special handling — fragile equipment, confidential boxes, items that should not be stacked."
           }
         },
         {
@@ -251,7 +251,8 @@ title={<>Office Movers <span className="text-primary">in Dubai</span></>}
 media={<SiteImage file="office-movers-in-dubai-noble-movers-and-packers.webp" alt="Noble Movers and Packers office movers moving labelled crates and desks out of a Dubai office building" ratio="4/3" sizes="(min-width: 1024px) 560px, 100vw" eager />}
 actions={<>
 <Button action="link" href="/office-movers-in-dubai#quote" size="md" variant="neutral">Request Free Survey</Button>
-<Button action="call" size="md" variant="dark">Call or WhatsApp</Button>
+<Button action="whatsapp" size="md">WhatsApp Us</Button>
+<Button action="call" size="md" variant="dark">Call Now</Button>
 </>}
 >
 <p>Noble Movers and Packers is a licensed office moving company in Dubai with 2,500 completed moves and a 4.9-star rating from over 700 reviews. We handle office relocations of every size — from a 5-person startup in JLT to a 200-seat corporate floor in DIFC — with packing, furniture disassembly, IT disconnection, transport, and full setup at your new location.</p>
@@ -286,7 +287,7 @@ description={<>Every office move starts with a free on-site survey. We walk your
 <p>We visit your current office and the new location. Our move coordinator measures doorways, checks lift dimensions and weight limits, identifies loading dock access, and counts every item that needs to move. This survey is the basis for your quote and your moving plan.</p>
 </NumberedItem>
 <NumberedItem number={2} heading="Step 2 — NOC and building coordination">
-<p>Most commercial buildings in Dubai require a No Objection Certificate (NOC) before allowing a move. We handle the NOC application with both building managements, book service lifts for your moving window, and arrange loading bay access. If you&apos;re moving within or between free zones like DIFC, DMCC, or TECOM, we know the specific access procedures each authority requires.</p>
+<p>Most commercial buildings in Dubai require a No Objection Certificate (NOC) before allowing a move. Your building or free zone issues the NOC. We send our trade licence, truck and crew details for your application, and plan the move around the approved slot, the service lift and the loading bay. If you&apos;re moving within or between free zones like DIFC, DMCC, or TECOM, each authority has its own access procedure, so start the application early.</p>
 </NumberedItem>
 <NumberedItem number={3} heading="Step 3 — Packing and labelling">
 <p>Our crew packs your office using a colour-coded, department-based labelling system. Every box is numbered and logged on a master inventory sheet. Furniture is disassembled, wrapped, and tagged. IT equipment is disconnected and labelled by our team (or coordinated with yours for server infrastructure).</p>
@@ -343,7 +344,7 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 <p>Weekend and after-hours office shifting is available for businesses that cannot afford weekday interruption. Saturday-Sunday, the UAE weekend, is our most common weekend schedule.</p>
 </Card>
 <Card heading="Dedicated move coordinator" tone="neutral" icon={MapPin}>
-<p>Your move gets assigned a single coordinator who handles the survey, the quote, building NOCs, crew scheduling, and day-of-move supervision. You deal with one person from start to finish instead of repeating your requirements to different staff at every stage.</p>
+<p>Your move gets assigned a single coordinator who handles the survey, the quote, the documents for your building NOCs, crew scheduling, and day-of-move supervision. You deal with one person from start to finish instead of repeating your requirements to different staff at every stage.</p>
 </Card>
 <Card heading="Full cargo and transit insurance" tone="neutral" icon={ShieldCheck}>
 <p>Every item is covered during packing, loading, transport, and unloading. If something gets damaged, we handle the claim process directly. The insurance coverage is included in your quote — it is not an optional add-on.</p>
@@ -360,16 +361,16 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 
 <CardGrid cols={3}>
 <Card heading="DIFC (Dubai International Financial Centre)" tone="white" icon={CircleCheck}>
-<p>DIFC has strict security and access protocols. Moving permits need to go through Gate Avenue and DIFC Authority management. We coordinate these permits, schedule the service lifts, and work within their approved moving hours.</p>
+<p>DIFC has strict security and access protocols. Moving permits need to go through Gate Avenue and DIFC Authority management. You apply, we send our trade licence, truck and crew details, and the crew works within the approved moving hours.</p>
 </Card>
-<Card heading="JLT and DMCC (Jumeirah Lake Towers)" tone="white" icon={Building2}>
-<p>JLT towers are managed by DMCC, and each cluster has different lift capacities and loading dock arrangements. We handle the DMCC moving permits and schedule around the shared lift availability in your specific cluster.</p>
+<Card heading="JLT and DMCC (Jumeirah Lakes Towers)" tone="white" icon={Building2}>
+<p>DMCC is the free zone authority for JLT, and each tower has its own management, lift capacity and loading dock arrangements. You apply to your tower, we send our trade licence, truck and crew details, and we schedule the move around your lift slot. See our <Link href="/movers-and-packers-in-jlt" className="link">movers and packers in JLT</Link> page.</p>
 </Card>
 <Card heading="Business Bay" tone="white" icon={Briefcase}>
-<p>High-rise office towers with varying management companies. We handle NOCs tower by tower and know which buildings have dedicated freight lifts versus shared residential-commercial lifts.</p>
+<p>High-rise office towers with varying management companies. Each tower issues its own NOC, and we send our documents tower by tower. We also know which buildings have dedicated freight lifts versus shared residential-commercial lifts.</p>
 </Card>
 <Card heading="TECOM, Dubai Media City, and Dubai Internet City" tone="white" icon={Users}>
-<p>Free zone offices in TECOM, DMC, and DIC follow TECOM Authority rules for moving permits. Access is managed through their tenant services portal. We handle the application and coordinate timing.</p>
+<p>Free zone offices in TECOM, DMC, and DIC follow TECOM Authority rules for moving permits. Access is managed through their tenant services portal. You submit the request, we send our trade licence, truck and crew details, and we plan around the approved time.</p>
 </Card>
 <Card heading="Other Dubai districts" tone="white" icon={MapPin}>
 <p>We regularly move offices in Downtown Dubai, Dubai Marina, Sheikh Zayed Road, Al Quoz, Deira, Bur Dubai, <Link href="/movers-and-packers-in-dubai-silicon-oasis" className="link">Dubai Silicon Oasis</Link>, <Link href="/movers-and-packers-in-dubai-production-city" className="link">Dubai Production City</Link> (IMPZ), <Link href="/movers-and-packers-in-al-sufouh" className="link">Al Sufouh</Link>, <Link href="/movers-and-packers-in-motor-city" className="link">Motor City</Link>, <Link href="/movers-and-packers-in-dubai-sports-city" className="link">Dubai Sports City</Link>, <Link href="/movers-and-packers-in-arjan" className="link">Arjan</Link> and Dubai Investment Park. For offices outside Dubai — in Sharjah, Ajman, <Link href="/movers-and-packers-in-abu-dhabi" className="link">Abu Dhabi</Link>, or other emirates — we provide the same full-service office relocation.</p>
@@ -419,7 +420,7 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 <p>Yes. Weekend moves (Saturday-Sunday, the UAE weekend) and after-hours moves are common for businesses that cannot shut down during the working week. After-hours moves start after 6 PM and run through the night. Weekend and after-hours scheduling carries adjusted pricing due to overtime labor rates.</p>
 </FaqItem>
 <FaqItem question="Do you handle the NOC and building permits?">
-<p>We handle NOC applications, service lift bookings, loading dock reservations, and moving permits for both your current and new building. For free zone offices (DIFC, DMCC, TECOM, JAFZA, DAFZA), we manage the authority-level permits as well.</p>
+<p>We help with the documents, but the application comes from you. Your building or free zone issues the NOC. We send our trade licence, truck and crew details for your application, and plan the move around the approved slot. Free zone offices (DIFC, DMCC, TECOM, JAFZA, DAFZA) may also need a permit from the authority, so ask early.</p>
 </FaqItem>
 <FaqItem question="What happens to our IT equipment during the move?">
 <p>We disconnect, label, transport, and reconnect standard office IT including computers, monitors, printers, routers, and phone systems. For server rooms, rack-mounted infrastructure, and specialised networking equipment, we coordinate with your IT team or provider to handle those items. Everything moves in covered vehicles, with IT equipment loaded last and unloaded first to limit heat exposure.</p>
@@ -440,7 +441,7 @@ cta={<CtaBar><strong>Important:</strong> You receive one fixed price in writing,
 <p>Phased relocations are standard for larger offices. We move one department or floor at a time, allowing the rest of your team to keep working from the current office. This approach extends the total timeline but eliminates the need for a company-wide shutdown.</p>
 </FaqItem>
 <FaqItem question="What should we do before the movers arrive?">
-<p>Have your staff back up their computers and clear personal items from desks. Provide us with a floor plan or seating chart for the new office. Confirm that NOCs and lift bookings are approved at both buildings (or let us handle that). Label any items that require special handling — fragile equipment, confidential boxes, items that should not be stacked.</p>
+<p>Have your staff back up their computers and clear personal items from desks. Provide us with a floor plan or seating chart for the new office. Confirm that NOCs and lift bookings are approved at both buildings, and send us the approved times. Label any items that require special handling — fragile equipment, confidential boxes, items that should not be stacked.</p>
 </FaqItem>
 <FaqItem question="Can you complete an office move over the weekend to avoid downtime?">
 <p>Yes. For most small and medium Dubai offices, we pack workstations on Friday afternoon, transport and reassemble furniture on Saturday, and leave Sunday for IT testing so your team starts Monday morning at full productivity. Weekend moves require prior building management approval at both commercial towers.</p>

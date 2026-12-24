@@ -325,7 +325,7 @@ side={<>
 <p>Townhouse moves mean staircases and dismantled beds. Apartments near Al Furjan and Discovery Gardens stations add a building form and a lift slot. Each gets its own plan.</p>
 </Card>
 <Card heading="Easy Reach Between Two Highways" tone="white" icon={Route}>
-<p>Al Furjan sits between Sheikh Zayed Road and the E311, so our 3-ton trucks reach it quickly from Dubai Marina, JLT or Jebel Ali. Short moves inside the community are welcome too.</p>
+<p>Al Furjan sits between Sheikh Zayed Road and the E311, so our 3-ton trucks reach it quickly from Dubai Marina, <Link href="/movers-and-packers-in-jlt" className="link">JLT</Link> or Jebel Ali. Short moves inside the community are welcome too.</p>
 </Card>
 <Card heading="One Written Price" tone="white" icon={ReceiptText}>
 <p>Apartments follow fixed starting prices, and villas receive one figure after a free survey. Packing materials, crew, truck, dismantling and reassembly are all inside it.</p>
