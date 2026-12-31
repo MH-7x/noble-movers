@@ -46,37 +46,37 @@ House, villa, apartment, office and furniture moving across Dubai and all seven 
 
 Noble Movers and Packers is a Dubai-based moving and packing company that has been relocating families and businesses across the UAE since 2018. The team handles packing, furniture dismantling, transport and reassembly, with unpacking, handyman work, appliance disconnection and same-day moves available (subject to availability and permits).
 
-| | |
-|---|---|
-| **Since** | 2018 |
-| **Moves completed** | 2,500+ |
-| **Customer rating** | 4.9 / 5 from 700+ reviews |
-| **Licence** | Licensed by Dubai Municipality |
-| **Insurance** | Cargo and transit insurance, subject to policy terms |
-| **Quotes** | Free survey (in person or by video), fixed written price |
-| **Hours** | 24 hours, 7 days a week |
-| **Payment** | Cash, debit or credit card, bank transfer |
+|                     |                                                          |
+| ------------------- | -------------------------------------------------------- |
+| **Since**           | 2018                                                     |
+| **Moves completed** | 2,500+                                                   |
+| **Customer rating** | 4.9 / 5 from 700+ reviews                                |
+| **Licence**         | Licensed by Dubai Municipality                           |
+| **Insurance**       | Cargo and transit insurance, subject to policy terms     |
+| **Quotes**          | Free survey (in person or by video), fixed written price |
+| **Hours**           | 24 hours, 7 days a week                                  |
+| **Payment**         | Cash, debit or credit card, bank transfer                |
 
 ## Moving services in Dubai
 
-| Service | What it covers |
-|---|---|
-| [Local movers in Dubai](https://noblemoversandpackersdubai.ae/local-movers-in-dubai) | Small and short-distance relocations within the city |
-| [House movers in Dubai](https://noblemoversandpackersdubai.ae/house-movers-in-dubai) | Full household moves, from boxes and appliances to large furniture |
-| [Villa movers in Dubai](https://noblemoversandpackersdubai.ae/villa-movers-in-dubai) | Larger inventories, dismantling and gated-community access |
-| [Apartment movers in Dubai](https://noblemoversandpackersdubai.ae/apartment-movers-in-dubai) | Tower moves with lift bookings and building approvals |
-| [Furniture movers in Dubai](https://noblemoversandpackersdubai.ae/furniture-movers-in-dubai) | Furniture-only moves with padding and reassembly |
-| [Office movers in Dubai](https://noblemoversandpackersdubai.ae/office-movers-in-dubai) | Desks, files and IT equipment, planned around working hours |
-| [Affordable movers in Dubai](https://noblemoversandpackersdubai.ae/affordable-movers-in-dubai) | Budget-conscious moving and packing |
+| Service                                                                                        | What it covers                                                     |
+| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Local movers in Dubai](https://noblemoversandpackersdubai.ae/local-movers-in-dubai)           | Small and short-distance relocations within the city               |
+| [House movers in Dubai](https://noblemoversandpackersdubai.ae/house-movers-in-dubai)           | Full household moves, from boxes and appliances to large furniture |
+| [Villa movers in Dubai](https://noblemoversandpackersdubai.ae/villa-movers-in-dubai)           | Larger inventories, dismantling and gated-community access         |
+| [Apartment movers in Dubai](https://noblemoversandpackersdubai.ae/apartment-movers-in-dubai)   | Tower moves with lift bookings and building approvals              |
+| [Furniture movers in Dubai](https://noblemoversandpackersdubai.ae/furniture-movers-in-dubai)   | Furniture-only moves with padding and reassembly                   |
+| [Office movers in Dubai](https://noblemoversandpackersdubai.ae/office-movers-in-dubai)         | Desks, files and IT equipment, planned around working hours        |
+| [Affordable movers in Dubai](https://noblemoversandpackersdubai.ae/affordable-movers-in-dubai) | Budget-conscious moving and packing                                |
 
 ## Moving costs in Dubai
 
-| Apartment size | Starting price |
-|---|---|
-| Studio | From **AED 550** |
-| 1 bedroom | From **AED 800** |
-| 2 bedroom | From **AED 1,350** |
-| 3 bedroom | From **AED 1,550** |
+| Apartment size | Starting price     |
+| -------------- | ------------------ |
+| Studio         | From **AED 550**   |
+| 1 bedroom      | From **AED 800**   |
+| 2 bedroom      | From **AED 1,350** |
+| 3 bedroom      | From **AED 1,550** |
 
 Prices include packing materials, crew, truck, dismantling and reassembly, and exclude VAT. Villas and offices are priced after a free survey.
 
@@ -92,16 +92,16 @@ See [all Dubai areas we serve](https://noblemoversandpackersdubai.ae/areas-we-se
 
 ### Desktop
 
-| Moving services | About the team |
-|---|---|
+| Moving services                                                                            | About the team                                                                                            |
+| ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
 | ![Dubai moving services: local, house and apartment movers](docs/screenshots/services.jpg) | ![About Noble Movers and Packers: the moving crew and branded truck in Dubai](docs/screenshots/about.jpg) |
 
 ![Villa movers in Dubai service page on the Noble Movers and Packers website](docs/screenshots/villa-movers.jpg)
 
 ### Mobile
 
-| Home | Areas we serve | Contact |
-|---|---|---|
+| Home                                                                             | Areas we serve                                                                               | Contact                                                                                    |
+| -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | ![Mobile homepage of Noble Movers and Packers](docs/screenshots/home-mobile.jpg) | ![Mobile page listing Dubai areas served by Noble movers](docs/screenshots/areas-mobile.jpg) | ![Mobile contact page with call and WhatsApp buttons](docs/screenshots/contact-mobile.jpg) |
 
 ## Website features
@@ -128,22 +128,22 @@ See [all Dubai areas we serve](https://noblemoversandpackersdubai.ae/areas-we-se
 
 ## Brand guidelines
 
-| Colour | Hex | Use |
-|---|---|---|
-| ![](https://img.shields.io/badge/-%20-ee3972?style=flat-square) Noble Pink | `#EE3972` | Primary buttons, heading highlights |
-| ![](https://img.shields.io/badge/-%20-2b2a2f?style=flat-square) Charcoal | `#2B2A2F` | Headings, navigation, footer |
-| ![](https://img.shields.io/badge/-%20-5b5b5b?style=flat-square) Grey | `#5B5B5B` | Body text |
-| ![](https://img.shields.io/badge/-%20-f6f6f6?style=flat-square) Soft Grey | `#F6F6F6` | Section backgrounds |
-| ![](https://img.shields.io/badge/-%20-075e54?style=flat-square) WhatsApp Green | `#075E54` | WhatsApp buttons |
+| Colour                                                                         | Hex       | Use                                 |
+| ------------------------------------------------------------------------------ | --------- | ----------------------------------- |
+| ![](https://img.shields.io/badge/-%20-ee3972?style=flat-square) Noble Pink     | `#EE3972` | Primary buttons, heading highlights |
+| ![](https://img.shields.io/badge/-%20-2b2a2f?style=flat-square) Charcoal       | `#2B2A2F` | Headings, navigation, footer        |
+| ![](https://img.shields.io/badge/-%20-5b5b5b?style=flat-square) Grey           | `#5B5B5B` | Body text                           |
+| ![](https://img.shields.io/badge/-%20-f6f6f6?style=flat-square) Soft Grey      | `#F6F6F6` | Section backgrounds                 |
+| ![](https://img.shields.io/badge/-%20-075e54?style=flat-square) WhatsApp Green | `#075E54` | WhatsApp buttons                    |
 
-| Element | Value |
-|---|---|
-| **Name** | Noble Movers and Packers (short: Noble Movers) |
-| **Arabic name** | نوبل نقل اثاث |
-| **Tagline** | Pack. Load. Move. Setup. |
-| **Heading font** | Montserrat (Bold, ExtraBold) |
-| **Body font** | Myanmar Text |
-| **Logo files** | [Colour](public/images/noble-movers-and-packers-logo.svg) · [White](public/images/noble-movers-and-packers-logo-white.svg) · [Square](public/images/noble-movers-and-packers-logo-square.png) |
+| Element          | Value                                                                                                                                                                                          |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Name**         | Noble Movers and Packers (short: Noble Movers)                                                                                                                                                 |
+| **Arabic name**  | نوبل نقل اثاث                                                                                                                                                                                  |
+| **Tagline**      | Pack. Load. Move. Setup.                                                                                                                                                                       |
+| **Heading font** | Montserrat (Bold, ExtraBold)                                                                                                                                                                   |
+| **Body font**    | Myanmar Text                                                                                                                                                                                   |
+| **Logo files**   | [Colour](public/images/noble-movers-and-packers-logo.svg) · [White](public/images/noble-movers-and-packers-logo-white.svg) · [Square](public/images/noble-movers-and-packers-logo-square.webp) |
 
 ## Development
 
@@ -168,23 +168,23 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ### Environment variables
 
-| Variable | Purpose |
-|---|---|
-| `SITE_URL` | Public site URL, without a trailing slash |
-| `RESEND_API_KEY` | [Resend](https://resend.com) API key for quote emails |
-| `QUOTE_FROM` | Verified sender address |
-| `QUOTE_TO` | Where quote requests go (defaults to the business email) |
+| Variable         | Purpose                                                  |
+| ---------------- | -------------------------------------------------------- |
+| `SITE_URL`       | Public site URL, without a trailing slash                |
+| `RESEND_API_KEY` | [Resend](https://resend.com) API key for quote emails    |
+| `QUOTE_FROM`     | Verified sender address                                  |
+| `QUOTE_TO`       | Where quote requests go (defaults to the business email) |
 
 Without `RESEND_API_KEY` and `QUOTE_FROM`, the quote form asks visitors to call or WhatsApp instead.
 
 ### Scripts
 
-| Command | Action |
-|---|---|
-| `pnpm dev` | Start the development server |
-| `pnpm build` | Create a production build |
-| `pnpm start` | Serve the production build |
-| `pnpm lint` | Run ESLint |
+| Command      | Action                       |
+| ------------ | ---------------------------- |
+| `pnpm dev`   | Start the development server |
+| `pnpm build` | Create a production build    |
+| `pnpm start` | Serve the production build   |
+| `pnpm lint`  | Run ESLint                   |
 
 ### Project structure
 
